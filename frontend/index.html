@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="manifest" href="/frontend/manifest.webmanifest">
+  <title>MERIDIAN · Architectural Urban Atlas</title>
+  <link rel="icon" type="image/jpeg" href="/frontend/assets/brand/atlas-app-icon.jpg">
+  <link rel="apple-touch-icon" href="/frontend/assets/brand/atlas-app-icon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="/frontend/monolith.css?v=20261229-m4">
+</head>
+<body class="uo-body">
+  <a class="uo-skip" href="#app-main">Skip to content</a>
+
+  <div class="mo-shell">
+    <!-- Left Architectural Index Rail (collapses cleanly to bottom bar on phone) -->
+    <aside class="mo-rail" aria-label="Index navigation">
+      <button type="button" class="uo-brand" data-uo-lens="command" aria-label="Atlas home">
+        <span class="mo-mark" aria-hidden="true"><img class="mo-mark-img" src="/frontend/assets/brand/atlas-mark.png" alt=""></span>
+        <span class="uo-brand-name">
+          <strong>ATLAS</strong>
+          <small>Meridian · Ed. VII</small>
+        </span>
+      </button>
+
+      <div class="mo-rail-label">Index</div>
+      <nav class="module-nav uo-top-tabs" aria-label="Main modules">
+        <button type="button" class="uo-ptab is-active" data-uo-lens="command" aria-current="page" title="World Map (Key: 1)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></svg>
+          <span class="mo-idx">01</span><span>World Map</span><kbd class="mo-key-hint">1</kbd>
+        </button>
+        <button type="button" class="uo-ptab" data-uo-lens="pulse" title="News & Projects (Key: 2)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+          <span class="mo-idx">02</span><span>News &amp; Projects</span><kbd class="mo-key-hint">2</kbd>
+        </button>
+        <button type="button" class="uo-ptab" data-uo-lens="network" title="Schools & Labs (Key: 3)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.3"/><circle cx="5" cy="18" r="2.3"/><circle cx="19" cy="18" r="2.3"/><path d="M10.7 7 6.3 16M13.3 7l4.4 9M7.3 18h9.4"/></svg>
+          <span class="mo-idx">03</span><span>Schools &amp; Labs</span><kbd class="mo-key-hint">3</kbd>
+        </button>
+        <button type="button" class="uo-ptab" data-uo-lens="vault" title="Data Library (Key: 4)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
+          <span class="mo-idx">04</span><span>Data Library</span><kbd class="mo-key-hint">4</kbd>
+        </button>
+        <button type="button" class="uo-ptab" data-uo-lens="lab" title="Planning Tools (Key: 5)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 20 6.5v11L12 22 4 17.5v-11z"/><path d="M12 11v11M20 6.5l-8 4.5-8-4.5"/></svg>
+          <span class="mo-idx">05</span><span>Planning Tools</span><kbd class="mo-key-hint">5</kbd>
+        </button>
+        <button type="button" class="uo-ptab" data-uo-lens="desk" title="My Workspace (Key: 6)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg>
+          <span class="mo-idx">06</span><span>My Workspace</span><kbd class="mo-key-hint">6</kbd>
+        </button>
+      </nav>
+
+      <div class="mo-rail-foot">
+        <div><strong>253</strong> Projects · <strong>176</strong> Centres</div>
+        <div><strong>1,151</strong> Subjects · <strong>1,652</strong> Data</div>
+      </div>
+    </aside>
+
+    <!-- Main Monograph Column -->
+    <div class="mo-content">
+      <header class="uo-topbar" role="banner">
+        <nav class="mo-crumb" id="mo-crumb" aria-label="Breadcrumb">
+          <button type="button" class="mo-crumb-btn" data-uo-lens="command">Meridian</button>
+          <span aria-hidden="true">/</span>
+          <b>01 World Map</b>
+        </nav>
+        <div class="uo-top-right">
+          <div class="uo-search-pill">
+            <label class="sr-only" for="global-search">Search</label>
+            <span aria-hidden="true" style="color:var(--muted);font-family:var(--f-mono);">/</span>
+            <input id="global-search" type="search" placeholder="Search atlas…" autocomplete="off">
+            <button type="button" class="uo-kbd" data-uo-action="open-palette" aria-label="Command palette">⌘K</button>
+          </div>
+          <button type="button" class="uo-sync-btn" id="uo-sync-btn" data-uo-action="sync-now" title="Sync feeds">
+            <i class="uo-dot" aria-hidden="true"></i>
+            <span id="uo-sync-label">Sync</span>
+          </button>
+          <button id="theme-toggle" class="uo-icon-btn" type="button" aria-label="Switch to dark theme" title="Toggle theme">
+            <span id="uo-theme-icon" aria-hidden="true">☾</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="app-main" class="uo-main" tabindex="-1">
+        <section id="module-view" class="uo-stage" aria-live="polite"></section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Slide-Over Inspector -->
+  <aside id="uo-inspector" class="uo-inspector" aria-label="Inspector" hidden>
+    <div class="uo-inspector-head">
+      <div>
+        <span class="uo-tag" id="uo-inspector-kicker">PLACE</span>
+        <h2 id="uo-inspector-title">Details</h2>
+      </div>
+      <button type="button" class="uo-icon-btn" data-uo-action="close-inspector" aria-label="Close">×</button>
+    </div>
+    <div id="uo-inspector-body" class="uo-inspector-body"></div>
+  </aside>
+
+  <!-- Detail Modal -->
+  <dialog id="detail-dialog" class="uo-dialog" aria-labelledby="detail-title">
+    <div class="uo-dialog-head">
+      <div>
+        <p class="uo-tag" id="detail-kicker"></p>
+        <h2 id="detail-title">Details</h2>
+      </div>
+      <button type="button" class="uo-icon-btn" data-uo-action="close-dialog" aria-label="Close">×</button>
+    </div>
+    <div id="detail-body" class="uo-dialog-body"></div>
+  </dialog>
+
+  <!-- Grouped ⌘K Command Palette -->
+  <dialog id="uo-palette" class="uo-palette" aria-label="Search">
+    <div class="uo-palette-top">
+      <span aria-hidden="true">⌘</span>
+      <input id="uo-palette-input" type="search" placeholder="Model, city, project, centre, school…" autocomplete="off">
+      <button type="button" class="uo-esc" data-uo-action="close-palette">ESC</button>
+    </div>
+    <div id="uo-palette-results" class="uo-palette-results" role="listbox"></div>
+  </dialog>
+
+  <!-- Add Project Modal -->
+  <dialog id="uo-add-project" class="uo-dialog uo-dialog-sm" aria-labelledby="uo-add-title">
+    <div class="uo-dialog-head">
+      <div><p class="uo-tag">NEW ENTRY</p><h2 id="uo-add-title">Add Project</h2></div>
+      <button type="button" class="uo-icon-btn" data-uo-action="close-add-project" aria-label="Close">×</button>
+    </div>
+    <form id="uo-add-project-form" class="uo-form">
+      <label>Title<input required name="title" placeholder="Metro Line Extension"></label>
+      <div class="uo-form-row">
+        <label>Sector<input required name="sector" value="Urban Public Transport"></label>
+        <label>Status
+          <select name="status">
+            <option>Proposed</option><option>Approved</option>
+            <option selected>Under Construction</option><option>Completed</option>
+            <option>Stalled</option><option>Status Unclear</option>
+          </select>
+        </label>
+      </div>
+      <label>Source URL<input required type="url" name="source_url" placeholder="https://…"></label>
+      <label>Note<textarea required name="evidence_summary" rows="2" placeholder="One-line factual summary…"></textarea></label>
+      <div class="uo-form-actions">
+        <button type="button" class="uo-btn uo-btn-ghost" data-uo-action="close-add-project">Cancel</button>
+        <button type="submit" class="uo-btn uo-btn-primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Unused legacy pop target preserved for script compatibility -->
+  <div id="uo-tab-pop" class="uo-tab-pop" role="status" aria-live="polite" hidden></div>
+
+  <!-- Infographic & Photo Lightbox Modal -->
+  <dialog id="uo-lightbox" class="uo-dialog uo-lightbox" aria-label="Infographic viewer">
+    <div class="uo-dialog-head">
+      <div><p class="uo-tag">PLATE VIEWER</p><h2 id="uo-lb-title">Diagram</h2></div>
+      <button type="button" class="uo-icon-btn" data-uo-action="close-lightbox" aria-label="Close">×</button>
+    </div>
+    <div class="uo-dialog-body" style="align-items:center;background:#ffffff;">
+      <img id="uo-lb-img" src="" alt="" style="max-width:100%;max-height:70vh;display:block;">
+    </div>
+  </dialog>
+
+  <div id="toast" class="uo-toast" role="status" aria-live="polite"></div>
+
+  <script src="/frontend/school-showcase.js?v=20261227-7" defer></script>
+  <script src="/frontend/urbanos-arch.js?v=20261228-m1" defer></script>
+  <script src="/frontend/urbanos-models.js?v=20261229-m4" defer></script>
+  <script src="/frontend/urbanos-views.js?v=20261229-m4" defer></script>
+  <script src="/frontend/urbanos.js?v=20261229-m4" defer></script>
+</body>
+</html>

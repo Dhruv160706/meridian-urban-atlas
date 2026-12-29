@@ -1,0 +1,1374 @@
+[
+  {
+    "id": "r-aicte-bplan",
+    "authors": "AICTE",
+    "year": "n.d.",
+    "title": "AICTE Model Curriculum for Bachelor of Planning",
+    "publisher_or_journal": "AICTE",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://aicte-qa.aicte-india.org/sites/default/files/B.%20Plan%20with%20table%20of%20contents.pdf",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "aicte-bplan"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-urdpfi",
+    "authors": "Ministry of Urban Development, Government of India",
+    "year": "2014",
+    "title": "URDPFI Guidelines, Volume I",
+    "publisher_or_journal": "Ministry of Urban Development, Government of India",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "urdpfi"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-spa-delhi",
+    "authors": "SPA New Delhi",
+    "year": "2022; PDF posted 2024",
+    "title": "B.Plan course curriculum and examination scheme",
+    "publisher_or_journal": "SPA New Delhi",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "spa-delhi"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-spab-syllabus",
+    "authors": "SPA Bhopal",
+    "year": "n.d.",
+    "title": "Programme-wise syllabus and curriculum documents",
+    "publisher_or_journal": "SPA Bhopal",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://spabhopal.ac.in/Syllabus.aspx",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "spab-syllabus"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-spab-bplan",
+    "authors": "SPA Bhopal",
+    "year": "n.d.",
+    "title": "Bachelor of Planning programme page",
+    "publisher_or_journal": "SPA Bhopal",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.spabhopal.ac.in/Undergraduate.aspx",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "spab-bplan"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-spav-bplan-structure",
+    "authors": "SPA Vijayawada",
+    "year": "2019-20 onwards",
+    "title": "B.Plan course structure (2019-20 onwards)",
+    "publisher_or_journal": "SPA Vijayawada",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.spav.ac.in/pdf/bplancourcestructure.pdf",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "spav-bplan-structure"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-spav-bplan-syllabus",
+    "authors": "SPA Vijayawada",
+    "year": "n.d.",
+    "title": "B.Plan syllabus",
+    "publisher_or_journal": "SPA Vijayawada",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://spav.ac.in/pdf/bplansyllabus.pdf",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "spav-bplan-syllabus"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-iitr-murp",
+    "authors": "IIT Roorkee",
+    "year": "2024-25 onwards",
+    "title": "MURP course structure (2024-25 onwards)",
+    "publisher_or_journal": "IIT Roorkee",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://iitr.ac.in/Departments/Architecture%20and%20Planning%20Department/Academics/Courses%20Structure.html",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "iitr-murp"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-iitkgp-city",
+    "authors": "IIT Kharagpur",
+    "year": "n.d.",
+    "title": "City Planning (PG) subject catalogue",
+    "publisher_or_journal": "IIT Kharagpur",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "iitkgp-city"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-iitb-tse",
+    "authors": "IIT Bombay",
+    "year": "n.d.",
+    "title": "Civil Engineering academic programme information",
+    "publisher_or_journal": "IIT Bombay",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.civil.iitb.ac.in/academics",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "iitb-tse"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-cept-mup",
+    "authors": "CEPT University",
+    "year": "n.d.",
+    "title": "Master’s in Urban Planning",
+    "publisher_or_journal": "CEPT University",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://cept.ac.in/programs/masters-in-urban-planning",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "cept-mup"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-tiss-upg",
+    "authors": "TISS",
+    "year": "n.d.",
+    "title": "MA/MSc Urban Policy and Governance",
+    "publisher_or_journal": "TISS",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "tiss-upg"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-mit-mcp",
+    "authors": "MIT DUSP",
+    "year": "n.d.",
+    "title": "Master in City Planning requirements",
+    "publisher_or_journal": "MIT DUSP",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://dusp.mit.edu/masters",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "mit-mcp"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-berkeley-mcp",
+    "authors": "UC Berkeley",
+    "year": "n.d.",
+    "title": "Master of City Planning curriculum",
+    "publisher_or_journal": "UC Berkeley",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "berkeley-mcp"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-harvard-mup",
+    "authors": "Harvard GSD",
+    "year": "n.d.",
+    "title": "MUP degree requirements",
+    "publisher_or_journal": "Harvard GSD",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.gsd.harvard.edu/urban-planning-design/programs/master-in-urban-planning/degree-requirements/",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "harvard-mup"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-ucl-spatial",
+    "authors": "UCL Bartlett",
+    "year": "2026/27",
+    "title": "Spatial Planning MSc (2026/27 entry)",
+    "publisher_or_journal": "UCL Bartlett",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/spatial-planning-msc",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "ucl-spatial"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-delft-urbanism",
+    "authors": "TU Delft",
+    "year": "n.d.",
+    "title": "MSc AUBS: Urbanism track",
+    "publisher_or_journal": "TU Delft",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.tudelft.nl/onderwijs/opleidingen/masters/aubs/msc-architecture-urbanism-and-building-sciences/master-tracks/urbanism/",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "delft-urbanism"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-eth-reis",
+    "authors": "ETH Zurich",
+    "year": "n.d.",
+    "title": "MSc Spatial Development and Infrastructure Systems",
+    "publisher_or_journal": "ETH Zurich",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://ethz.ch/en/studies/master/degree-programmes/architecture-and-civil-engineering/spatial-development-and-infrastructure-systems.html",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "eth-reis"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-rera",
+    "authors": "Government of India, India Code",
+    "year": "2016",
+    "title": "Real Estate (Regulation and Development) Act",
+    "publisher_or_journal": "Government of India, India Code",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.indiacode.nic.in/indiacode/handle/123456789/2158?view_type=browse",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "rera"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-larr",
+    "authors": "Government of India, India Code",
+    "year": "2013",
+    "title": "Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act",
+    "publisher_or_journal": "Government of India, India Code",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.indiacode.nic.in/handle/123456789/17043?col=123456789%2F2510",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "larr"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-street-vendors",
+    "authors": "Government of India, India Code",
+    "year": "2014",
+    "title": "Street Vendors Act",
+    "publisher_or_journal": "Government of India, India Code",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.indiacode.nic.in/bitstream/123456789/2124/1/a2014-07.pdf",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "street-vendors"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-dm-act",
+    "authors": "Government of India, India Code",
+    "year": "2005, amended 2025",
+    "title": "Disaster Management Act consolidated text",
+    "publisher_or_journal": "Government of India, India Code",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.indiacode.nic.in/bitstream/123456789/18558/1/dmeng.pdf",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "dm-act"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-constitution",
+    "authors": "Government of India, India Code",
+    "year": "consolidation date not confirmed",
+    "title": "Constitution of India, Part IXA",
+    "publisher_or_journal": "Government of India, India Code",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://upload.indiacode.nic.in/showfile?actid=AC_DD_63_859_00001_00001_1553767976751&filename=constitution_of_india.pdf&type=actfile",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "constitution"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-mp-act",
+    "authors": "Madhya Pradesh High Court legal library",
+    "year": "1973; amendment status not audited",
+    "title": "Madhya Pradesh Nagar Tatha Gram Nivesh Adhiniyam",
+    "publisher_or_journal": "Madhya Pradesh High Court legal library",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://ehcr.bhc.gov.in/items/90c3c2d2-05ae-4e0e-8735-ecbec3907f88",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "mp-act"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-amrut2",
+    "authors": "MoHUA, Government of India",
+    "year": "October 2021",
+    "title": "AMRUT 2.0 Operational Guidelines",
+    "publisher_or_journal": "MoHUA, Government of India",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://amrut.mohua.gov.in/uploads/AMRUT_2.0_Operational_Guidelines.pdf",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "amrut2"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-cpheeo",
+    "authors": "MoHUA, Government of India",
+    "year": "manuals listed 1999-2019",
+    "title": "CPHEEO manuals catalogue",
+    "publisher_or_journal": "MoHUA, Government of India",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://cpheeo.gov.in/cms/manual-on-solid-waste-management.php",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "cpheeo"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-slb",
+    "authors": "Ministry of Housing and Urban Affairs, Government of India",
+    "year": "Updated 2026-05-14",
+    "title": "Urban Water Supply and Sanitation Programme (Service Level Benchmarks information page)",
+    "publisher_or_journal": "National Portal of India / Ministry of Housing and Urban Affairs",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Official entry point confirming that the MoHUA urban water and sanitation programme includes Service Level Benchmarks material; locate the current handbook separately before citing exact indicators.",
+    "open_access_link": "https://www.india.gov.in/category/infrastructure-industries/subcategory/infrastructure/details/urban-water-supply-and-sanitation-programme-by-ministry-of-housing-and-urban-affairs",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "slb"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-cmp",
+    "authors": "MoHUA, Government of India",
+    "year": "n.d.",
+    "title": "Comprehensive Mobility Plan Toolkit (revised)",
+    "publisher_or_journal": "MoHUA, Government of India",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://mohua.gov.in/upload/uploadfiles/files/CMP%20Report%20Revised.pdf",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "cmp"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-census",
+    "authors": "Office of Registrar General and Census Commissioner, India",
+    "year": "1991-2011 tables listed",
+    "title": "Census of India data and tables",
+    "publisher_or_journal": "Office of Registrar General and Census Commissioner, India",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://censusindia.gov.in/census.website/en/data",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "census"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-census-d05",
+    "authors": "Office of Registrar General and Census Commissioner, India",
+    "year": "2011",
+    "title": "Census Table D-05 migration",
+    "publisher_or_journal": "Office of Registrar General and Census Commissioner, India",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://censusindia.gov.in/nada/index.php/catalog/10840",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "census-d05"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-ndc2026",
+    "authors": "Government of India / UNFCCC",
+    "year": "2026",
+    "title": "India NDC 2031-35, active UNFCCC filing",
+    "publisher_or_journal": "Government of India / UNFCCC",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "ndc2026"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-ndc2022",
+    "authors": "Government of India / UNFCCC",
+    "year": "2022",
+    "title": "India Updated First NDC",
+    "publisher_or_journal": "Government of India / UNFCCC",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://unfccc.int/sites/default/files/NDC/2022-08/India%20Updated%20First%20Nationally%20Determined%20Contrib.pdf",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "ndc2022"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-sapcc",
+    "authors": "MoEFCC, Government of India",
+    "year": "portal current",
+    "title": "State Action Plans on Climate Change portal",
+    "publisher_or_journal": "MoEFCC, Government of India",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://moef.gov.in/state-action-plan-on-climate-change",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "sapcc"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-napcc",
+    "authors": "MoEFCC, Government of India",
+    "year": "original plan 2008; portal current",
+    "title": "National Action Plan on Climate Change portal",
+    "publisher_or_journal": "MoEFCC, Government of India",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://moef.gov.in/index.php/national-action-plan-on-climate-change",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "napcc"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "r-sendai",
+    "authors": "UNDRR",
+    "year": "2015",
+    "title": "Sendai Framework for Disaster Risk Reduction 2015-2030",
+    "publisher_or_journal": "UNDRR",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "sendai"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-public-space",
+    "authors": "UN-Habitat",
+    "year": "2024",
+    "title": "Global Public Space Toolkit",
+    "publisher_or_journal": "UN-Habitat",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "public-space"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-new-urban-agenda",
+    "authors": "United Nations General Assembly",
+    "year": "2016",
+    "title": "New Urban Agenda A/RES/71/256",
+    "publisher_or_journal": "United Nations General Assembly",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf",
+    "assigned_by": [],
+    "verification_status": "Verified",
+    "sources": [
+      "new-urban-agenda"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "r-nudm",
+    "authors": "MoHUA, Government of India",
+    "year": "n.d.",
+    "title": "National Urban Digital Mission Knowledge Standards",
+    "publisher_or_journal": "MoHUA, Government of India",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01-D28"
+    ],
+    "level": "Foundation",
+    "type": [
+      "reference",
+      "open-access"
+    ],
+    "why_read": "Primary programme, legal, policy, data or technical source; check version and jurisdiction before use.",
+    "open_access_link": "https://www.nudm.mohua.gov.in/knowledge-standards/",
+    "assigned_by": [],
+    "verification_status": "Partly verified",
+    "sources": [
+      "nudm"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-peter-hall",
+    "authors": "Peter Hall",
+    "year": "2014",
+    "title": "Cities of Tomorrow",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-lewis-mumford",
+    "authors": "Lewis Mumford",
+    "year": "1961",
+    "title": "The City in History",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-patrick-geddes",
+    "authors": "Patrick Geddes",
+    "year": "1915",
+    "title": "Cities in Evolution",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-ebenezer-howard",
+    "authors": "Ebenezer Howard",
+    "year": "1898",
+    "title": "Garden Cities of To-Morrow",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-constantinos-doxiadis",
+    "authors": "Constantinos A. Doxiadis",
+    "year": "1968",
+    "title": "Ekistics",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-susan-fainstein",
+    "authors": "Susan S. Fainstein",
+    "year": "2010",
+    "title": "The Just City",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-john-forester",
+    "authors": "John Forester",
+    "year": "1989",
+    "title": "Planning in the Face of Power",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-henri-lefebvre",
+    "authors": "Henri Lefebvre",
+    "year": "1991",
+    "title": "The Production of Space",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-david-harvey",
+    "authors": "David Harvey",
+    "year": "1973",
+    "title": "Social Justice and the City",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-john-friedmann",
+    "authors": "John Friedmann",
+    "year": "1987",
+    "title": "Planning in the Public Domain",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-fainstein-defilippis",
+    "authors": "Susan S. Fainstein and James DeFilippis, eds.",
+    "year": "2016",
+    "title": "Readings in Planning Theory",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D01"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-hall-tewdwr-jones",
+    "authors": "Peter Hall and Mark Tewdwr-Jones",
+    "year": "2020",
+    "title": "Urban and Regional Planning",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D03"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-kevin-lynch",
+    "authors": "Kevin Lynch",
+    "year": "1960",
+    "title": "The Image of the City",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D11"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-ian-mcharg",
+    "authors": "Ian L. McHarg",
+    "year": "1969 / 2008",
+    "title": "Design with Nature",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D07"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-jan-gehl",
+    "authors": "Jan Gehl",
+    "year": "2011",
+    "title": "Life Between Buildings",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D11"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-wang-vomhofe",
+    "authors": "Xinhao Wang and Rainer vom Hofe",
+    "year": "2007",
+    "title": "Research Methods in Urban and Regional Planning",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D25"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-berke-et-al",
+    "authors": "Philip R. Berke et al.",
+    "year": "2006",
+    "title": "Urban Land Use Planning",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D03"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-fujita-krugman-venables",
+    "authors": "Masahisa Fujita, Paul Krugman and Anthony J. Venables",
+    "year": "1999",
+    "title": "The Spatial Economy",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D16"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-ben-akiva-lerman",
+    "authors": "Moshe Ben-Akiva and Steven R. Lerman",
+    "year": "1985",
+    "title": "Discrete Choice Analysis",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D05"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "seed-michael-batty",
+    "authors": "Michael Batty",
+    "year": "2005",
+    "title": "Cities and Complexity",
+    "publisher_or_journal": "Publisher and edition not independently checked",
+    "isbn_or_doi": null,
+    "departments": [
+      "D18"
+    ],
+    "level": "Intermediate",
+    "type": [
+      "core"
+    ],
+    "why_read": "Candidate reading preserved from the seed; verify edition, publication year and publisher before citing.",
+    "open_access_link": null,
+    "assigned_by": [],
+    "verification_status": "Seed-only",
+    "sources": [
+      "seed-pdf"
+    ],
+    "last_verified": null
+  }
+]

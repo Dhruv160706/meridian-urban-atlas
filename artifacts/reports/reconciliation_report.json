@@ -1,0 +1,1716 @@
+{
+  "generated_at_iso": "2026-11-06T11:53:05.091590+00:00",
+  "database": "D:\\Spatial data repository\\outputs\\unified-planning-knowledge-infrastructure\\data\\knowledge.sqlite",
+  "files_reconciled": 170,
+  "totals": {
+    "source_count": 8417,
+    "loaded_count": 4085,
+    "merged_duplicate_count": 1753,
+    "excluded_count": 2579,
+    "unexplained_delta": 0
+  },
+  "failed_files": [],
+  "passed": true,
+  "files": [
+    {
+      "relative_path": "Repo_A_Spatial_Data/.Rhistory",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/.gitignore",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/00_MASTER_INDEX.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 44,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 44,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/CHANGELOG.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/GAPS_AND_TODO.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/PROGRESS.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/README.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/SCOPE.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/disaster_response_mapping.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/ecological_sensitivity.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/economic_base_analysis.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/flood_risk.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/heat_island.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/infrastructure_gap_analysis.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/lake_and_water_vulnerability.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/land_suitability.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/landslide_and_hazard.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/slum_and_housing.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/transport_and_traffic_study.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/urban_sprawl.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/by_planning_task/village_development_plan.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 30,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 30,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/01_remote_sensing_optical.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 21,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 21,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/02_remote_sensing_radar_sar.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 7,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 7,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/03_remote_sensing_thermal_hyperspectral_lidar.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 145,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 145,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/04_very_high_resolution_and_cm_scale_imagery.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 43,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 43,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/05_elevation_terrain_bathymetry.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 121,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 121,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/06_land_use_land_cover_and_change.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 77,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 77,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/07_climate_weather_atmosphere.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 60,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 60,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/08_hydrology_water_quality_groundwater.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 88,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 88,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/09_soil_geology_agriculture.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 34,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 34,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/10_vegetation_forest_biodiversity_protected_areas.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 107,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 107,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/11_population_demography_census_socioeconomic.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 107,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 107,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/12_housing_poverty_deprivation_health_education.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 24,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 24,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/13_built_environment_buildings_footprints_settlements.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 19,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 19,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/14_transport_mobility_traffic_gps_trajectory.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 29,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 29,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/15_commercial_and_proprietary_mobility_data.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 17,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 17,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/16_crowdsourced_and_vgi.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 7,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 7,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/17_street_level_and_ground_imagery.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 3,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 3,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/18_night_lights_emissions_air_quality_pollution.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 132,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 132,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/19_disaster_hazard_risk_emergency_response.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 92,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 92,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/20_climate_risk_flood_cyclone_heat_landslide_earthquake_drought.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 7,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 7,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/21_economic_activity_industry_employment_markets.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 15,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 15,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/22_infrastructure_utilities_energy_telecom.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 31,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 31,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/23_cadastral_land_records_property_tax_zoning.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 3,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 3,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/24_administrative_boundaries_gazetteers_geocoding.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 79,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 79,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/25_government_open_data_portals_by_country.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 9,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 9,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/26_india_specific_portals_and_schemes.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 62,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 62,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/27_survey_and_field_data_methods_and_tools.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 10,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 10,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/28_sdg_indicators_global_indices_and_reports.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 13,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 13,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/29_historical_archives_and_time_series.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 5,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 5,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/30_apis_apps_and_access_tools.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 11,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 11,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/catalog/31_ai_ready_datasets_and_pretrained_models.md",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 29,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 29,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/data/curated_sources.json",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 243,
+      "loaded_count": 0,
+      "merged_duplicate_count": 243,
+      "excluded_count": 0,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Duplicate representation merged against the canonical row; all raw provenance is retained.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/data/link_validation.csv",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 2526,
+      "loaded_count": 2526,
+      "merged_duplicate_count": 0,
+      "excluded_count": 0,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Loaded as canonical dataset, school, programme, course, or source link-check records.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/data/master_catalog.csv",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1407,
+      "loaded_count": 1407,
+      "merged_duplicate_count": 0,
+      "excluded_count": 0,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Loaded as canonical dataset, school, programme, course, or source link-check records.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/data/master_catalog.json",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1407,
+      "loaded_count": 0,
+      "merged_duplicate_count": 1407,
+      "excluded_count": 0,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Duplicate representation merged against the canonical row; all raw provenance is retained.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/scripts/__pycache__/validate_links.cpython-312.pyc",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/scripts/build_index.py",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/scripts/curate_sources.py",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/scripts/harvest_earth_engine.py",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_A_Spatial_Data/scripts/validate_links.py",
+      "repository_assignment": "Repo_A_Spatial_Data",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/00_MASTER_INDEX.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 6,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 6,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/CHANGELOG.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/FINAL_REPORT.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 36,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 36,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/GAPS_AND_TODO.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 6,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 6,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/PROGRESS.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 9,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 9,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/README.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/SCOPE.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 28,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 28,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/SEED_RECONCILIATION.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 10,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 10,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/concepts/acronyms.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 39,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 39,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/concepts/concept_index.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/concepts/formulas_and_indicators.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/concepts/glossary.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/concepts/laws_policies_and_schemes_india.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/concepts/standards_and_norms.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/concepts/theories_and_thinkers.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/crosswalk/concept_graph.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/crosswalk/concept_master.csv",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 47,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 47,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/crosswalk/course_crosswalk.csv",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 20,
+      "loaded_count": 6,
+      "merged_duplicate_count": 14,
+      "excluded_count": 0,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Loaded as canonical dataset, school, programme, course, or source link-check records.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/data/concept_flashcards_anki.csv",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 47,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 47,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/data/concepts.json",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 47,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 47,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/data/institutes.json",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 160,
+      "loaded_count": 146,
+      "merged_duplicate_count": 14,
+      "excluded_count": 0,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Loaded as canonical dataset, school, programme, course, or source link-check records.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/data/link_check.csv",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 38,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 38,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/data/readings.json",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 58,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 58,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/data/seed_claim_ledger.csv",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 19,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 19,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/data/seed_extract.json",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 19,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 19,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/data/seed_source.pdf",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 19,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 19,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/data/sources.json",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 38,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 38,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d01_planning-history-theory.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d02_settlements-demography-sociology.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d03_urban-metropolitan-planning.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d04_regional-rural-development.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d05_transport-mobility-planning.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d06_housing-informality-land.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d07_environment-ecology-impact.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d08_climate-resilience-energy.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d09_disaster-risk-planning.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d10_urban-infrastructure-services.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d11_urban-design-morphology.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d12_heritage-conservation-tourism.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d13_urban-climatology-microclimate.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d14_planning-law-governance-ethics.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d15_urban-economics-municipal-finance.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d16_economic-employment-planning.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d17_geoinformatics-gis-remote-sensing.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d18_spatial-statistics-modelling.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d19_urban-ai-digital-twins.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d20_social-equity-inclusive-planning.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d21_coastal-hill-special-areas.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d22_defence-security-planning.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d23_agriculture-food-periurban.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d24_qualitative-participatory-methods.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d25_research-methodology-writing.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d26_professional-practice-projects.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d27_studios-field-thesis-pedagogy.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/departments/d28_sustainability-complexity-futures.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/frontier/emerging_topics.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 10,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 10,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/frontier/research_gaps_india.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 10,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 10,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/global/berkeley.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/global/eth-zurich.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/global/harvard-gsd.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/global/mit-dusp.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/global/tu-delft.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/global/ucl-bartlett.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/india/cept.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/india/iit-bombay.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/india/iit-roorkee.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/india/iitkgp.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/india/spa-bhopal.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/india/spa-delhi.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/india/spa-vijayawada.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/india/tiss.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/institute_candidates.csv",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 75,
+      "loaded_count": 0,
+      "merged_duplicate_count": 75,
+      "excluded_count": 0,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Duplicate representation merged against the canonical row; all raw provenance is retained.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/institutes/institute_comparison.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 29,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 29,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/learning_paths/b_plan_roadmap.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 8,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 8,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/learning_paths/beginner_to_advanced_by_topic.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 8,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 8,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/learning_paths/self_study_plan_12_months.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 12,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 12,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/learning_paths/specialization_tracks.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 7,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 7,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/methods/field_survey_methods.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/methods/modelling_and_simulation.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 6,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 6,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/methods/programming_and_data_science.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 6,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 6,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/methods/qualitative_methods.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 6,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 6,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/methods/quantitative_methods.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 7,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 7,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/methods/remote_sensing_and_gee.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/methods/research_writing_and_publishing.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/methods/spatial_analysis_and_gis.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/readings/advanced_readings.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/readings/core_readings.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/readings/india_specific_readings.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/readings/journals_and_reports.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 13,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 13,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/readings/open_access_readings.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/readings/reading_list.csv",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 58,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 58,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/scripts/build_final_report.py",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/scripts/build_flashcards.py",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/scripts/build_index.py",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/scripts/build_learning_materials.py",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/scripts/build_repository.py",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/scripts/check_index_coverage.py",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/scripts/check_links.py",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/scripts/check_schema.py",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/scripts/normalize_markdown.py",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/studios/studio_pedagogy_by_institute.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 5,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 5,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/studios/studio_playbooks/cmp.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/studios/studio_playbooks/dpr.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/studios/studio_playbooks/housing_plan.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/studios/studio_playbooks/master_plan.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/studios/studio_playbooks/regional_plan.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/studios/studio_playbooks/thesis.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/planning-curricula-repository/studios/studio_playbooks/village_plan.md",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 1,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 1,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Raw record retained; narrative documentation, code, concepts/readings, seed content, or supplementary material is outside the canonical dataset/school/course tables.\"]"
+    },
+    {
+      "relative_path": "Repo_B_Planning_Schools/repo_b_planning_curricula.zip",
+      "repository_assignment": "Repo_B_Planning_Schools",
+      "source_count": 0,
+      "loaded_count": 0,
+      "merged_duplicate_count": 0,
+      "excluded_count": 0,
+      "unexplained_delta": 0,
+      "exclusions_json": "[\"Archive container; extracted members are reconciled individually.\"]"
+    }
+  ]
+}

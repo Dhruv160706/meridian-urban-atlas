@@ -1,0 +1,39 @@
+﻿url,http_status,final_url,result
+https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/,200,https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/,OK
+https://aicte-qa.aicte-india.org/sites/default/files/B.%20Plan%20with%20table%20of%20contents.pdf,TLS_INCONCLUSIVE,https://aicte-qa.aicte-india.org/sites/default/files/B.%20Plan%20with%20table%20of%20contents.pdf,Inconclusive: TLS certificate chain could not be verified by this runtime
+https://amrut.mohua.gov.in/uploads/AMRUT_2.0_Operational_Guidelines.pdf,200,https://amrut.mohua.gov.in/uploads/AMRUT_2.0_Operational_Guidelines.pdf,OK
+https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning,200,https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning,OK
+https://censusindia.gov.in/census.website/en/data,TLS_INCONCLUSIVE,https://censusindia.gov.in/census.website/en/data,Inconclusive: TLS certificate chain could not be verified by this runtime
+https://censusindia.gov.in/nada/index.php/catalog/10840,TLS_INCONCLUSIVE,https://censusindia.gov.in/nada/index.php/catalog/10840,Inconclusive: TLS certificate chain could not be verified by this runtime
+https://cept.ac.in/programs/masters-in-urban-planning,200,https://cept.ac.in/programs/masters-in-urban-planning,OK
+https://cpheeo.gov.in/cms/manual-on-solid-waste-management.php,TIMEOUT,https://cpheeo.gov.in/cms/manual-on-solid-waste-management.php,Inconclusive: request timed out
+https://dusp.mit.edu/masters,200,https://dusp.mit.edu/masters,OK
+https://ehcr.bhc.gov.in/items/90c3c2d2-05ae-4e0e-8735-ecbec3907f88,TLS_INCONCLUSIVE,https://ehcr.bhc.gov.in/items/90c3c2d2-05ae-4e0e-8735-ecbec3907f88,Inconclusive: TLS certificate chain could not be verified by this runtime
+https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG,200,https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG,OK
+https://ethz.ch/en/studies/master/degree-programmes/architecture-and-civil-engineering/spatial-development-and-infrastructure-systems.html,200,https://ethz.ch/en/studies/master/degree-programmes/architecture-and-civil-engineering/spatial-development-and-infrastructure-systems.html,OK
+https://iitr.ac.in/Departments/Architecture%20and%20Planning%20Department/Academics/Courses%20Structure.html,200,https://iitr.ac.in/Departments/Architecture%20and%20Planning%20Department/Academics/Courses%20Structure.html,OK
+https://moef.gov.in/index.php/national-action-plan-on-climate-change,200,https://moef.gov.in/index.php/national-action-plan-on-climate-change,OK
+https://moef.gov.in/state-action-plan-on-climate-change,200,https://moef.gov.in/state-action-plan-on-climate-change,OK
+https://mohua.gov.in/upload/uploadfiles/files/CMP%20Report%20Revised.pdf,TLS_INCONCLUSIVE,https://mohua.gov.in/upload/uploadfiles/files/CMP%20Report%20Revised.pdf,Inconclusive: TLS certificate chain could not be verified by this runtime
+https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf,TLS_INCONCLUSIVE,https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf,Inconclusive: TLS certificate chain could not be verified by this runtime
+https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf,206,https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf,OK (GET fallback)
+https://spabhopal.ac.in/Syllabus.aspx,200,https://spabhopal.ac.in/Syllabus.aspx,OK
+https://spav.ac.in/pdf/bplansyllabus.pdf,200,https://spav.ac.in/pdf/bplansyllabus.pdf,OK
+https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf,200,https://sdgs.un.org/,OK
+https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf,200,https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf,OK
+https://unfccc.int/sites/default/files/NDC/2022-08/India%20Updated%20First%20Nationally%20Determined%20Contrib.pdf,200,https://unfccc.int/sites/default/files/NDC/2022-08/India%20Updated%20First%20Nationally%20Determined%20Contrib.pdf,OK
+https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice,200,https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice,OK
+https://upload.indiacode.nic.in/showfile?actid=AC_DD_63_859_00001_00001_1553767976751&filename=constitution_of_india.pdf&type=actfile,TIMEOUT,https://upload.indiacode.nic.in/showfile?actid=AC_DD_63_859_00001_00001_1553767976751&filename=constitution_of_india.pdf&type=actfile,Inconclusive: request timed out
+https://www.civil.iitb.ac.in/academics,200,https://www.civil.iitb.ac.in/academics,OK
+https://www.gsd.harvard.edu/urban-planning-design/programs/master-in-urban-planning/degree-requirements/,200,https://www.gsd.harvard.edu/urban-planning-design/programs/master-in-urban-planning/degree-requirements/,OK
+https://www.india.gov.in/category/infrastructure-industries/subcategory/infrastructure/details/urban-water-supply-and-sanitation-programme-by-ministry-of-housing-and-urban-affairs,200,https://www.india.gov.in/category/infrastructure-industries/subcategory/infrastructure/details/urban-water-supply-and-sanitation-programme-by-ministry-of-housing-and-urban-affairs,OK
+https://www.indiacode.nic.in/bitstream/123456789/18558/1/dmeng.pdf,TIMEOUT,https://www.indiacode.nic.in/bitstream/123456789/18558/1/dmeng.pdf,Inconclusive: request timed out
+https://www.indiacode.nic.in/bitstream/123456789/2124/1/a2014-07.pdf,TIMEOUT,https://www.indiacode.nic.in/bitstream/123456789/2124/1/a2014-07.pdf,Inconclusive: request timed out
+https://www.indiacode.nic.in/handle/123456789/17043?col=123456789%2F2510,TIMEOUT,https://www.indiacode.nic.in/handle/123456789/17043?col=123456789%2F2510,Inconclusive: request timed out
+https://www.indiacode.nic.in/indiacode/handle/123456789/2158?view_type=browse,TIMEOUT,https://www.indiacode.nic.in/indiacode/handle/123456789/2158?view_type=browse,Inconclusive: request timed out
+https://www.nudm.mohua.gov.in/knowledge-standards/,200,https://www.nudm.mohua.gov.in/knowledge-standards/,OK
+https://www.spabhopal.ac.in/Undergraduate.aspx,200,https://www.spabhopal.ac.in/Undergraduate.aspx,OK
+https://www.spav.ac.in/pdf/bplancourcestructure.pdf,200,https://www.spav.ac.in/pdf/bplancourcestructure.pdf,OK
+https://www.tudelft.nl/onderwijs/opleidingen/masters/aubs/msc-architecture-urbanism-and-building-sciences/master-tracks/urbanism/,200,https://www.tudelft.nl/onderwijs/opleidingen/masters/aubs/msc-architecture-urbanism-and-building-sciences/master-tracks/urbanism/,OK
+https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/spatial-planning-msc,200,https://www.ucl.ac.uk/study/prospective-students/graduate/courses/spatial-planning-msc,OK
+https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030,200,https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030,OK

@@ -1,0 +1,819 @@
+{
+  "profiles": [
+    {
+      "id": "spa-delhi",
+      "name": "School of Planning and Architecture, New Delhi",
+      "country": "India",
+      "programme_names": [
+        "B.Plan",
+        "integrated B.Planning-M.Planning route listed"
+      ],
+      "department": "Department of Physical Planning",
+      "duration": "4 years / 8 semesters",
+      "credits": "Total degree credits not captured; cited semester table shows 30",
+      "studio_evidence": "Eight studios, field exercises, two 6-week internships (programme page)",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://spa.ac.in/en/admissionsunder-graduate-programs/bachelor-of-planning",
+      "syllabus_url": "https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",
+      "version_notes": "B.Plan page lists eight studios; curriculum document says Senate modifications in 2022 and was posted 2024.",
+      "courses": [
+        "BP2.01 Cities in History",
+        "BP2.02 Introduction to Social Science",
+        "BP2.03 Economics for Planners",
+        "BP2.05 Geo-Informatics for Planning I",
+        "BP2.07 Planning Studio II"
+      ],
+      "verification_status": "Verified",
+      "source_ids": [
+        "spa-delhi"
+      ]
+    },
+    {
+      "id": "spa-bhopal",
+      "name": "School of Planning and Architecture, Bhopal",
+      "country": "India",
+      "programme_names": [
+        "B.Plan",
+        "M.Plan in Urban and Regional, Environmental, and Transport Planning and Logistics Management"
+      ],
+      "department": "Urban and Regional Planning",
+      "duration": "B.Plan minimum 4 years / 8 semesters",
+      "credits": "Not confirmed from inspected official page",
+      "studio_evidence": "Core planning studio each semester; B.Plan areas progress to transport, special-area and master planning",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://www.spabhopal.ac.in/Undergraduate.aspx",
+      "syllabus_url": "https://spabhopal.ac.in/Syllabus.aspx",
+      "version_notes": "Official syllabus page lists programme documents. Do not reuse the seed estimate of ~180 credits.",
+      "courses": [],
+      "verification_status": "Partly verified",
+      "source_ids": [
+        "spab-syllabus"
+      ]
+    },
+    {
+      "id": "spa-vijayawada",
+      "name": "School of Planning and Architecture, Vijayawada",
+      "country": "India",
+      "programme_names": [
+        "B.Plan",
+        "M.Plan MEPM, MURP, MTP",
+        "PhD Planning"
+      ],
+      "department": "Department of Planning",
+      "duration": "Duration not confirmed from inspected source",
+      "credits": "Legacy 2019-20 structure shows a 30-credit semester sample; total unknown",
+      "studio_evidence": "Legacy structure includes a 15-credit studio course; not a degree-wide share",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://spav.ac.in/planningdepartment.php",
+      "syllabus_url": "https://www.spav.ac.in/pdf/bplancourcestructure.pdf",
+      "version_notes": "Course structure is explicitly 2019-20 onwards; verify newer B.Plan scheme.",
+      "courses": [
+        "PLN212 Planning Techniques",
+        "PLN213 Planning Theory",
+        "PLN222 Advanced Geoinformatics"
+      ],
+      "verification_status": "Partly verified",
+      "source_ids": [
+        "spav-bplan-structure"
+      ]
+    },
+    {
+      "id": "iitkgp",
+      "name": "Indian Institute of Technology Kharagpur",
+      "country": "India",
+      "programme_names": [
+        "City Planning (PG) catalogue",
+        "degree award title and total architecture need confirmation"
+      ],
+      "department": "Department of Architecture and Regional Planning",
+      "duration": "Not confirmed",
+      "credits": "Course-level credits visible; programme total unknown",
+      "studio_evidence": "Catalogue lists workshops with field study",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG",
+      "syllabus_url": "https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG",
+      "version_notes": "Live ERP listing has no academic year in inspected result.",
+      "courses": [
+        "AR60001 Planning Theory and Process",
+        "AR60003 Transportation Planning and Traffic Engineering",
+        "AR69003 Planning Workshop-I",
+        "MA60061 Statistical Technique and Computer Programming"
+      ],
+      "verification_status": "Partly verified",
+      "source_ids": [
+        "iitkgp-city"
+      ]
+    },
+    {
+      "id": "iit-roorkee",
+      "name": "Indian Institute of Technology Roorkee",
+      "country": "India",
+      "programme_names": [
+        "Master of Urban and Rural Planning (MURP)"
+      ],
+      "department": "Department of Architecture and Planning",
+      "duration": "Four semesters",
+      "credits": "Total credits not transcribed",
+      "studio_evidence": "Internship and thesis stated",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://iitr.ac.in/Departments/Architecture%20and%20Planning%20Department/Academics/Courses%20Structure.html",
+      "syllabus_url": "https://iitr.ac.in/Departments/Architecture%20and%20Planning%20Department/Academics/Courses%20Structure.html",
+      "version_notes": "New course structure 2024-25 onwards.",
+      "courses": [
+        "Planning Legislation",
+        "Planning Governance",
+        "Planning Theory",
+        "Infrastructure Planning",
+        "GIS and Remote Sensing",
+        "research tools",
+        "internship",
+        "thesis"
+      ],
+      "verification_status": "Verified",
+      "source_ids": [
+        "iitr-murp"
+      ]
+    },
+    {
+      "id": "iit-bombay",
+      "name": "Indian Institute of Technology Bombay",
+      "country": "India",
+      "programme_names": [
+        "M.Tech Transportation Systems Engineering (related engineering pathway, not a planning degree)"
+      ],
+      "department": "Civil Engineering",
+      "duration": "Not confirmed",
+      "credits": "Degree total not extracted",
+      "studio_evidence": "Transportation Systems Studio appears in course information",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://www.civil.iitb.ac.in/academics",
+      "syllabus_url": "https://www.civil.iitb.ac.in/academics",
+      "version_notes": "Keep separate from professional planning degrees.",
+      "courses": [
+        "CE 740 Traffic Engineering",
+        "CE 751 Urban Transportation Systems Planning",
+        "CE 753 Transportation Systems Studio"
+      ],
+      "verification_status": "Partly verified",
+      "source_ids": [
+        "iitb-tse"
+      ]
+    },
+    {
+      "id": "cept",
+      "name": "CEPT University",
+      "country": "India",
+      "programme_names": [
+        "MUP, MUH, MUI, MUTS, MUD"
+      ],
+      "department": "Faculty of Planning",
+      "duration": "MUP: 2 years / 4 semesters",
+      "credits": "MUP: 80 credits",
+      "studio_evidence": "Page lists four 12-credit studios (48 credits), but says offerings may change",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://cept.ac.in/programs/masters-in-urban-planning",
+      "syllabus_url": "https://cept.ac.in/programs/masters-in-urban-planning",
+      "version_notes": "Programme page says structure and courses reflect previous years and are subject to change.",
+      "courses": [
+        "Understanding the City Studio",
+        "Urban Development Strategies Studio",
+        "Urban Challenges Studio",
+        "Directed Research Project",
+        "Urban Economics",
+        "Quantitative Analysis & Reasoning"
+      ],
+      "verification_status": "Partly verified",
+      "source_ids": [
+        "cept-mup"
+      ]
+    },
+    {
+      "id": "tiss",
+      "name": "Tata Institute of Social Sciences, Mumbai",
+      "country": "India",
+      "programme_names": [
+        "MA/MSc Urban Policy and Governance"
+      ],
+      "department": "School of Habitat Studies, Centre for Urban Policy and Governance",
+      "duration": "2 years per school brochure; confirm cohort page",
+      "credits": "Not confirmed",
+      "studio_evidence": "Practicum, fieldwork and study tours noted; share unknown",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/",
+      "syllabus_url": "https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/",
+      "version_notes": "Admissions page calls curriculum tentative.",
+      "courses": [],
+      "verification_status": "Partly verified",
+      "source_ids": [
+        "tiss-upg"
+      ]
+    },
+    {
+      "id": "mit-dusp",
+      "name": "MIT Department of Urban Studies and Planning",
+      "country": "United States",
+      "programme_names": [
+        "MCP",
+        "SM Sustainability Studies and Urban Planning",
+        "PhD"
+      ],
+      "department": "DUSP",
+      "duration": "MCP: typically 4 semesters",
+      "credits": "MCP: 126 coursework units + 24 thesis units",
+      "studio_evidence": "Practicum required; studios/workshops offered",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://dusp.mit.edu/masters",
+      "syllabus_url": "https://dusp.mit.edu/masters",
+      "version_notes": "Current page inspected 2026-10-25.",
+      "courses": [
+        "11.200 Gateway",
+        "11.205 Spatial Analysis",
+        "11.220 Quantitative Reasoning",
+        "11.222 Critical Qualitative Methods",
+        "11.202 Planning Economics",
+        "11.203 Microeconomics"
+      ],
+      "verification_status": "Verified",
+      "source_ids": [
+        "mit-mcp"
+      ]
+    },
+    {
+      "id": "berkeley",
+      "name": "UC Berkeley Department of City and Regional Planning",
+      "country": "United States",
+      "programme_names": [
+        "Master of City Planning"
+      ],
+      "department": "DCRP",
+      "duration": "2 years",
+      "credits": "48 units; 36 in concurrent/dual degrees",
+      "studio_evidence": "One studio and a capstone required",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",
+      "syllabus_url": "https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",
+      "version_notes": "Current programme page inspected 2026-10-25.",
+      "courses": [
+        "Core in history/theory, economics, law and methods",
+        "studio",
+        "capstone"
+      ],
+      "verification_status": "Verified",
+      "source_ids": [
+        "berkeley-mcp"
+      ]
+    },
+    {
+      "id": "harvard-gsd",
+      "name": "Harvard Graduate School of Design",
+      "country": "United States",
+      "programme_names": [
+        "Master in Urban Planning"
+      ],
+      "department": "Department of Urban Planning and Design",
+      "duration": "2 years / 4 terms",
+      "credits": "80 units",
+      "studio_evidence": "28 units core studio and required lecture; 8-unit project-based learning minimum",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://www.gsd.harvard.edu/urban-planning-design/programs/master-in-urban-planning/",
+      "syllabus_url": "https://www.gsd.harvard.edu/urban-planning-design/programs/master-in-urban-planning/degree-requirements/",
+      "version_notes": "Use matriculation-year curriculum. Programme page describes PAB accreditation.",
+      "courses": [
+        "Core Urban Planning Studio I and II",
+        "analytic methods",
+        "theory and praxis"
+      ],
+      "verification_status": "Verified",
+      "source_ids": [
+        "harvard-mup"
+      ]
+    },
+    {
+      "id": "ucl-bartlett",
+      "name": "UCL Bartlett School of Planning",
+      "country": "United Kingdom",
+      "programme_names": [
+        "Spatial Planning MSc",
+        "other specialist planning MSc programmes"
+      ],
+      "department": "Bartlett School of Planning / DPU for separate programmes",
+      "duration": "Spatial Planning MSc: 1 year full-time",
+      "credits": "180 UK credits",
+      "studio_evidence": "Field trip and dissertation; studio share not stated",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/spatial-planning-msc",
+      "syllabus_url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/spatial-planning-msc",
+      "version_notes": "2026/27 page; module availability subject to change.",
+      "courses": [
+        "Pillars of Planning",
+        "Spatial Planning: Concepts and Contexts",
+        "Critical Practice",
+        "dissertation"
+      ],
+      "verification_status": "Verified",
+      "source_ids": [
+        "ucl-spatial"
+      ]
+    },
+    {
+      "id": "tu-delft",
+      "name": "Delft University of Technology",
+      "country": "Netherlands",
+      "programme_names": [
+        "MSc Architecture, Urbanism and Building Sciences, Urbanism track"
+      ],
+      "department": "Department of Urbanism",
+      "duration": "24 months",
+      "credits": "120 EC",
+      "studio_evidence": "Projects at regional and neighbourhood scales; share not stated",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/aubs/msc-architecture-urbanism-and-building-sciences/master-tracks/urbanism/",
+      "syllabus_url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/aubs/msc-architecture-urbanism-and-building-sciences/master-tracks/urbanism/",
+      "version_notes": "Official programme page inspected 2026-10-25.",
+      "courses": [
+        "Urbanism track projects"
+      ],
+      "verification_status": "Verified",
+      "source_ids": [
+        "delft-urbanism"
+      ]
+    },
+    {
+      "id": "eth-zurich",
+      "name": "ETH Zurich",
+      "country": "Switzerland",
+      "programme_names": [
+        "MSc Spatial Development and Infrastructure Systems"
+      ],
+      "department": "Civil, Environmental and Geomatic Engineering",
+      "duration": "2 years / 4 semesters standard",
+      "credits": "120 ECTS",
+      "studio_evidence": "Interdisciplinary semester project and thesis; share not stated",
+      "accreditation": "Not audited unless noted in source notes.",
+      "programme_url": "https://ethz.ch/en/studies/master/degree-programmes/architecture-and-civil-engineering/spatial-development-and-infrastructure-systems.html",
+      "syllabus_url": "https://ethz.ch/en/studies/master/degree-programmes/architecture-and-civil-engineering/spatial-development-and-infrastructure-systems.html",
+      "version_notes": "Official programme page inspected 2026-10-25.",
+      "courses": [
+        "Spatial and Landscape Development",
+        "Transport Systems and Behaviour",
+        "Network Infrastructure"
+      ],
+      "verification_status": "Verified",
+      "source_ids": [
+        "eth-reis"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "name": "SPA Delhi",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "SPA Bhopal",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "SPA Vijayawada",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IIT Kharagpur",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IIT Roorkee",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IIT Bombay",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IIT Delhi",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IIT Kanpur",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IIT Madras",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IISc",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "CEPT",
+      "country": "India",
+      "audit_status": "Profile created",
+      "official_url": null
+    },
+    {
+      "name": "TISS",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IIHS",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIUA",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Anna University",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Calicut",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Trichy",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Patna",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "MNIT Jaipur",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "VNIT Nagpur",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Jamia Millia Islamia",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "JNU CSSP",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Delhi University Geography/Urban",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IIIT Hyderabad",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IIRS Dehradun",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Hamirpur",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Rourkela",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Silchar",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Durgapur",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Warangal",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Jalandhar",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Kurukshetra",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Raipur",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NIT Srinagar",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IGDTUW",
+      "country": "India",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "MIT DUSP",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Berkeley",
+      "country": "Global",
+      "audit_status": "Profile created",
+      "official_url": null
+    },
+    {
+      "name": "Harvard GSD",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "UCL Bartlett",
+      "country": "Global",
+      "audit_status": "Profile created",
+      "official_url": null
+    },
+    {
+      "name": "TU Delft",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "ETH Zurich",
+      "country": "Global",
+      "audit_status": "Profile created",
+      "official_url": null
+    },
+    {
+      "name": "Columbia GSAPP",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Penn Weitzman",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Cornell",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NYU Wagner/Marron",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "UCLA",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Michigan",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Georgia Tech",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Toronto",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "McGill",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "LSE Cities",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Oxford",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Cambridge",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Sheffield",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Cardiff",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "KTH",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Copenhagen",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Politecnico di Milano",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "NUS",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Tsinghua",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "HKU",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Tokyo",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Seoul National",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Melbourne",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Sydney",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Cape Town",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Wits",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "ITC Twente",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "IHS Rotterdam",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Auckland",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "São Paulo",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Chile",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Philippines",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Ghana",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    },
+    {
+      "name": "Nairobi",
+      "country": "Global",
+      "audit_status": "Queued; no programme claim made",
+      "official_url": null
+    }
+  ]
+}

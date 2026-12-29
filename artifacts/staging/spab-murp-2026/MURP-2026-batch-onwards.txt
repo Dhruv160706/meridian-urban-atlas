@@ -1,0 +1,3994 @@
+
+
+=== PAGE 1 ===
+ M. Plan- URP – Scheme and Syllabus 
+ 
+ 
+ 
+Masters of Planning: Urban & 
+Regional Planning (M.Plan- URP)  
+Scheme and Syllabus 
+((Approved in 55th meeting of BOG held on 03.2 2025) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+April 2025 
+ 
+Department of Urban and Regional Planning 
+School of Planning and Architecture, Bhopal 
+Neelbad Road, Bhauri, Bhopal - 462030, Madhya Pradesh (M.P.), INDIA
+
+=== PAGE 2 ===
+ M. Plan- URP – Scheme and Syllabus 
+PREFACE 
+SPA Bhopal has been offering the M. Plan (URP) programme as its flagship programme since 2010.  
+Since the early days, the programme as well as the student profile has been evolving. In recent years, it has been noticed that while the MURP 
+programme is the most sought-after postgraduate programme in SPA Bhopal, receiving many applications and running to full capacity, there is a 
+need to make it more flexible and industry ready. 
+ With the implementation of the NEP 2020, the need to restructure the programme was further strengthened. An integrated B. Plan – M. Plan 
+Dual Degree programme was envisaged and launched in 2025. The MURP programme also has been revised to allow flexibility of lateral entry 
+from the B. Plan programme.  
+Keeping in mind the main tenants of the NEP 2020, the revised programme for MURP (and last two years of the Integrated B. Plan – M. Plan Dual 
+Degree) focuses on knowledge and skill development, and creating well-grounded individuals, flexible choice-based curriculum and a multi 
+disciplinary approach through Major Specialisations. Taking at least 6 credits in one domain along with Thesis of 21 credits in the same domain, 
+will enable a student to earn a major specialization.  
+The Domains in which a major can be obtained are as follows:  
+A: Regional & Metropolitan Planning  
+B: Spatial Data Analysis & Urban Informatics  
+C: Real estate & Infrastructure  
+D: Planning Theory & Policy.  
+Other domains may be added later based on relevance to upcoming research and industry demand. The programme hopes to bridge the gap 
+between academia and industry. 
+  
+
+=== PAGE 3 ===
+ M. Plan- URP – Scheme and Syllabus 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   3 
+Structure of M. Plan (URP) based on NEP 2020  
+ 
+ Year Course Exit Option Cumulative 
+Credits 
+Competency  
+ 
+Possible employment 
+1 First Year 
+MURP 
+PG Diploma in 
+URP 
+40 Spatial Planning & Research Planning Organisations 
+2 Second year 
+MURP 
+M. Plan (URP) 80 Urban & Regional Planning with 
+Industry or Research competence 
+with advanced knowledge, skills 
+and specialization 
+Think tanks, academia, research and 
+planning organisations 
+ 
+ 
+Note: The students exiting with a B.Sc. (Spatial Planning) Degree from SPA Bhopal have the option of joining the MURP programme at a later 
+date and obtaining either a 1-year PG Diploma  and the students exiting with a 4-year B. Plan Degree can join at a later date to obtain a 2-year 
+M. Plan Degree, after fulfilling all requirements of entrance and qualification examinations.  
+UG Students from other institutions joining the MURP Programme have the option of completing a 1 year PG Diploma or a 2 year Degree 
+programme. At the time of admission, the eligibility would be checked for both options and separate exams would be conducted for both.  
+ 
+Note: Both multiple entry and exit may be as per NEP 2020 and NHEQF (National Higher Education Qualifications Framework). 
+Reference: National Higher Education Qualifications Framework (NHEQF), University Grants Commission May 2023 
+ 
+ 
+ 
+ 
+  
+
+=== PAGE 4 ===
+ M. Plan- URP – Scheme and Syllabus 
+First Year – First semester 1A (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   4 
+MURP: FIRST YEAR – 1ST SEMSTER (1A+1B)  
+First Year – 1st Semester (M. Plan – URP) 
+Category Learning Domain Subject Code Subject Credits Method of Evaluation 
+SEMESTER – 1A 
+MURP First Year – 1stSemester (Tentative dates 1st August – 30th September of the Academic year) 
+CORE Knowledge MPUR2101 Planning History and Theory 2 WR 
+CORE Knowledge MPUR2102 Housing & Environment 2 WR 
+CORE Skill + Knowledge MPUR2103 Transport & Infrastructure Planning 2 WR 
+SOCIAL SCIENCES & 
+HUMANITIES Skill + Knowledge MPUR2104 Demography and Statistics 2 WR 
+SOCIAL SCIENCES & 
+HUMANITIES Knowledge MPUR2105 Economics and Sociology 2 WR 
+SEMESTER – 1B 
+Common Courses for MURP and Dual Degree students (Tentative dates 1st October – 30th November of the Academic year) 
+PLANNING LAB Comprehensive Learning MPUR2106 Integrated Studio (Sectoral thrust based) 6 VV 
+SKILL & TECHNIQUES Skill + Knowledge MPUR2107 Planning Techniques 2 WR+VV 
+SKILL & TECHNIQUES Skill MPUR2108 Fundamentals of GIS and Remote Sensing 2 WR+VV 
+    20 Total Credits 
+  
+
+=== PAGE 5 ===
+ M. Plan- URP – Scheme and Syllabus 
+First Year – First semester 1A (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   5 
+ 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly Periods  Credits Learning 
+Domain  
+Planning History and Theory 
+(1A) MPUR - 2101 Lecture and Assignment Written Exam 2 2 Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge to enable 
+students: 
+ To understand critically the 
+role and application of 
+theory in spatial planning 
+ Processes that led to 
+different settlement 
+characteristics historically 
+to present time 
+ Evolution of planning 
+theories and typology 
+ Role of planning and 
+planner in Global South 
+contexts 
+Module 1: City in History  
+Settlement Formation and Growth as a response to 
+Social, Economic, Religious, Political and Cultural needs; 
+Need for Civic Planning; Evolution of the built 
+environment, Modernism to Post Modernism its 
+influence on city Planning 
+Module 2: History and Theory 
+Understanding Theory; Paradigm shifts in Planning 
+theory with time and context; Urban planning in 
+response to political ideologies; Approaches in Planning 
+- Advocacy Planning, Pluralism and Equity Planning etc. 
+Global North and South debate; Global South theories 
+Module 3: Isms as a lens to research cities 
+Industrialism, Modernism, Post Modernism, Capitalism, 
+colonialism, Post-colonialism, Feminism, Marxism and 
+Urban Planning. 
+Module 4: Theories of Urban & Regional Settlement 
+Systems 
+Concentric Zone Theory; Sector Theory; Multiple Nuclei 
+Theory; Central Place Theory; Growth Poles and 
+Centres; Gravity Model, Land Value; Sponge City; Five-
+minute City; Tactical Urbanism and other contemporary 
+Theories 
+Module 5: Contemporary Planning in the Global South 
+Colonial and post-colonial era; Globalization and its 
+impact; Sustainability and climate change in spatial 
+planning; Variegate Urbanism Theories 
+Upon the completion, 
+students would be able to:   
+ Evoke a critical 
+understanding of how cities 
+function and the role of 
+planning and planner in it 
+ Explain changes in city 
+forms over time in history 
+and draw upon the lessons 
+to form appropriate 
+approaches in planning 
+discourses 
+ Explain the changes in 
+planning thoughts and 
+various theories as a 
+response to changing 
+contexts  
+ Engage in discourses and 
+apply various contemporary 
+and upcoming concepts of 
+city form and planning 
+while preparing strategies 
+and plans for developing 
+city and region 
+ 
+ Fainstein, S., & Campbell, S. (2003). Readings in planning theory. 
+Blackwell Publishers. 
+ Taylor, N. (2007). Urban planning theory since 1945. Sage. 
+ Allmendinger, P. (2009). Planning theory. Palgrave Macmillan. 
+ Rao, M. P. (2012). Urban planning theory and practice. CBS Publishers 
+& Distributors Pvt. Ltd. 
+ Faludi, A. (1973). A reader in planning theory. Butterworth-
+Heinemann Ltd. 
+ Brooks, M. P. (2002). Planning theory for practitioners. Planners 
+Press, American Planning Association. 
+ Archibugi, F. (2008). Planning theory: From the political debate to the 
+methodological reconstruct. Springer. 
+ Healey, P. (n.d.). Planning theory. Pergamon Press. 
+ Castells, M. (1999). The information city. Blackwell Publishers. 
+ Sassen, S. (1991). The global city. Princeton University Press. 
+ Levy, J. M. (2012). Contemporary urban planning. Pearson. 
+ Brunn, S. D., et al. (2011). Cities of the world: World regional urban 
+development. Rowman & Littlefield Publishers. 
+ Kostof, S. (2005). City assembled: The elements of urban form 
+through history. Thames and Hudson. 
+ Levy, J. M. (2011). Contemporary urban planning. Longman. 
+ Hall, P. (2014). Cities of tomorrow: An intellectual history of urban 
+planning and design in the twentieth century. Wiley-Blackwell. 
+ Weber, R., et al. (2015). The Oxford handbook of urban planning. 
+Oxford University Press. 
+ Gallion, A. B., & Eisner, S. (1983). Urban pattern: City planning and 
+design. CBS Publishers. 
+ Phatak, V. (2024). Planning for India’s urbanisation. CEPT University 
+Press. 
+ Ashcroft, B. (2005). Postcolonial studies reader. Routledge. 
+ Lefebvre, H. (1991). The production of space. Blackwell Publisher. 
+ Mumford, L. (1972). The city in history: Its origins, its transformations, 
+and its prospects. Harcourt, Brace & World. 
+
+=== PAGE 6 ===
+ M. Plan- URP – Scheme and Syllabus 
+First Year – First semester 1A (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   6 
+ 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly Periods  Credits Learning Domain  
+Housing & Environment 
+(1A) MPUR – 2102 Lecture and Tutorial Written Exam  2 2 Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+Housing: 
+The objective of this course 
+is to familiarize students 
+with a wide spectrum of 
+aspects related to housing 
+viz., housing Situation, 
+housing needs, housing 
+Typologies, Housing 
+legislations and relevant 
+methods for formulating 
+housing strategies for a 
+city. The course is 
+introductory in nature, 
+aimed at providing basic 
+knowledge of issues of 
+urban development 
+relevant to housing 
+planning in India. 
+Environment: 
+To initiate the students to 
+a discreet understanding of 
+the environment and the 
+interactions and inter-
+relationships of all living 
+organisms with the 
+physical surroundings. 
+provide exposure on 
+discussions happening at 
+national and international 
+levels to find ways of 
+integrating it in various 
+stages of settlement 
+planning  
+ 
+Housing: 
+Module 1: Significance and need for Housing Development -
+Significance of Housing in National development, Classification of 
+Housing typology, Housing subsystems and their characteristics: 
+formal and informal housing, public and private sector housing; 
+Housing situation in India, Housing need and Demand assessment 
+and its forecasting. 
+Module 2: Affordable and Informal Housing - Affordable Housing 
+concept, Affordable Housing Policy, Emerging thoughts. Slums 
+and Informal Housing - Informal Housing Typologies, Parameters 
+to categorize informal Housing for interventions, various 
+approaches, current policies and schemes for improving Informal 
+Housing. 
+Module 3: Policy and Public intervention in Housing - National 
+Housing Policy, changes in approaches to Housing interventions, 
+legal and Institutional framework for Housing in India. Housing 
+Strategy for a city- Housing action plan, Housing and Real estate 
+scenario, relevant case studies of different category of Housing. 
+Environment: 
+Module 4: Man, and Environment - Changing perspectives in 
+man-environment relationship with focus on resource depletion 
+and pollution; Eco-systems and their relevance to environment, 
+resources and human settlements; Ecosystem services  
+Module 5: Sustainable Development - Sustainable development; 
+Urban Ecology; Urban eco system approach; Climate change and 
+its linkages with human settlements; Brief introduction of key 
+concepts of climate change.  
+Module 6: Tools and Techniques for - Overview of procedures, 
+methods and techniques to conduct Environmental Impact 
+Assessment (EIA); Strategic Environment Assessment; Integrative 
+natural resource planning at different levels. 
+ 
+Upon the completion, students 
+would be able to:   
+Housing: 
+ Students would be able to 
+develop basic understanding 
+Housing situation in India 
+and its relationship with 
+overall development. 
+ Students would be able to 
+develop basic skills to assess 
+Housing need and demand 
+for any city with the help of 
+basic statistics. 
+ Course would help the 
+students in understanding 
+housing policy of any 
+country. 
+ Finally, students would be 
+able be develop strategy for 
+Housing for any given city as 
+a planner. 
+Environment: 
+ Comprehend the adverse 
+impacts of social, cultural 
+and economic activities 
+being carried by human 
+beings on the environment.  
+ Analyse the existing 
+conditions from the 
+perspective of conserving 
+natural resources for spatial 
+planning exercises 
+Housing: 
+ Gandotra, V., Shukul, M., Jaju, N., & Jaiswal, N. (2009). Housing: 
+Changing needs and new directions. Authors Press. 
+ Pugh, C. (1990). Housing and urbanisation: A study of India. 
+Sage Publications. 
+ Sarkar, P. K. (n.d.). Housing laws in India: Problems and 
+remedies. Eastern Law House Private Ltd. 
+ Lund, B. (n.d.). Understanding housing policy. The Policy Press. 
+ Durand-Lasserve, R., & Royston, L. (n.d.). Holding their ground: 
+Secure land tenure for the urban poor in developing countries. 
+Earthscan Publications. 
+ Baken, R. J. (n.d.). Plotting, squatting, public purpose and 
+politics: Land market development, low income housing and 
+public intervention in India. King’s SOAS Studies in Development 
+Geography. 
+Environment: 
+ Gadgil, M., & Guha, R. (1995). Ecology and equity: The use and 
+abuse of nature in contemporary India. Penguin. 
+ Odum, E. P., Barrett, G. W., & Brewer, R. (2004). Fundamentals 
+of ecology. Thomson Brooks. 
+ Gilbert, O. L. (1989). The ecology of urban habitats. Chapman & 
+Hall. 
+ Wheeler, S. M., & Beatley, T. (Eds.). (2014). The sustainable 
+urban development reader (3rd ed.). Routledge. 
+ Potschin, M., Haines-Young, R., Fish, R., & Turner, R. K. (Eds.). 
+(2016). Routledge handbook of ecosystem services. Routledge. 
+ Morris, P., & Therivel, R. (2010). Methods of environmental 
+impact assessment (3rd ed.). Routledge. 
+ Wilson, E., & Piper, J. (2010). Spatial planning and climate 
+change. Routledge. 
+
+=== PAGE 7 ===
+ M. Plan- URP – Scheme and Syllabus 
+First Year – First semester 1A (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   7 
+ 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly Periods  Credits Learning 
+Domain  
+Transport and 
+Infrastructure 
+Planning (1A) 
+MPUR - 2103 Lectures and Tutorials Written Exam 2 2 Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+Urban Physical 
+Infrastructure 
+Planning 
+The focus of the 
+Infrastructure 
+Planning course is on 
+principles of design of 
+physical infrastructure 
+(utilities and services) 
+in urban context and 
+familiarising with 
+Indian standards of 
+design. The course will 
+focus on acquainting 
+students to existing 
+practices and latest 
+innovations. 
+ 
+Urban Road 
+Transport Planning 
+The objective of 
+Transport Planning is 
+to develop basic 
+understanding on 
+transport and traffic 
+issues. Students will 
+be familiarized with (i) 
+geometric design of 
+road networks and (ii) 
+traffic characteristics. 
+Techniques of data 
+collection and analysis 
+would be taught as 
+part of this course. 
+Module 1: Introduction to Infrastructure Planning 
+Definition, attributes, character and types of Infrastructure; Objectives of 
+Infrastructure Planning; Role of Planner in Urban Infrastructure Planning process; 
+Status of Infrastructure Planning practices and Its Implications on development 
+and sustainability of urban physical infrastructure; Familiarizing to IRC Codes, 
+CPHEEO Manuals, SWM Rules and other standard guidelines 
+Module 2: Introduction to Transport Planning 
+Overview of Transportation Systems, Modes, Design and Operating 
+Characteristics; Classification of Urban and Regional Roads, Types of Road 
+Networks; Road Geometries and Road Components; study of Road Intersections, 
+Rotaries and Street infrastructure 
+Module-3: Traffic Surveys and Traffic Management Studies 
+Study Area Delineation, Traffic Analysis Zones, Sampling of Travel Methods, 
+Survey Techniques (Traffic Volume Count, Origin Destination, Spot Speed, Speed 
+and Delay etc.);  
+Traffic Management- Existing Organizational and Legal Framework; Traffic 
+demand study and Management Techniques; Four stage modelling with concepts 
+of Trip Generation & Distribution; Morden Traffic Management Practices  
+Module 4: Parking, NMT and Pedestrian Infrastructure 
+Onsite and Offsite Parking, Parking IRC norms and other standards, Parking issues 
+and innovative practices; Classification, need, design standards and innovations in 
+Non-Motorized Transport (NMT) and Pedestrian infrastructure 
+Module 5: Urban Water Supply Systems 
+Water Supply Systems- Surface and Ground Water Sources, Factors Affecting 
+Water Demand for Various Land Uses  Quantity Requirements; Water Supply 
+Service Chain: Collection, Treatment, Conveyance & Distribution of Water; Case 
+Study discussions on best practices; Basic planning features for Electricity & Tele-
+communications.  
+Upon the completion, 
+students would be able 
+to:   
+ Explain the role of 
+public health in urban 
+planning 
+ Plan for road networks 
+and urban traffic with 
+understanding of 
+geometric design 
+elements and its 
+relationship with land-
+use, built-up, activities 
+etc. 
+ Plan for water supply 
+based on existing norms 
+and standards 
+ Prescribe the normative 
+sanitation option 
+ Appreciate the relative 
+advantages/disadvanta
+ges of various sewage 
+disposal options  
+ Plan for integrated 
+municipal solid waste 
+management 
+ 
+Transport Planning: 
+ Indian Roads Congress (IRC), Urban Transport 
+Infrastructure Planning and Engineering Consultants 
+(UTIPEC), & Institute for Transportation and 
+Development Policy (ITDP). (n.d.). IRC codes, UTIPEC and 
+ITDP guidelines. 
+ Kadiyali, L. R. (2006). Traffic engineering and transport 
+planning. Khanna Publishers. 
+ Papacostas, C. S., & Prevedouros, P. D. (2001). 
+Transportation engineering and planning. PHI Learning. 
+ Hutchinson, B. G. (1985). Principles of urban transport 
+systems planning. McGraw-Hill. 
+ Jain, A. K. (2010). Urban transport: Planning and 
+management. APH Publishing. 
+ Justo, C., & Khanna, S. (2006). Highway engineering . 
+TMH. 
+Urban Physical Infrastructure Planning: 
+ Garg, S. K. (2013). Water supply engineering . Khanna 
+Publishers. 
+ Central Public Health and Environmental Engineering 
+Organisation (CPHEEO). (n.d.). CPHEEO manuals on 
+water supply, sewerage, solid waste management 
+systems. 
+ AIILGS Reader. (2015). Urban planning manual . All 
+India Institute of Local Self Government. 
+ Peavy, H. S. (1985). Environmental engineering . Tata 
+McGraw-Hill. 
+ Morgan, C. S. (1991). Regulation and the management 
+of public utilities. Gale. 
+ Jain, A. K., Jain, A. K., & Punmia, B. C. (2006). Water 
+supply engineering: Environmental engineering – I . 
+Laxmi Publications. 
+ Sanoop, P. K. G., & Sasikumar, K. (2013). Solid waste 
+
+=== PAGE 8 ===
+ M. Plan- URP – Scheme and Syllabus 
+First Year – First semester 1A (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   8 
+ Module 6: Urban Sanitation System 
+Sewerage System – Sewage Collection, Treatment and Disposal Methods and their 
+Advantages and Disadvantages; calculations of Quantity of Sewage; Principles of 
+design of Sanitary Sewer System Network; Case Study of Innovative Approaches of 
+Sewage Disposal  
+Storm Water Drainage System- Layout and Design of Storm Water Networks; 
+General Considerations, Inlets, Self-Cleansing Velocity, Non-Scouring Velocity, 
+Physical Layout, Design Principles 
+Solid Waste Management System- Elements of Solid Waste Management, 
+Classification and Characteristics of Solid Wastes; Collection, Storage, 
+Transportation, Treatment, Recycle-Reuse and Disposal of Solid Wastes; SWM 
+Issues and best practices 
+management. PHI Learning. 
+ Dewan, S. (2006). Solid waste management. Discovery 
+Publishing House. 
+ 
+  
+
+=== PAGE 9 ===
+ M. Plan- URP – Scheme and Syllabus 
+First Year – First semester 1A (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   9 
+Subject Name  Subject Code  Mode of Instruction Method of 
+Evaluation 
+Number of 
+Weekly 
+Periods  
+Credits Learning Domain  
+Demography and 
+Statistics (1A) MPUR – 2104 Lecture, Guided Practice and Group Exercise Written Exam 2 2 Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+The objective of the 
+course is to inculcate: 
+Demography 
+ Sources of 
+demographic data  
+ Different aspects of 
+population 
+composition and 
+distribution  
+ Various methods of 
+population projection  
+ Different aspects of 
+migration 
+ Concept of 
+urbanization and 
+settlement system 
+Statistics 
+ The appreciation of 
+the importance of 
+statistics in Planning 
+ The cardinal principles 
+in tabulation and 
+diagrammatic 
+representation of 
+data 
+ The understanding of 
+measure of 
+dependency between 
+variables 
+ The understanding of 
+measure of causal 
+relationship between 
+variables  
+ the understanding of 
+different types of 
+sampling 
+Demography 
+Module 1: Introduction to Demography 
+Demography – definition and variables – fertility, mortality and migration, factors associated with 
+them; Mortality measure – crude, specific and standardised death rate; Fertility measure – crude 
+birth rate, general and age specific fertility rate; Types of Migration; Determinants of migration; 
+Migration-causes and consequences of population movement, Impact of migration; Sex 
+composition; Age composition; Age sex pyramid; Population composition by education and 
+occupation (LFPR, WFPR) 
+Module 2: Population data Source and Projection  
+Nature and sources of demographic data – civil registration method, census, sample surveys, etc. 
+Different Methods of Population Projection: dependency ratio; concept of demographic dividend, 
+Extrapolation and Interpolation. Innovative methods of population projection for areas not 
+demarked in administrative boundaries. 
+Module 3: Urbanization and Settlement System  
+Concepts of urbanization; urbanization process as influenced by socio-cultural, political, economic 
+and administrative factors; urbanization trend; Settlement system and pattern/hierarchy, primate 
+city, rank-size rule, central place concept, concepts of complementary area, central goods and 
+services, range, threshold etc. 
+Statistics 
+Module 4: Descriptive Statistics 
+Relevance of Statistics in Planning. Organising Data: classification and tabulation; Measures of 
+Central Tendency and Dispersion (mean, median, mode, range, upper and lower quartiles, variance, 
+and standard deviation) Sampling: Definition and Types; Calculation of Sample Size. 
+Module 5: Inferential Statistics (I) 
+Application of Standardisation and normalisation in the planning domain. Principal Component 
+Analysis, Chi-square test, T-test etc. and other such statistical tests for inferences with relevance in 
+the field of planning with examples. 
+Module 6: Inferential Statistics (II) 
+Dependency and Causal Relationship Amongst Variables: Measures of Correlation and Regression; 
+Upon the 
+completion, 
+students would be 
+able to:   
+Demography  
+ Read Census of 
+India Tables and 
+NSSO Data  
+ Prepare age-sex 
+pyramid and 
+calculate LFPR / 
+WFPR  
+ Project 
+population  
+ Calculate 
+different 
+parameters of 
+demography  
+Statistics 
+ Tabulate data 
+ Represent data 
+diagrammaticall
+y 
+ Find the causal 
+relationship 
+between 
+variables 
+ Determine the 
+appropriate 
+methods of 
+sampling 
+ Determine the 
+sample size 
+ Apply statistical 
+analysis tools 
+Demography: 
+ Cox, P. R. (1976). Demography. Cambridge 
+University Press. 
+ Srivastava, S. C., et al. (2004). Studies in 
+demography. Anmol Publishers. 
+ Seraw, W. J. (1984). Introduction to applied 
+demography: Data sources and estimation 
+technique. Sage Publishers. 
+ Chandna, R. C. (1996). Geography of 
+population – Concepts, determinants, and 
+pattern. Kalyan Publishers. 
+ Agarwal, S. N. (1972). India’s population 
+problems. Tata McGraw-Hill Co. 
+ Bogue, D. J. (1969). Principles of 
+demography. John Wiley. 
+Statistics: 
+ Levin, R. I., et al. (2011). Statistics for 
+management. Pearson. 
+ Gujarati, D. (2007). Econometrics. Tata 
+McGraw-Hill. 
+ Sharma, J. K. (2010). Quantitative methods: 
+Theory and applications. Macmillan. 
+ Hammond, R., et al. (1975). Quantitative 
+techniques in geography – An introduction. 
+Oxford University Press. 
+ Majumdar, P. K. (2010). Applied statistics. 
+Rawat Publications. 
+ Taylor, J. K., & Cihon, C. (2004). Statistical 
+techniques for data analysis. Chapman and 
+Hall / CRC. 
+
+=== PAGE 10 ===
+ M. Plan- URP – Scheme and Syllabus 
+First Year – First semester 1A (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   10 
+ 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Economics and Sociology (1A) MPUR – 2105 Lecture and Assignment Written Exam  2 2  Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge to enable students 
+to: 
+ Articulate the fundamental 
+laws of economics and the 
+features of NEG 
+ Explain the relevance of 
+economics in 
+comprehending various 
+urban aspects 
+ Define urban data and their 
+usage in understanding the 
+urban dynamics  
+ The genesis of urban 
+sociology  
+ The role of urbanization in 
+social alienation  
+ Urban enclaves, ghettos 
+and gentrification  
+ Different parameters of an 
+inclusive city 
+Module 1: Urban Functions and Economic Laws 
+Laws of demand and supply; Elasticity of demand; Urban 
+functions; Breakeven point; New Economic Geography (NEG)  
+Module 2: Economics in Different Urban Aspects 
+Land economics; Environmental economics; Transport 
+economics; Housing economics; Water economics; Circular 
+economics  
+Module 3: Measuring the Urban  
+Urban economic density; Urban sprawl; Agglomeration and 
+externalities; Urban economic data and their uses 
+Module 4: Sociology and Urbanization  
+Industrial Revolution and the Birth of Urban Sociology; Socio-
+Economic and Cultural Processes of Urbanization and its 
+Effects on Social Alienation; Class Formation and the 
+Production or Destruction of Collective and Individual 
+Identities (Sanskritisation and Brahminisation)  
+Module 5: Human Ecology and Urbanism  
+Human Ecology; Urbanism; The Chicago School and Urban 
+Sociology; Elitism and Power of Place; Urban Enclaves and 
+Ghettos; Fear and Disorder; Gentrification; Integration and 
+Segregation; Race and Ethnicity  
+Module 6: Sociology of Globalized and Inclusive Cities  
+Inclusive Cities: Definition; Elements of Inclusivity; Sociology of 
+Gender; Urban Crime; Sociological Impact of Globalization 
+Upon the completion, students would 
+be able to:   
+ Estimate the breakeven point and 
+elasticity of demand for multiple 
+urban services and products  
+ List the salient features of economic 
+laws in different urban aspects 
+ Measure the spatial dynamics of 
+urbanisation using urban data 
+ Relate the different underlying 
+processes in urbanization  
+ Appreciate the ramifications of class 
+formation  
+ List the imperatives of gentrification  
+ List the imperatives of an inclusive 
+city  
+ List the sociological imperatives in 
+the planning of a globalised city 
+ O’Sullivan, A. (1990, 2019). Urban economics (9th 
+ed.). Irwin/McGraw Hill. 
+ Brueckner, J. K  (2011). Lectures on urban economics. 
+ De Groot, H. L. F. (2014).Cities and the urban land 
+premium. 
+ McDonald, J., & McMillen, D. (Eds.). (2010). Urban 
+economics and real estate: Theory and policy. 
+ O’Flaherty, B. (2005). City economics. Harvard 
+University Press. 
+ United Nations, Department of Economic and Social 
+Affairs, Population Division. (2018). World 
+urbanization prospects: The 2018 revision, highlights. 
+ Kahn, M. E. An introduction to urban economics. 
+ Vickerman, R. W. (1983). Urban economics. Heritage 
+Publishers. 
+ Calhoun, C., & Rojek, C. (Eds.). (2005). Sage 
+handbook of sociology. Sage. 
+ Osborne, R., & Van Loon, B. (2007). Introducing 
+sociology. Icon Books. 
+ Sharma, R. K. Urban sociology. 
+
+=== PAGE 11 ===
+ M. Plan- URP – Scheme and Syllabus 
+First Year – First semester 1A (M. Plan - URP) 
+Department of urban and Regional Planning, School of Planning and Architecture, Bhopal     11 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Integrated Studio Planning 
+Lab (Sectoral Thrust based) 
+(1B) 
+MPUR – 2106 Lecture, Guided Practice and Group Exercise Viva Voce 12 6 Comprehensive Learning 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ To introduce general 
+concepts associated with 
+physical planning  
+ Develop the skills of 
+documentation, data 
+analysis, spatial 
+representation  
+ Application of theory in the 
+sectoral planning process 
+ Technical report writing 
+and visual presentation 
+techniques 
+ 
+ 
+Urban Planning- Perception 
+study, Local Area Planning, 
+linking with higher order 
+physical plans 
+ 
+Rural Planning- Village 
+Development Plan/ 
+Integrated Village Cluster 
+Action Plan 
+ 
+(Sectoral Thrust - Housing, 
+Water System, Sanitation, 
+Transportation, Logistics etc.) 
+ 
+Module 1: Understanding Human Settlement systems 
+Understanding the context of city in regional setting, 
+Delineation of the study area; Study of local economy, 
+demography, geography, physiography, infrastructures, 
+settlement pattern and connectivity, structure of networks 
+and land uses, city form and its visual impact, identification 
+of landmarks and public realms 
+Module 2: Identification of Spatial Growth Trajectory and 
+understanding the existing scenario  
+Population forecasting and its spatial manifestation with 
+growth trends, identification of growth centers and emerging 
+settlement pattern; Data identification, sampling and data 
+collection 
+Modules 3: Identification Developmental Challenges 
+Assessment of urban/rural disparity/diversity; Measuring 
+interdependence; Identifying and assessing development 
+issues  
+Modules 4: Sectoral Analysis 
+Thrust based sectoral data collection and analysis with 
+different suitable methods 
+Modules 5: Planning for local area / village area 
+Local area plan / village area plan 
+Spatial development vision, Planning proposal for context 
+specific selected sectors, institutional mechanism and 
+appropriate regulations to achieve the vision of the plan 
+ 
+Upon the completion, students would 
+be able to: 
+ Delineation of study area 
+ Understanding of study area 
+ Base map preparation and resource 
+endowments 
+ Identify the potential development 
+trajectory  
+ Identify the emerging settlement 
+pattern / growth centres  
+ Identify the sectoral problems  
+ Calculate the infrastructural needs at 
+urban/rural level across sectors 
+ Dev, R. (2014). Local area planning in India. 
+CreateSpace Independent Publishing Platform. 
+ Sharma, S. N. (2013). Participatory planning in plan 
+preparation. SureShot POST Online Publishing. 
+ Winata, T., & Dias, H. D. (1991). GIS for local area 
+planning (Vol. 1). Asian Institute of Technology. 
+ Barton, H. (2017). City of well-being: A radical guide 
+to planning. Oxon: Routledge. 
+ Blakely, E. J., & Bradshaw, T. K. (n.d.). Planning local 
+economic development: Theory and practice(online 
+article). 
+ AITP. (n.d.). Planning techniques. Reader on Institute 
+of Town Planners India. 
+ Ministry of Urban Affairs and Employment, 
+Government of India. (n.d.). URDPFI guidelines, 
+Volume 1. New Delhi. 
+ Bhatta, B. (2010). Analysis of urban growth and 
+sprawl from remote sensing data. Springer Science & 
+Business Media. 
+ Burgess, R. (Ed.). (2014). The new urban planning: 
+The challenges of urban renewal and spatial 
+planning. Springer. 
+ Crawford, J. (Ed.). (2013). Urban planning and the 
+development process (2nd ed.). Routledge. 
+ Cullingworth, J. B., & Nadin, V. (2006). Town and 
+country planning in the UK (14th ed.). Routledge. 
+  
+
+=== PAGE 12 ===
+ M. Plan- URP – Scheme and Syllabus 
+First Year – 1st Semester 1A (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   12 
+Subject Name  Subject Code  Mode of Instruction Method of 
+Evaluation 
+Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Planning Techniques (1B) MPUR – 2107 Lecture, Guided Practice, and group Exercise Written Exam and Viva Voce 2 2 Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+The objective of the course is 
+to inculcate the 
+understanding of: 
+ Data set required for 
+undertaking studies for 
+different types and levels of 
+planning 
+ The salient features of 
+different types of data 
+collection techniques. 
+ Techniques to analyse 
+qualitative and quantitative 
+data. 
+ 
+At the end of the course 
+student should be able to use 
+the techniques in respective 
+studio works.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Module 1: Introduction to Planning Techniques 
+Basic Terminologies; spatial and graphical representation of spatial and non-
+spatial data; Residential and Non-Residential Density Patterns and Analysis; base 
+map preparation; Representation of Spatial Data; Choice of Appropriate Scales: 
+Graphical, Linear and Areal Scales; Contents of Base Maps at Various Scales; 
+Notations - Basic Disciplines of Maps; Introduction to DCRs, URDPFI and other 
+planning standards.  
+ 
+Module 2: Types of Plans 
+Levels of Planning; Types of plans according to scale, detailing and thrust; 
+content and data required for Local Area Plan, Master Plan, Regional Plan etc. 
+Methodologies for Preparation of Urban Regional Development Plans, Master 
+Plans, Structure Plan and Strategy Plan etc.; Plan Implementation Techniques.  
+ 
+Module 3 Data Collection, Compilation and Analysis Techniques (Quantitative) 
+Sources of Primary and Secondary Data; Questionnaire Design, Measurement 
+Scale and their Application; Sampling Techniques; Types of Socio-Economic 
+Surveys; Techniques of Conducting Surveys for Land Use, Building Use, Density, 
+Structural Condition of Buildings, Heights of Building, Land Utilization and 
+Physical Features of Land and other quantitative data. 
+ 
+Module 4: Data Collection, Compilation and Analysis Techniques (Qualitative) 
+ 
+Methods of collecting qualitative data; Interviews, Focus Group Discussions, 
+Delphi method etc. Application of Likert scale etc.Approaches to analyse 
+qualitative data. Data format required for analysis in different softwares, Case 
+studies for qualitative data analysis. 
+ 
+Module 5: Advanced Analysis Techniques  
+Advanced analysis techniques for spatial and temporal analysis; Linear 
+Programming, Simulation, Threshold analysis etc. introduction to latest 
+developments in the field.  
+Cluster Analysis; Principal Component and K- means; Analytical Hierarchy 
+Process; Decision Trees; Multi criteria Analysis. 
+Upon the 
+completion, students 
+would be able to: 
+ Delineate the local 
+area 
+ Prepare base map 
+of the local area    
+featuring all 
+physical elements 
+ Calculate 
+population and 
+dwelling    
+densities 
+ Map the cultural 
+and heritage 
+attributes of the 
+local area 
+ Collate land 
+market 
+information about 
+the    local area 
+ Carry out 
+envisioning 
+exercise with the 
+stake holders 
+ Create various 
+development 
+options 
+ Prepare a local 
+area plan 
+ Ramchandran, R. (1992). Urbanisation and urban 
+systems in India. Oxford University Press. 
+ Siddhartha, K., & Mukherjee, S. (1997). Cities, 
+urbanisation and urban systems. Kisalaya 
+Publications. 
+ Glasson, J. (1990). Regional planning. Open 
+University Press. 
+ Knowles, R., & Wareing, J. (1993). Economic and 
+social geography made simple. Rupa and Company. 
+ Lo, C. P., & Yeung, A. K. W. (2002). Concepts and 
+techniques of geographic information systems. PHI 
+Learning Private Limited. 
+ Institute of Town Planners India. (n.d.). Advanced 
+planning techniques for AITP: Reader. 
+ Ministry of Urban Affairs and Employment, 
+Government of India. (2014). URDPFI guidelines 
+volume 1. New Delhi. 
+ Lillesand, T. M., Kiefer, R. W., & Chipman, J. W. 
+(2004). Remote sensing and image interpretation. 
+John Wiley & Sons Ltd. 
+ Bhatta, B. (2010). Remote sensing and GIS. Oxford 
+University Press. 
+ Dale, M. R. T., & Fortin, M. J. (2014). Spatial analysis: 
+A guide for ecologists. Cambridge University Press. 
+ 
+
+=== PAGE 13 ===
+ M. Plan- URP – Scheme and Syllabus 
+First Year – 1st Semester 1A (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   13 
+ 
+ 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Fundamentals of GIS & 
+Remote Sensing (1B) MPUR – 2108 Lecture, Guided Practice, and group Exercise Written Exam and Viva Voce 2 2 Skill 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To inculcate necessary 
+knowledge and skills to 
+enable students: 
+ Understand concept of 
+Remote Sensing and 
+Satellite Images  
+ Perform satellite image 
+interpretation  
+ Apply techniques for 
+environmental monitoring  
+ Understand & interpret 
+hydrology of an area  
+ Perform modelling and 
+basic programming.  
+ 
+Module 1: Introduction to Remote Sensing 
+Definition of Remote Sensing, electromagnetic spectrum; 
+Energy budget; Introduction to Satellite Images: platforms and 
+sensors, bands, types of resolution, Panchromatic vs 
+Multispectral images. 
+ 
+Module 2: Satellite Image Analysis  
+Preprocessing of the data: Georeferencing of an image; Merge 
+& Mosaicing; Image Enhancement techniques. Image 
+Interpretation: Introduction to Erdas Imagine supervised and 
+unsupervised classification. 
+ 
+Module 3: Analysis tools 
+Measuring urban heat island effect (UHIE), Normalized 
+Difference Vegetation Index (NDVI), Normalized Difference 
+Vegetation Build up Index (NDBI), Digital change detection, 
+Hydrological Analysis  
+ 
+Module 4: Introduction to Geospatial Artificial Intelligence 
+(GeoAI) 
+Introduction to GeoAI, Introduction to Machine Learning (ML), 
+Common ML problem paradigms- classification, regression, 
+clustering, modelling, detection; Integration of ML and GIS.  
+Upon the completion, students would 
+be able to: 
+ Perform pre-processing of satellite 
+data- georeferencing, merge, mosaic. 
+ Perform supervised and 
+unsupervised image classification 
+ Prepare map showing NDVI, NDBI 
+ Prepare change detection maps 
+ Prepare hydrology maps 
+ Apply GeoAI tools 
+ Lo, C. P. (2006). Concepts and techniques of 
+geographic information systems. Prentice-Hall of 
+India Private Ltd. 
+ Ormsby, T. (2010). Getting to know ArcGIS Desktop. 
+ESRI Press. 
+ Price, M. (2015). Mastering ArcGIS. McGraw-Hill. 
+ Lillesand, T., & Kiefer, R. (2015). Remote sensing and 
+image interpretation. Wiley. 
+ Saha, K., & Frøyen, Y. K. (2021). Learning GIS using 
+open-source software: An applied guide for geo-
+spatial analysis. Routledge India. 
+ 
+ 
+
+=== PAGE 14 ===
+ M. Plan- URP – Scheme and Syllabus 
+First Year – 2nd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal 
+ 
+ 
+FIRST YEAR – 2ND SEMSTER (M. Plan-URP) 
+ 
+First Year – 2nd Semester (M. Plan – URP) 
+Category Learning Domain Subject Code Subject Credits Method of Evaluation 
+PLANNING LAB Comprehensive Learning MPUR2201 Regional Planning Lab  5 VV 
+CORE Knowledge MPUR2202 Planning Legislation & Institutional Framework 3 WR 
+CORE Knowledge MPUR2203 Urban Governance and Finance 3 WR 
+CORE Knowledge MPUR2204 Regional Planning and Analysis 3 WR 
+ELECTIVE  MPUR2205 Electives (2)    
+ Skill + Knowledge MPUR2205A  Rural Area Planning & Development 2 WR 
+ Skill + Knowledge MPUR2205B Regional Transport Planning 2 WR 
+ Knowledge MPUR2205C Metropolitan Planning & Management 2 WR 
+RESEARCH Skill + Knowledge MPUR2206 Applied Statistics & Technical Report Writing 2 WR + VV 
+PERSONALITY 
+DEVELOPMENT Values  MPUR2207 
+Theatre, Creative Writing, Dance, Music, Digital 
+Graphics, Photography, Model Making, Public 
+Speaking. Any MOOC Course of Equivalent Credit 
+2 VV 
+ 20 Total Credits 
+ 
+  
+
+=== PAGE 15 ===
+ M. Plan- URP – Scheme and Syllabus 
+ First Year – 2nd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   15 
+ 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Regional Planning MPUR – 2201 Lecture, Guided Practice, Case Study Method, and Group Exercise Viva Voce 10 5 Comprehensive Learning 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Synthesize the knowledge 
+and skills obtained in the 
+core courses on planning in 
+order to prepare a regional 
+plan  
+ Get involved in a practicum 
+to understand the 
+association amongst 
+regional disparity, regional 
+diversity, regional 
+interdependence, regional 
+resource endowments, 
+regional demography, 
+settlement pattern, 
+regional connectivity and 
+regional economy 
+ Propose planning 
+interventions for the 
+holistic development of the 
+region 
+Module 1: Understanding of the Region 
+Delineation of the region; Study of region’s economy, 
+demography, geography, physiography, infrastructures, 
+settlement pattern and connectivity 
+Module 2: Identification Regional Developmental Challenges 
+Measuring regional disparity / regional diversity; Measuring 
+regional interdependence; Identifying and assessing the 
+regional development issues across sectors 
+Module 3: Identification of Regional Growth Trajectory and 
+Spatial Reference  
+Identification of sectors propelling / likely to propel regional 
+growth; Spatial manifestation of regional economic growth: 
+identification of growth centres and emerging settlement 
+pattern 
+Module 4: Planning for Regional Infrastructure 
+Plan proposal for intra and inter regional connectivity; Plan 
+proposal for sectoral land and water distribution; Plan 
+proposal for social, physical and economic infrastructures and 
+services across sectors 
+Module 5: Institutional Mechanism for the Execution of 
+Regional Plan 
+Current structure of regional governance; Issues and 
+imperatives of regional governance architecture; Best 
+practices in regional plan implementation 
+Upon the completion, students would 
+be able to:   
+ Identify the regional problems  
+ Map regional resource endowments 
+ Measure regional interdependence  
+ Identify the potential development 
+trajectory of region’s economy from 
+the region’s gdp data and resource 
+endowments 
+ Identify the emerging settlement 
+pattern / growth centres  
+ Calculate the infrastructural needs at 
+regional level across sectors 
+ Propose spatial and sectoral 
+interventions at regional scale in 
+urban and rural context 
+ Plane, D. A. (Ed.). (2008). Regional Planning. 
+Cheltenham: Edward Elgar. 
+ Wang, X., & Hofe, R. (2007). Research Methods in 
+Urban and Regional Planning. Springer. 
+ Misra, R. P. (2010). Regional Planning – Concepts, 
+Techniques, Policies and Case Studies. New Delhi: 
+Concept Publishing Company. 
+ Glasson, J., & Marshall, T. (2007). An Introduction to 
+Regional Planning. Routledge. 
+ Chandana, R. C. (2015). Regional Planning and 
+Development. Kalyani Publishers. 
+ Chand, M., & Puri, V. K. (2010). Regional Planning in 
+India. New Delhi: Allied Publishers Pvt. Limited. 
+ Hilhorst, J. G. M. (1971). Regional Planning. 
+Rotterdam: University Press. 
+ De Blij, H. J., et al. (2014). Geography: Realms, 
+Regions and Concepts. Hoboken: Wiley. 
+ Qaiyum, A. (2010). Readers’ Volume on Regional 
+Planning and Development. New Delhi: ITPI. 
+ National Institute of Urban Affairs (NIUA). (2004). 
+The Role of Intermediate Towns in Regional 
+Development: A Case Study. New Delhi: NIUA. 
+ Nath, V. K. (Year not found). Regional Development 
+and Planning in India. Concept Publications. 
+ Birch, E. L. (2009). Urban and Regional Planning 
+Reader. Oxon: Routledge. 
+ 
+  
+
+=== PAGE 16 ===
+ M. Plan- URP – Scheme and Syllabus 
+ First Year – 2nd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   16 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Planning Legislation and 
+Institutional Framework MPUR – 2202 Lectures and Assignments Written Exam 3 3 Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+ To examine and explain 
+how laws regulate urban 
+development 
+ Understand the role of the 
+law and legal systems in 
+contemporary urbanism 
+ To appreciate the role of 
+law and policy in realising 
+urban justice 
+ 
+Module 1: Urban development laws in India 
+A Synoptic view of Constitution of India; the 73rd and 74th 
+CAAs; A study of Model legislations and guidelines 
+Module 2: Spatial Planning legislations  
+Institutional evolution and A study of Model legislations and 
+guidelines; Town and country planning acts; Municipal Acts 
+and Development authority Acts; Housing and industrial 
+boards  
+Module 3: Land laws and property administration  
+Institutional evolution; Eminent domain and Land assembly for 
+urban development; Land records and administration and 
+Property development institutions and regulations 
+Module 4: Researching urban law 
+Role of judiciary; Rights based legislations; Judicial activism 
+and adventurism; Re-thinking Justice; Urban Law: A Key to 
+good urban governance 
+Upon the completion, students would 
+be able to: 
+ Draw relevant statutes and 
+legislations pertaining to urban 
+development 
+ Explore spatial dimensions of law 
+ Critically assess rights and justice-
+based land-use planning (responsible 
+land-use planning) 
+ Appreciate cities as sites of political 
+and social power 
+ Basu, D. (2015). Introduction to the Constitution of 
+India. Lexis Nexis. 
+ Ministry of Urban Development, Government of 
+India. (n.d.). Model Municipal Act. 
+ Ministry of Urban Development, Government of 
+India. (n.d.). URDPFI Guidelines. 
+ Town and Country Planning Organization (TCPO), 
+Government of India. (n.d.). Model Town and 
+Country Planning Act. 
+ Shah, U. C. (2015). Planning Legislation. Suvidha Law 
+House Pvt. Ltd. 
+ Relevant copy of legislations and policies provided in 
+class. (n.d.). 
+ Coggin, T., & Madhav, R. (Eds.). (2024). Mapping 
+Legalities: Urbanisation, Law and Informal Work (1st 
+ed.). Routledge. 
+https://doi.org/10.4324/9781003384816 
+ Layard, A. (2020). Researching Urban Law. German 
+Law Journal, 21(7), 1446-1463. 
+https://doi.org/10.1017/glj.2020.85 
+ 
+  
+
+=== PAGE 17 ===
+ M. Plan- URP – Scheme and Syllabus 
+ First Year – 2nd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   17 
+Subject Name  Subject Code  Mode of Instruction Method of 
+Evaluation 
+Number of Weekly Periods  Credits Learning Domain  
+Urban Governance 
+and Finance MPUR – 2203 Lecture and Assignments Written Exam 3 3 Knowledge  
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Appreciate the 
+constitutional 
+sanctity of urban 
+governance 
+institutions in India  
+  Explain the 
+composition and 
+functions of 
+municipal 
+governments and 
+other urban 
+institutions  
+ Relate the context of 
+various urban 
+governance 
+assessment tools 
+  Explain the issues 
+and imperatives of 
+urban governance 
+reforms  
+  Recognize the 
+constitutional 
+provisions of 
+municipal finance 
+  Explain the 
+framework of 
+assessment of 
+municipal fiscal 
+heath 
+ Articulate the 
+innovations in 
+municipal finance 
+Module 1 - Urban Governance In India – The Institutional 
+Architecture 
+Constitutional provision of urban governance; Composition and 
+functions of urban local governments; Composition and functions of 
+statutory urban institutions and parastatals (Metropolitan Planning 
+Committee, Development Authorities, Improvement Trusts, SEZ, etc.) 
+Module 2: Measuring the Performance of Urban Governance 
+Institutions in India – The Tools 
+Municipal Performance Index; Service level benchmarking; Citizens’ 
+charter; Corporatization of municipal services; Service delivery 
+improvement plan; Citizens’ participation in urban governance; e-
+municipal Governance; Report card system; Performance auditing of 
+urban functionaries of urban institutions; Innovations in urban 
+governance management in India: Reference to best practices 
+Module 3: Reforms of Urban Governance Institutions in India 
+Recommendations of Administrative Reforms Commission; 
+Administrative and structural reforms of urban governance 
+institutions; Inter Municipality and Municipality – CBO / NGO 
+partnership; Capacity building of local governance functionaries (An 
+overview) 
+Module 4: Local Government Finance: The Constitutional Provision 
+Constitutional provision for local government finance: Principle of 
+fiscal federalism; Powers and functions of Central Finance 
+Commission and State Finance Commission 
+Module 5: Fiscal and Financial Profile of Urban Governance 
+Institutions in India 
+Municipal finance assessment framework; Appraisal of municipal 
+fiscal heath; Fiscal reforms; Streamlining municipal tax 
+administration; Innovations in municipal finance: monetary exaction 
+and land exactions; Accessing money market and capital market; 
+Municipal budget: an overview; FRBM: an overview 
+Upon the 
+completion, students 
+would be able to:   
+ Compare the 
+functional and 
+institutional 
+differences 
+amongst different 
+urban institutions 
+and organisations 
+ Use the different 
+context specific 
+urban governance 
+management tools  
+ Justify the urban 
+reform issues and 
+imperatives 
+objectively 
+ Evaluate the 
+municipal fiscal 
+scenario 
+quantitatively 
+ Prepare the 
+checklists for 
+accessing money 
+market and capital 
+market by the 
+municipal 
+government 
+ Formulate 
+municipal resource 
+mobilisation 
+roadmap from 
+monetary exaction 
+and land exaction 
+purview 
+ Jha, G. (2018). Fragile urban governance: Evolution, decline, and 
+empowerment of local self-government in India. Manohar Publishers & 
+Distributors. 
+ Vaddiraju, A. K. (2020). Urban governance and local democracy in South 
+India. Routledge India. 
+ Fainstein, C. F., & Kessler, M. (2014). Municipal finances – A handbook for 
+local governments. The World Bank. 
+ Rao, P. S. N., & Srivastava, G. C. (2005). Municipal finance in India - Role of 
+Twelfth Finance Commission. Indian Institute of Public Administration. 
+ Mathur, O. P. (n.d.). India: The challenges of urban governance. National 
+Institute of Public Finance and Policy. 
+ Gopal, N., et al. (n.d.). Local governance in India. Oxford University Press. 
+ Baud, I. S. A., et al. (n.d.). New forms of urban governance in India. Sage 
+Publications. 
+ Mundle, S. (n.d.). Public finance: Policy issues for India. Oxford University 
+Press.. 
+ Oommen, M. A. (n.d.). Fiscal decentralisation to local government in India. 
+Cambridge Scholars Publishing. 
+ Rangarajan, C., et al. (n.d.). Federalism and fiscal transfers in India. Oxford 
+University Press. 
+ Mathur, O. P., et al. (n.d.). Costs and challenges of local urban services: 
+Evidence from Indian cities. Oxford University Press. 
+ Vithal, S., & Sastry, V. (n.d.). Fiscal federalism in India. Oxford University 
+Press. 
+ Mohanty, P. K. (2016). Financing cities in India: Municipal reforms, fiscal 
+accountability and urban infrastructure. Sage Publications. 
+ Rao, C. N. (2016). Urban governance in India. Kalpaz Publications. 
+Note: website of Ministry of Housing and Urban Affairs, Ministry of 
+Commerce, Ministry of Finance (Expenditure Division), Government of India, 
+NIUA, HUDCO, World Bank, UNDP, UN-HABITAT, ADB, NIPFP and refer to the 
+papers by K.C. Sivaramkrishnan, O.P. Mathur, Kala S. Sridhar, P.K. Mohanty, 
+Aromar Revi, Krithi Ramamritham, Partha Mukhopadhyay, Amitabh Kundu, 
+Vidyadhar Phatak and others on municipal finance and urban governance. 
+ 
+
+=== PAGE 18 ===
+ M. Plan- URP – Scheme and Syllabus 
+ First Year – 2nd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   18 
+ 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Regional Planning and 
+Analysis MPUR - 2204 Lecture, Guided Practice, and Group Exercise Written Exam 3 3 Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Synthesize the knowledge 
+and skills obtained in the 
+core courses on planning in 
+order to prepare a regional 
+plan at least at district (as a 
+region) level 
+ Get involved in a practicum 
+to understand the 
+association amongst 
+regional disparity and 
+diversity, regional 
+interdependence, regional 
+resource endowments, 
+regional demography, 
+settlement pattern, 
+regional connectivity and 
+regional economy 
+ Propose planning 
+interventions for the 
+holistic development of the 
+region 
+Module 1:  Concept of Region 
+Concept of region, delineation of the region; types of regions, 
+problem region and regional problems, rational behind 
+regional planning, regional disparity vis -a-vis regional diversity 
+and their measurements. 
+Module 2: Theories of Regional Planning 
+Theories of regional development- balanced growth, 
+unbalanced growth, regional multiplier, input output model, 
+Cumulative causation theory, growth pole theory. 
+Module 3: Regional Analysis 
+Factors and indicators of competitiveness, shift and share 
+analysis, measures of concentration and 
+dispersion/diversification, Shanon’s entropy, Hirchsmen - 
+Herfindahi  
+Module 4: Identification Regional Developmental Challenges 
+Identification of regional growth centres, measuring regional 
+disparity / regional diversity; Measuring regional 
+interdependence; Identifying and assessing the regional 
+development issues across sectors with best practices. 
+Module 5: Planning for Regional Infrastructure 
+Plan proposal for intra and inter regional connectivity; Plan 
+proposal for sectoral land and water distribution; Plan 
+proposal for social, physical and economic infrastructures and 
+services across sectors and in accordance with environment 
+and disaster profile 
+Module 6: Institutional Mechanism for the Execution of 
+Regional Plan 
+Current structure of regional governance; Issues and 
+imperatives of regional governance; Best practices in regional 
+plan preparation and implementation 
+Upon the completion, students would 
+be able to: 
+ Identify the regional problems  
+ Map regional resource endowments 
+ Measure regional interdependence  
+ Identify the emerging settlement 
+pattern / growth centres  
+ Calculate the infrastructural needs at 
+regional level across sectors 
+ Disaster profiling of region 
+ Propose spatial and sectoral 
+interventions at regional scale in 
+urban and rural context minimum at 
+district level 
+ Plane, D. A. (Ed.). (2008). Regional planning. 
+Cheltenham: Edward Elgar. 
+ Wang, X., & Hofe, R. (2007). Research methods in 
+urban and regional planning. Springer. 
+ Misra, R. P. (2010). Regional planning – Concepts, 
+techniques, policies, and case studies. Concept 
+Publishing Company. 
+ Glasson, J., & Marshall, T. (2007). An introduction to 
+regional planning. Routledge. 
+ Chandana, R. C. (2015). Regional planning and 
+development. Kalyani Publishers. 
+ Chand, M., & Puri, V. K. (2010). Regional planning in 
+India. Allied Publishers Pvt. Limited. 
+ Hilhorst, J. G. M. (1971). Regional planning. 
+Rotterdam University Press. 
+ De Blij, H. J., & Others. (2014). Geography: Realms, 
+regions, and concepts. Hoboken. 
+ Qaiyum, A. (Ed.). (2010). Readers’ volume on 
+regional planning and development. Indian Institute 
+of Public Administration (ITPI). 
+ National Institute of Urban Affairs (NIUA). (2004). 
+The role of intermediate towns in regional 
+development: A case study. NIUA. 
+ Nath, V. K. (n.d.). Regional development and 
+planning in India. Concept Publication. 
+ Birch, E. L. (Ed.). (2009). Urban and regional planning 
+reader. Routledge. 
+ 
+  
+
+=== PAGE 19 ===
+ M. Plan- URP – Scheme and Syllabus 
+ First Year – 2nd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   19 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Rural Area Planning and 
+Development MPUR – 2205A Lecture, Guided Practice, and Group Exercise Written Exam  2 2 Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+The objective of the course is 
+to inculcate: 
+ Rural society and its 
+livelihood 
+ Importance of natural 
+resources for rural 
+development 
+ Integration between rural 
+and urban 
+ Rural governance and 
+institutional mechanism 
+ Rural issues and challenges 
+ Rural planning and 
+management approaches 
+Module 1:  Introduction to Rural Livelihood and Settlement 
+Pattern 
+Rural livelihood; socio-economic scenario of rural settlements, 
+skills, non-farm activities, rural-urban linkages; Source of 
+livelihood – land, water, forest, agriculture and allied sector; 
+Rural settlement patter – factors, types, etc. 
+Module 2: Rural Development - Issues and Challenges 
+Issues in rural development; Agri-crisis, rural poverty, 
+education, health, employment; economic infrastructure, 
+drinking water, sanitation, capacity building, peri-urbanization, 
+project implementation, etc. 
+Module 3: Natural Resource Management 
+Irrigarion management; watershed – soil conservation, wet 
+land management, flood plain zoning, water management – 
+drinking and domestic water, rainwater harvesting, integrated 
+energy management, harnessing renewable energy; forest 
+management cases. 
+Module 4: Rural Development Policies and Governance 
+Pre- and post-independence rural policies; five-year plans, 
+Natural resource management policies, livelihood 
+enhancement policies and schemes; structure of rural 
+governance; Panchayati Raj institutions, rural finance, e-
+governance, etc. 
+Module 5: Spatial Village Development Plan 
+Baseline scenario; identification of issues and challenges; data 
+collection process and analysis; planning approaches – 
+stakeholders’ participation; tools and techniques, spatial 
+assessment, preparation of panchayat/village spatial 
+development plan. 
+Upon the completion, students would 
+be able to: 
+ Identify the issues and challenges of 
+the rural development 
+ Carry rural development projects in 
+various areas such as, impact 
+assessment, preparation of 
+management plan, spatial 
+development plan, etc. 
+ RADPFI. (2021). RADPFI Guidelines. 
+ Planning Commission of India. (2012). Twelfth five-
+year plan 2012-17. 
+ Sharma, K. R. (2011). Rural society. Atlantic 
+Publishers & Distributors Pvt. Ltd. 
+ Gupta, R. K. (2017). Rural development in India. 
+Atlantic Publishers & Distributors Pvt. Ltd. 
+ Ahmad, R. (2013). Co-operative & rural development 
+in India. New Century Publications. 
+ Fraser, G. T. (2013). India’s rural transformation and 
+development. In K. Singh (Ed.), Rural development: 
+Principles, policies, and management (pp. 122-150). 
+D.K. Printworld Ltd. 
+ Singh, S. P. (2003). Planning and management for 
+rural development. Mittal Publications. 
+ Narayanaswamy, N. (2009). Participatory rural 
+appraisal: Principles, methods and application. Sage 
+Publications. 
+ 
+  
+
+=== PAGE 20 ===
+ M. Plan- URP – Scheme and Syllabus 
+ First Year – 2nd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   20 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Regional Transport Planning MPUR – 2205B Lecture, Guided Practice, Case Study Method, and Group Exercise Written Exam  2 2 Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Learn the concepts, 
+principles, and frameworks 
+of regional transport 
+planning, focusing on the 
+interdependence of land 
+use and transport systems 
+ Gain expertise in applying 
+modelling techniques to 
+assess travel demand, 
+infrastructure 
+requirements, and regional 
+connectivity. 
+ Acquire the ability to design 
+transport policies and 
+strategies that address 
+regional disparities, 
+enhance mobility, and 
+promote environmental 
+sustainability. 
+ 
+Module 1:  Fundamentals of Regional Transport Planning 
+Definitions and scope; Levels and hierarchy of mobility 
+Planning; transport networks and integration for different 
+modes; Settlement Hierarchy and transport systems; the 
+concept of accessibility-connectivity-mobility 
+Module 2: Regional Transport Systems and Characteristics 
+Freight and Passenger transport system and modes; Factors 
+influencing regional mobility demand; Administrative, 
+demographic, and geographic issues in improving connectivity; 
+Case studies - NHDP, Golden Quadrilateral, UDAN, Sagarmala, 
+etc. 
+Module 3: Data Collection, Analysis, and Modelling 
+GIS and remote sensing applications in data collection, AI tools 
+for data collection (like web scrapping), Periodic reports 
+including LEADS Report, Regional travel demand models, 
+Gravity models, accessibility indices, and network analysis 
+Module 4: Policy Framework and Sustainable Transport 
+Federal and state transport and related policies, 
+Environmental and Social impact assessment for transport 
+projects, Social equity and inclusive urban transport planning, 
+capital/city region transport governance 
+Module 5: Case Studies  
+Delhi-Mumbai Industrial Corridor (DMIC) and Rapid rail 
+projects, Sagarmala, and Bharatmala projects, Multimodal 
+integration and regional transport hubs 
+Upon the completion, students would 
+be able to: 
+ Analyze and evaluate the 
+complexities of regional transport 
+systems, including infrastructure, 
+modes, and policy implications. 
+ Demonstrate proficiency in using 
+tools and techniques for demand 
+forecasting, network analysis, and 
+project appraisal tailored to regional 
+contexts.  
+ Design and propose actionable 
+transport plans that align with 
+regional development goals, 
+addressing economic, social, and 
+environmental challenges. 
+ 
+ Hutchinson, B. G. (1974). Urban transport planning. 
+John Wiley & Sons. 
+ Papacostas, C. S., & Prevedouros, P. D. (2001). 
+Transportation engineering and planning (3rd ed.). 
+Pearson Education. 
+ Hensher, D. A., & Button, K. J. (Eds.). (2008). 
+Handbook of transport modelling (2nd ed.). Emerald 
+Group Publishing. 
+ Chakroborty, P., & Das, A. (2003). Principles of 
+transportation engineering. Prentice Hall of India. 
+ Indian Roads Congress. (1990). IRC 106-1990: 
+Guidelines for capacity of urban roads in plain areas. 
+Indian Roads Congress. 
+ Indian Roads Congress. (1994). IRC SP:41-1994: 
+Guidelines for the design of at-grade intersections in 
+rural and urban areas. Indian Roads Congress. 
+ 
+ 
+  
+
+=== PAGE 21 ===
+ M. Plan- URP – Scheme and Syllabus 
+ First Year – 2nd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   21 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Metropolitan Planning and 
+Management MPUR – 2205C Lecture, Guided Practice, Case Study Method, and Group Exercise Written Exam  2 2 Knowledge  
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+The objective of the course is 
+to inculcate: 
+ Understand the principles 
+and frameworks of 
+metropolitan planning and 
+governance. 
+ Analyze urban 
+infrastructure and service 
+delivery in metropolitan 
+areas. 
+ Evaluate financial 
+mechanisms and 
+governance structures in 
+metropolitan management. 
+ Develop solutions for 
+contemporary metropolitan 
+challenges, including 
+climate resilience, 
+sustainability, and inclusive 
+growth. 
+Module 1:  Introduction to Metropolitan Planning 
+Definition and Characteristics of Metropolitan Regions; Growth 
+of Metropolitan Areas: Global and Indian Context; Theories of 
+Urbanization and Metropolitan Development; Institutional and 
+Legal Framework for Metropolitan Governance in India; 
+Metropolitan Planning vs. City and Regional Planning 
+Module 2: Metropolitan Infrastructure and Services 
+Planning for Transport and Mobility (Public Transit, Road 
+Networks, NMT); Water Supply, Sewerage, and Solid Waste 
+Management; Affordable Housing and Slum Rehabilitation in 
+Metropolitan Areas; Energy and Environmental Sustainability 
+in Metros; Smart Cities and Technology-driven Solutions 
+Module 3: Governance, Finance, and Public Participation 
+Metropolitan Governance Models: Case Studies from India and 
+Abroad; Role of Urban Local Bodies, State, and Central 
+Government; Metropolitan Planning Committees (MPCs) and 
+their Functioning; Financing Metropolitan Development: 
+Public-Private Partnerships, Municipal Bonds; Community 
+Participation and Inclusive Planning 
+Module 4: Challenges and Future Directions 
+Climate Resilience and Disaster Management in Metropolitan 
+Regions; Informal Economy and Livelihoods in Large Cities; 
+Regional Disparities and Urban-Rural Linkages; Policy Reforms 
+for Sustainable Metropolitan Growth; Case Studies: Mumbai, 
+Delhi, Bangalore, and Emerging Metros 
+Upon the completion, students would 
+be able to: 
+ Critically assess metropolitan 
+development policies and 
+governance frameworks. 
+ Propose strategies for efficient 
+infrastructure planning and service 
+delivery. 
+ Analyze financial models for 
+sustainable metropolitan 
+management. 
+ Apply knowledge to real-world case 
+studies and propose data-driven 
+solutions. 
+ Jain, A. K. (2017). Metropolitan planning and 
+management in developing countries. Concept 
+Publishing Company. 
+ Satish, M. K., & Mehrotra, R. (2021). Urban and 
+metropolitan planning in India: Policies, practices, 
+and challenges. Sage Publications. 
+ Hall, P. (2002). Cities of tomorrow: An intellectual 
+history of urban planning and design in the twentieth 
+century. Wiley-Blackwell. 
+ Sclar, E., Lönnroth, M., & Wolmar, C. (2016). Urban 
+access for the 21st century: Finance and governance 
+models for transport infrastructure. Routledge. 
+ UN-Habitat. (2016). The new urban agenda. United 
+Nations Publications. 
+ 
+  
+
+=== PAGE 22 ===
+ M. Plan- URP – Scheme and Syllabus 
+ First Year – 2nd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   22 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of 
+Weekly Periods  
+Credits Learning 
+Domain  
+Applied Statistics and 
+Technical Report 
+Writing  
+MPUR – 2206 Lecture, Guided Practice, and Group Exercise Written Exam and Viva Voce 2 2 Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+The objective of the 
+course is to inculcate: 
+ Understand the 
+basic concepts of 
+statistics and their 
+relevance to urban 
+planning. 
+ Learn how to apply 
+descriptive statistics 
+to urban planning 
+data. 
+ Identify different 
+types of data 
+(nominal, ordinal, 
+interval, ratio). 
+ Grasp the key 
+elements and 
+structure of a 
+technical report in 
+urban planning. 
+Module 1: Introduction to Applied Statistics and Technical Writing 
+Basic concepts of statistics, Descriptive statistics: Measures of central tendency, 
+dispersion, and shape; Importance of statistics in urban planning and decision-making; 
+Types of data: Nominal, ordinal, interval, ratio; Understanding the role of technical 
+reports in urban planning; key features of a technical report, Structure of a report: 
+Title, abstract, introduction, methodology, findings, and recommendations 
+Module 2: Probability and Distributions, Research and Data Presentation 
+Basic probability concepts and rules, Probability distributions: Normal, binomial, and 
+Poisson distributions, Application of probability distributions in urban planning (e.g., 
+traffic flow, population forecasting), Central Limit Theorem, Presenting quantitative 
+and qualitative data effectively, Visual aids: Charts, graphs, tables, and maps in 
+reports, Ensuring clarity and simplicity in presenting complex information 
+Module 3: Inferential Statistics and Literature Review 
+Sampling methods and techniques, Estimation: Point and interval estimates, 
+Hypothesis testing: Null and alternative hypotheses, significance levels, p-values, 
+Applications in urban planning (e.g., testing urban policy effectiveness), Writing a 
+concise introduction and problem statement for urban planning projects,  
+Module 4: Regression, Correlation Analysis, Methodology and Results 
+Simple and multiple linear regression analysis, Understanding correlation and 
+causation, Application of regression models in urban planning (e.g., housing demand 
+prediction, infrastructure analysis), Interpretation of regression coefficients,  
+Module 5:Advanced Statistical Techniques including Software Tools for Statistical 
+Analysis, Editing, Proofreading, and Referencing 
+Non-parametric tests: Chi-square, Mann-Whitney U test, Multivariate analysis 
+techniques, Time series analysis and forecasting, Application in urban planning (e.g., 
+traffic volume forecasting, land-use change modeling), Introduction to statistical 
+software (e.g., SPSS, R, Excel), Data cleaning, analysis, and visualization using software, 
+Interpretation of output and generating reports, Importance of editing and 
+proofreading for technical reports; Common mistakes in technical writing and how to 
+avoid them, Proper referencing and citation techniques for urban planning reports 
+(APA, MLA, Chicago styles) 
+Upon the completion, 
+students would be able to: 
+ Describe the basic 
+concepts of statistics and 
+their role in urban 
+planning. 
+ Apply measures of central 
+tendency, dispersion, and 
+shape in analyzing urban 
+data. 
+ Differentiate between 
+various types of data. 
+ Write the discussion 
+section: analyzing and 
+interpreting findings, 
+Drawing conclusions 
+based on research 
+findings, Providing 
+practical, evidence-based 
+recommendations for 
+ Construct a technical 
+report with the correct 
+structure (e.g., title, 
+abstract, methodology). 
+ Timm, N. H. (2002). Applied multivariate 
+analysis. Springer. 
+ Ewing, R., & Park, K. (2020). Basic quantitative 
+research methods for urban planners. 
+Routledge Taylor & Francis. 
+ Field, A. (2013). Discovering statistics using 
+IBM SPSS statistics. Sage Publications. 
+ Upton, G., & Cook, I. (2014). Oxford dictionary 
+of statistics (5th ed.). Oxford University Press. 
+ Day, R. A., & Gastel, B. (2011). How to write 
+and publish a scientific paper (7th ed.). 
+Cambridge University Press. 
+ Silva, A. E., Heasley, P., Harries, N., & Broeck, 
+P. V. (2015). The Routledge handbook of 
+planning research methods. Routledge Taylor 
+& Francis. 
+ Li, Y., & Zhang, S. (2020). Applied research 
+methods in urban and regional planning. 
+Routledge. 
+ Wang, X., & vom Hofe, R. (2015). Research 
+methods in urban and regional planning. 
+Routledge. 
+ Kothari, C. R. (2004). Research methodology: 
+Methods and techniques (2nd ed.). New Age 
+International Publishers. 
+ Hart, C. (1998). Doing a literature review: 
+Releasing the social science research 
+imagination. Sage Publications. 
+ 
+ 
+
+=== PAGE 23 ===
+ M. Plan- URP – Scheme and Syllabus 
+ First Year – 2nd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   23 
+ 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Personality Development MPUR - 2207 Tutorials Viva Voce - 2  Values  
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+ To develop interests in 
+subjects beyond the 
+curriculum 
+ To practice and excel in 
+some form of visual art, 
+performing art, music, 
+dance etc. to express 
+emotions and enhance 
+imagination 
+ To develop a confident 
+personality capable of 
+expressing and 
+communicating with 
+people. 
+ 
+The student is required to select a Club or Society existing in 
+SPA Bhopal, such as Literary Society, Music Club, Drama Club, 
+Debating, Dancing, Photography, Films, Sketching, etc. in the 
+fifth and sixth semester and undertake tangible projects in the 
+respective clubs. They could also pursue online MOOC courses 
+in subjects related to personality development in the same 
+time period and of equivalent credit. The faculty mentors of 
+the Clubs would progressively evaluate the work being done 
+and the final project outcome would be showcased during the 
+end semester viva-voce examination to a panel of experts.  
+Upon the completion, students would 
+be able to: 
+ Demonstrate some degree of 
+excellence in the activity/activities 
+chosen 
+ Interested to explore further in the 
+activity/ies chosen 
+ Be a more well-rounded and 
+confident individual. 
+ 
+Based on Activity chosen. 
+
+=== PAGE 24 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd  Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal 
+ 
+ 
+ 
+SECOND YEAR – 3RD SEMSTER (M. Plan-URP) 
+ 
+Second Year – 3rd Semester (M. Plan – URP) 
+Category Learning Domain Subject Code Subject Credits Method of Evaluation 
+PLANNING LAB Comprehensive Learning MPUR2301 Urban Development & Projectisation - Planning Lab 5 VV 
+CORE Skill + Knowledge MPUR2302 Land Markets and Real Estate Management 3 WR 
+CORE Skill + Knowledge MPUR2303 Project Planning, Appraisal and Monitoring 2 WR 
+SKILL & TECHNIQUES Skill MPUR2304 Spatial Data Analytics & Visualisation 2 VV 
+RESEARCH Comprehensive Learning MPUR2305 Pre-Thesis Research Design 3 VV 
+ELECTIVE  MPUR2306 Electives (2 credits)    
+ Knowledge MPUR2306A  Planning for Mega Cities 2 WR +VV 
+ Knowledge MPUR2306B Community Planning 2 WR 
+ Knowledge MPUR2306C Urban Redevelopment 2 WR  
+ELECTIVE  MPUR2307 Common Pool Electives (3 credits)    
+ Skill + Knowledge MPUR2307A  Urban Innovations 3 WR 
+ Skill + Knowledge MPUR2307B AI and Big Data in Urban Planning 3 VV 
+ 20 Total Credits 
+ 
+  
+
+=== PAGE 25 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   25 
+ 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Urban Development and 
+Projectization MPUR - 2301 Lecture, Case Study Method, Guided Practice, Group Exercise Viva Voce 10 5  Comprehensive Learning 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ To synthesize knowledge 
+and skills for preparing 
+urban development and 
+project-based plans 
+ To enable students to 
+integrate technical, social, 
+environmental, and 
+economic aspects in urban 
+planning and projectization 
+ To develop competency in 
+preparing implementable 
+urban projects and their 
+financial structuring 
+ To understand stakeholder 
+consultation processes and 
+collaborative planning 
+mechanisms 
+ To enhance skills in 
+preparing master plans and 
+converting proposals into 
+actionable projects 
+ 
+ 
+ 
+ 
+ 
+Module 1:  Regional and Urban Context Analysis 
+Regional Context: Spatial, economic, and demographic 
+overview of the region; Urban Growth Analysis: Identification 
+of growth patterns, urban dynamics, and sectoral challenges; 
+Delineation of the Planning Area: Defining boundaries based 
+on functional, demographic, and administrative criteria; 
+Statutory Framework: Detailed overview of statutory 
+frameworks governing urban development plan in the selected 
+city; Scope and Initial Outline of the Urban Development Plan: 
+Defining the objectives, vision, and broad structure of the 
+Urban Development Plan, and structuring the stages of plan 
+preparation. 
+Module 2: Urban Scenario Mapping and Surveys 
+Base Map Preparation: Creation of base maps with physical 
+and socio-economic data layers; Surveys: Conducting 
+transport, housing, land use, socio-economic, and 
+environmental surveys; Review of DCRs: Evaluation of 
+Development Control Regulations (DCRs) and their spatial 
+implications on urban growth; Analysis of Urban Dynamics: 
+Comprehensive analysis of survey data to identify key urban 
+trends, gaps, and opportunities in areas like housing, 
+transport, economy, and infrastructure 
+Module 3: Visioning and Strategic Framework Development 
+Strategic Focus Areas: Using economic and demographic 
+projections and National/ State Policies to define strategic 
+focus areas; Stakeholder Engagement: Conducting 
+participatory visioning exercises with relevant stakeholders; 
+Strategic Planning Framework: Developing vision statements, 
+goals, and spatial and sectoral priorities; Determination of 
+Planning Approaches: Identifying and selecting appropriate 
+planning methodologies, including strategic planning, 
+participatory planning, or scenario-based approaches, tailored 
+to the specific context of the planning area 
+Upon the completion, students would 
+be able to:   
+ Delineate and Analyze: Students will 
+learn to delineate planning areas, 
+analyze urban dynamics, and identify 
+key trends, gaps, and opportunities 
+ Prepare Frameworks: Gain skills to 
+create base maps, develop strategic 
+planning frameworks, and determine 
+appropriate planning approaches 
+ Develop Proposals: Acquire expertise 
+in preparing revised land use plans, 
+sector-specific policies, and 
+recommendations for Development 
+Control Regulations (DCRs) 
+ Integrate and Implement: Synthesize 
+urban and regional proposals into 
+cohesive plans with phased 
+implementation strategies 
+ Engage Stakeholders: Understand 
+institutional frameworks, governance 
+mechanisms, and participatory 
+approaches for collaborative 
+planning and projectisation. 
+ Here are the references in APA format for the 
+provided list: 
+ UN-Habitat. (2011). Cities and climate change: 
+Global report on human settlements. UN-Habitat. 
+ Gehl, J. (2010). Cities for people. Island Press. 
+ Sivaramakrishna, K. C. (Ed.). (2011). Handbook of 
+urbanisation in India. Oxford University Press. 
+ World Bank. (2020). Inclusive cities: Challenges of 
+urbanization in India. World Bank. 
+ Halla, F. (2020). Integrated urban development 
+planning and management. Springer. 
+ Patterson, T. W. (1979). Land use planning: 
+Techniques of implementation. Van Nostrand 
+Reinhold. 
+ Angel, S. (2012). Planet of cities. Lincoln Institute of 
+Land Policy. 
+ Ward, S. V. (2004). Planning and urban change. Sage. 
+ Willis, E. M. (2008). Project management for design 
+professionals. John Wiley & Sons. 
+ UN-Habitat. (2016). The new urban agenda. UN-
+Habitat. 
+ UN-Habitat. (Multiple editions). The state of the 
+world’s cities reports. UN-Habitat. 
+ Ministry of Housing and Urban Affairs (MoHUA). 
+(2016). Transforming our cities: India Habitat III 
+national report. MoHUA. 
+ UNDP. (2019). Urban governance and the new urban 
+agenda. UNDP. 
+ Berke, P. R., et al. (2006). Urban land use planning. 
+University of Illinois Press. 
+ UN-Habitat. (2012). Urban patterns for a green 
+economy. UN-Habitat. 
+ Levent, T. B. (2008). Urban planning in India. Edward 
+
+=== PAGE 26 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   26 
+  
+Module 4: Integrated Development Framework and Final 
+Plan Preparation 
+Revised Land Use Plan: Preparation of detailed land use and 
+zoning plans that address housing, transport, environment, 
+and economic development, considering future projections 
+and sustainability goals; Recommendations for DCRs: 
+Proposing modifications or updates to Development Control 
+Regulations (DCRs) to support the revised land use plan, 
+ensuring sustainable and equitable urban development 
+Sectoral Plans and Policies: Development of sector-specific 
+policies for critical areas such as transport, housing, water 
+supply, sanitation, and green infrastructure; Institutional and 
+Governance Framework: Defining the institutional 
+mechanisms, governance structures, and stakeholder roles for 
+plan implementation and monitoring; Phased Implementation 
+Strategy: Structuring short-term, medium-term and long-term 
+interventions for achieving the development objectives. 
+Module 5: Projectization and Feasibility Analysis 
+Project Identification: Sector-specific projects (e.g., housing, 
+transport, environment, and infrastructure); Project Feasibility: 
+Financial feasibility analysis, cost estimates, and risk 
+assessment; Integration of Proposals: Synthesis of regional, 
+urban, and sectoral proposals into a cohesive development 
+framework, ensuring alignment with statutory guidelines and 
+regional objectives; Project monitoring and evaluation 
+frameworks 
+Elgar Publishers. 
+ World Bank. (2018). Urban sustainability framework. 
+World Bank. 
+ Ahluwalia, I. J. (Ed.). (2014). Urbanisation in India: 
+Challenges, opportunities, and the way forward. 
+Sage India. 
+ Ministry of Urban Development, Government of 
+India. (2015). URDPFI guidelines. Ministry of Urban 
+Development, Government of India. 
+ UN-Habitat. (2020). World cities report. UN-Habitat. 
+ 
+  
+
+=== PAGE 27 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   27 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Land Markets and Real Estate 
+Management MPUR - 2302 Lecture  Written Exam 3 3  Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+The objective of the course is 
+to inculcate the 
+understanding of: 
+ Concepts of Land as an 
+urban resource and its 
+value in the planning 
+process 
+ Concepts of real estate 
+management and valuation 
+ Regulatory framework 
+affecting land management 
+and real estate 
+development 
+ Techniques of land 
+management and real 
+estate management used in 
+the profession 
+ 
+Module 1: Economic Concepts of Land 
+Introducing concepts of Land Economics; Evolution of Urban 
+Land Use Planning; Economic basis of Land Use Planning; 
+Urban Land Supply Dynamics; Land as a Saleable Commodity; 
+Land as a Sustainable Resource 
+Module 2:  Theories of Land Markets 
+Evolution of land market theories from classical to 
+contemporary; Location Theories; Classical and Contemporary 
+Theories; Application in Mono-centric Versus Polycentric 
+Cities; Exceptions to the Theories; Cities without Land Markets 
+Module 3: Urban Land Development and Management 
+Global Urban Land Management Practices; Control of land by 
+state and private sector; Regulatory Framework Affecting Land 
+Supply; Best Practice Cases of Urban Land Management; Land 
+acquisition; Land Pooling; Land monetization 
+Module 4: Real Estate and its Management 
+Definition of Real Estate; Physical, Financial and Social 
+Perspectives; Real Estate as a facilitator of Urban 
+Development; Real Estate Demand Assessment and Supply 
+Mapping; Demand - Supply Gap Analysis 
+Methods of Technical and Financial Feasibility Analysis of 
+different Product and Project types; Pricing of Real Estate; 
+Case examples; RERA and other regulatory frameworks. 
+Module 5: Land and Real Estate Valuation  
+Techniques of Financial viability analysis- IRR, NPV, Cost to 
+Benefit ratio; Methods of valuation; Comparison method; 
+residual method; Discounted Cash Flow Method; Rental 
+methods of valuation; Rent capitalization; Mortgages; land 
+auctions; Cross Subsidization; Real Estate Financing. 
+Upon the completion, students would 
+be able to:   
+ Apply principles of land management 
+in urban development 
+ Conduct real estate feasibility studies 
+' 
+  Conduct land and real estate 
+valuation studies 
+ Chose appropriate methods of using 
+real estate as tool of financing 
+development in varying urban 
+contexts 
+ Be conversant with the process and 
+computations of land pooling and TP 
+Scheme formation 
+ O'Sullivan, A. (Year not specified). Urban Economics. 
+McGraw-Hill. 
+ DiPasquale, D., & Wheaton, W. C. (Year not 
+specified). Urban Economics and Real Estate 
+Markets. Prentice Hall. 
+ Lall, S. V., Freire, M., et al. (Eds.). (2009). Urban Land 
+Markets: Improving Land Management for 
+Successful Urbanization. Springer. 
+ Ballaney, S., Faust, A., et al. (2022). Land Pooling in 
+South Asia: Lessons Learned for Equitable, 
+Participatory, and Inclusive Urban Expansion. ADB 
+South Asia Working Paper Series, No. 88. 
+ Kundu, A. (Year not specified). Urban Land Market 
+and Land Price Change: A Study in the Third World 
+Context. Ashgate Publishing Company. 
+ Evans, A. (Year not specified). Economics, Real 
+Estate, and the Supply of Land. Wiley and Blackwell. 
+ Hong, Y.-H., & Needham, B. (Year not specified). 
+Analyzing Land Readjustment: Economics, Law, and 
+Collective Action. Lincoln Institute of Land Policy. 
+ Harvey, J. (Year not specified). Urban Land 
+Economics. Palgrave Macmillan. 
+ Balchin, P. N., Bull, G. H., & Kieve, J. L. (Year not 
+specified). Urban Land Economics and Public Policy. 
+Palgrave Macmillan. 
+ Clauretie, T. M., & Sirmans, G. S. (Year not specified). 
+Real Estate Finance: Theory & Practice. Cengage 
+Learning. 
+ Jain, A. K. (Year not specified). Urban Land Policy and 
+Public-Private Partnership for Real Estate and 
+Infrastructure Projects. Readworthy. 
+ Pozdena, R. J. (1988). The Modern Economics of 
+Housing: A Guide to Theory and Policy for Finance 
+and Real Estate Professionals. Praeger. 
+
+=== PAGE 28 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   28 
+ 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Project Planning, Appraisal, 
+and Monitoring MPUR - 2303 Lecture, Guided Practice, Case Study Method, and Group Exercise Written Exam 2 2 Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Provide an in-depth 
+understanding of project 
+planning, appraisal, and 
+execution. 
+ Develop analytical skills for 
+evaluating the feasibility 
+and viability of projects. 
+ Familiarize students with 
+risk assessment, financing, 
+and implementation 
+strategies. 
+ Equip students with tools 
+for effective project 
+monitoring, control, and 
+evaluation. 
+ Introduce contemporary 
+trends in project 
+management, including 
+agile and digital 
+approaches. 
+Module 1: Introduction to Project Planning and Management 
+(Weeks 1-4) 
+Concepts of Project Planning and Development; Project Life 
+Cycle and Characteristics; Project Identification and Selection; 
+Feasibility Study and Market Analysis; Financial, Economic, and 
+Technical Aspects of Planning 
+Module 2: Project Appraisal and Evaluation (Weeks 5-8) 
+Financial Appraisal: NPV, IRR, Payback Period, Cost-Benefit 
+Analysis; Economic and Social Appraisal of Projects; Risk 
+Analysis and Management in Project Evaluation; Sensitivity 
+Analysis and Scenario Planning; Case Studies on Project 
+Appraisal 
+Module 3: Project Financing and Implementation (Weeks 9-
+12) 
+Sources of Project Financing: Equity, Debt, Venture Capital, 
+and Government Grants; Capital Budgeting and Investment 
+Decisions; Cost Estimation and Budgeting Techniques; Project 
+Scheduling: PERT, CPM, and Resource Allocation; Project 
+Procurement and Contract Management 
+Module 4: Project Monitoring, Control, and Closure (Weeks 
+13-16) 
+Performance Measurement and Monitoring Techniques; Cost 
+Control and Quality Management; Agile and Lean Project 
+Management Approaches; Project Closure and Post-
+Implementation Evaluation; Emerging Trends: Digital Project 
+Management, Sustainability, and ESG Considerations 
+Upon the completion, students would 
+be able to:   
+ Understand the project life cycle and 
+key phases of project management. 
+ Evaluate projects using financial and 
+economic appraisal techniques. 
+ Identify and mitigate risks associated 
+with project implementation. 
+ Apply project management tools for 
+planning, scheduling, and execution. 
+ Develop a comprehensive project 
+plan, considering financial, technical, 
+and environmental factors. 
+ Chandra, P. (2017). Projects: Planning, Analysis, 
+Selection, Financing, Implementation, and Review. 
+McGraw Hill India. 
+ Maylor, H. (2022). Project Management (5th ed.). 
+Pearson Education Limited. 
+ Meredith, J. R., & Mantel, S. J. (2008). Project 
+Management: A Managerial Approach (7th ed.). 
+Wiley. 
+ Gray, C. F., & Larson, E. W. (2020). Project 
+Management: The Managerial Process (8th ed.). 
+McGraw-Hill Education. 
+ Pinto, J. K. (2015). Project Management: Achieving 
+Competitive Advantage (4th ed.). Pearson. 
+ 
+  
+
+=== PAGE 29 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   29 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Spatial Data Analytics and 
+Visualization MPUR – 2304 Lecture, Guided Practice, and Group Exercise Viva Voce 2 2 Skill  
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+The objective of the course is 
+to inculcate the 
+understanding of:  
+ Various tools available in 
+GIS to map large data sets 
+ Analyzing patterns using 
+different techniques of 
+advanced geo-spatial 
+analysis 
+ Perform network analysis. 
+ Visualise the spatial and 
+non-spatial data in 2D and 
+3D. 
+ 
+At the end of the course 
+student should be able to use 
+the analysis techniques in 
+respective studio works.  
+ 
+Module 1: Basic GIS Mapping Techniques 
+Coordinate systems and Projections, Spatial Data Models, geo-
+processing tools and mapping techniques , raster data analysis; 
+Multi-platform data handling- Conversion of GIS data to CAD 
+format and vis-a-vis; Importing and exporting of Spatial and 
+non-spatial data from one format to another. Open-source 
+data from various platforms. 
+Module 2: Locational Analysis 
+Location Analysis: query building;  suitability analysis, 
+vulnerability analysis, hotspot analysis, Application of near 
+tool, shadow analysis 
+Module 3: Pattern Analysis 
+Identifying pattern: supervised and unsupervised classification, 
+review of indices, Digital change detection, image 
+interpretation and other such methods for spatio-temporal 
+pattern analysis. 
+Module 4: Network Analysis 
+Building data sets for Network analysis, conceptual 
+understanding of problem solving such as travelling Salesman 
+Problem and Spanning Tree method using Kruskal Wallis for 
+route optimisation etc.  
+Module 5: 2D and 3D Visualisation 
+Creating maps, Methods of classification and presentation 
+techniques, Animation, simulation and other 3D mapping and 
+visualizing techniques using softwares ArcScene. 
+Upon the completion, students would 
+be able to:   
+ Create spatial Data Models 
+ Perform locational analysis on the 
+available data set 
+ Carry out network analysis required 
+for urban and regional scale analysis. 
+ Visualise the Analyses for easy 
+communication with decision-
+makers. 
+ Ramachandran, R. (1990). Urbanization and urban 
+systems in India. Oxford University Press. 
+ Siddhartha, K., & Mukherjee, S. (2010). Cities, 
+urbanisation and urban systems. Kisalaya 
+Publications. 
+ Glasson, J. (1990). Regional planning. Open 
+University Press. 
+ Schabenberger, O. (2005). Statistical methods for 
+spatial data analysis. CRC Press. 
+ Lo, C. P., & Yeung, A. K. W. (2002). Concepts and 
+techniques of geographic information systems. PHI 
+Learning Private Limited. 
+ Lillesand, T. M., Kiefer, R. W., & Chipman, J. (2015). 
+Remote sensing and image interpretation (7th ed.). 
+John Wiley & Sons Ltd. 
+ Bhatta, B. (2010). Remote sensing and GIS. Oxford 
+University Press. 
+ Dale, M. R. T., & Fortin, M.-J. (2002). Spatial analysis. 
+Cambridge University Press. 
+ Oyana, T. J., & Margai, F. M. (2016). Spatial analysis: 
+Statistics, visualization, and computational methods. 
+Taylor and Francis. 
+ Jiang, B., & Yao, X. (Eds.). (2010). Geospatial analysis 
+and modelling of urban structure and dynamics. 
+Springer. 
+ 
+ 
+  
+
+=== PAGE 30 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   30 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number 
+of 
+Weekly 
+Periods  
+Credits Learning 
+Domain  
+Pre-Thesis Research Design MPUR – 2305 Lecture, Guided Practice, and Group Exercise Viva Voce 6 3 Comprehensive Learning 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+This course provides a comprehensive 
+understanding of research 
+methodologies in urban planning, 
+starting with the fundamentals of 
+research in shaping urban policies. The 
+first unit emphasizes the significance of 
+scientific inquiry, ethical considerations, 
+and various research types. In the 
+second unit, students will learn to 
+construct research designs using 
+exploratory, descriptive, and 
+explanatory methodologies, while 
+considering qualitative, quantitative, 
+and mixed methods. Units 3 and 4 delve 
+into qualitative and quantitative 
+research methods, covering techniques 
+like interviews, focus groups, surveys, 
+and statistical analysis, while also 
+exploring the use of geospatial tools 
+and machine learning algorithms for 
+data analysis. 
+These advanced tools, including Linear 
+Regression, Decision Trees, K-Means 
+Clustering, and PCA, help in data 
+prediction, classification, and 
+dimensionality reduction.  
+The final unit focuses on the 
+preparation of a detailed research 
+methodology for a thesis, equipping 
+students with the skills to conduct 
+rigorous, impactful research in urban 
+planning. This structured approach 
+ensures mastery of both foundational 
+and advanced research techniques. 
+Module 1: Introduction to Research in Urban Planning 
+Introduces the fundamentals of research in urban planning, emphasizing the 
+importance of research in shaping urban policies. It covers various research 
+types, ethical considerations, and the key principles of scientific inquiry, 
+focusing on how research informs urban planning practices and decision 
+making. 
+Module 2 : Constructing a Research Design with systematic literature 
+review 
+Exploratory, Descriptive, and Explanatory research design methodologies. 
+The unit also discusses choosing between qualitative, quantitative, and 
+mixed methods, emphasizing sampling and data collection techniques. 
+Module 3: Qualitative and Quantitative methods 
+The Module delves into qualitative approaches, including interviews, focus 
+groups, and ethnography, focusing on data collection and thematic analysis. 
+It covers quantitative methods such as surveys, structured observations, and 
+statistical analysis, emphasizing data collection, sampling techniques, and 
+using software for analysis. 
+Module4: Application of geospatial tools/AI tools/ Machine Learning 
+algorithms in Research 
+Basic and advanced understanding of geospatial tools. Machine learning 
+algorithms are essential tools in research for analyzing data, predicting 
+outcomes, and identifying patterns. Common algorithms include Linear and 
+Logistic Regression for prediction, Decision Trees and Random Forest for 
+classification, and Support Vector Machines (SVM) for high-dimensional data 
+classification. K-Means Clustering helps group data into clusters, while 
+Principal Component Analysis (PCA) reduces data dimensions. 
+Module5: Preparation of detailed methodology for Thesis 
+As an outcome, students are required to prepare a detailed methodology 
+essential for the research. 
+This course equips students 
+with essential research skills 
+in urban planning. In Unit 1, 
+students grasp the role of 
+research in shaping urban 
+policies. Unit 2 focuses on 
+constructing research designs 
+using exploratory, descriptive, 
+and explanatory 
+methodologies, emphasizing 
+qualitative, quantitative, and 
+mixed methods. Unit 3 covers 
+qualitative and quantitative 
+data collection and analysis 
+techniques. Unit 4 explores 
+geospatial tools, AI, and 
+machine learning algorithms 
+for predictive analysis and 
+pattern recognition in urban 
+planning. Finally, Unit 5 
+guides students in preparing a 
+detailed thesis methodology, 
+integrating research design, 
+data collection, and ethical 
+considerations for urban 
+planning research. 
+ Creswell, J. W. (2014). Research 
+design: Qualitative, quantitative, and 
+mixed methods approaches (4th ed.). 
+SAGE Publications. 
+ Miller, J., & Glick, S. (2016). Ethical 
+considerations in urban planning 
+research. Urban Studies Press. 
+ Robinson, J., & Tisdell, C. (2020). 
+Urban planning methodologies and 
+practices: A guide for researchers. 
+Routledge. 
+ Schlossberg, M., & Brown, R. (2019). 
+Geospatial tools and urban research: 
+Applications of GIS and AI in urban 
+studies. Springer. 
+ Srinivasan, S., & Suresh, P. (2018). 
+Machine learning and urban planning: 
+A comprehensive guide to tools and 
+techniques. Wiley. 
+ 
+  
+
+=== PAGE 31 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   31 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Planning for Mega Cities MPUR – 2306A Lecture and Assignment Written Exam and  Viva Voce 2 2  Knowledge  
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To equip students with the 
+knowledge, skills, and 
+competencies necessary to 
+plan and manage mega cities, 
+addressing the complex 
+challenges of rapid 
+urbanization, sustainability, 
+and social equity. 
+ 
+Module 1: Introduction to Mega City Planning 
+Overview of mega cities and their challenges, Historical 
+context of mega city planning, definition and characteristics, 
+key concepts and principles of mega city planning, sustainable 
+and equitable development in mega cities. Concepts and 
+concerns related to urban sustainability, diversity, and 
+unintended growth, as well as economic, social, and 
+environmental sustainability, quality of life, inclusivity, and 
+equity 
+Module 2: Mega City Challenges and Opportunities 
+Demographic and economic trends in mega cities, inner-city 
+issues and problems; Environmental challenges including 
+pollution, climate change - mitigation and adaptation in mega 
+cities; complexities of urban growth including growth scale, 
+scale, trends, characteristics, and challenges; Sustainable and 
+equitable development in mega cities such as green 
+infrastructure, renewable energy, and eco-friendly 
+transportation systems; revitalization and redevelopment 
+strategies. 
+Module 3: Planning Strategies for Mega Cities 
+Mega cities as engines of economic growth, innovation, 
+entrepreneurship, and productivity; Transportation planning, 
+Housing and infrastructure development in mega cities, 
+Innovative planning strategies, including green infrastructure 
+and smart city technologies. 
+Module 4: Mega City Governance and Management 
+Institutional frameworks for mega city governance, Public-
+private partnerships in mega city development, Community 
+engagement and participation in mega city planning. 
+Module 5: Best Practices in Mega City Planning 
+Policies and Programmes, case studies of successful mega city 
+planning initiatives, Best practices in mega city planning, 
+including lessons learned and challenges overcome, Future 
+directions for mega city planning and development. 
+Upon the completion, students would 
+be able to:   
+ Create spatial Data Models 
+ Perform locational analysis on the 
+available data set 
+ Carry out network analysis required 
+for urban and regional scale analysis. 
+ Visualise the Analyses for easy 
+communication with decision-
+makers. 
+ Analyze the complexities of mega 
+city planning, including demographic, 
+economic, environmental, and social 
+factors. 
+ Evaluate the role of urban planning 
+in addressing the challenges of mega 
+cities, including sustainability, 
+resilience, and social equity. 
+ Apply planning principles and 
+strategies to develop innovative 
+solutions for mega city planning, 
+including transportation, housing, 
+and infrastructure development. 
+ Critique and compare different mega 
+city planning models and 
+approaches, including their 
+strengths, weaknesses, and 
+applicability in different contexts. 
+ Angel, S. (2012). Planet of cities. Lincoln Institute of 
+Land Policy. 
+ Bertaud, A. (2018). Order without design: How 
+markets shape cities. MIT Press. 
+ Glaeser, E. (2011). Triumph of the city: How our 
+greatest invention makes us richer, smarter, greener, 
+healthier, and happier. Penguin Books. 
+ Hall, P. (2014). Cities of tomorrow: An intellectual 
+history of urban planning and design in the twentieth 
+century. Wiley-Blackwell. 
+ Sassen, S. (2012). Cities in a world economy. Sage 
+Publications. 
+ UN-Habitat. (2016). Urbanization and development: 
+Emerging futures. United Nations Human 
+Settlements Programme. 
+ World Bank. (2019). World development report 
+2019: The changing nature of work. World Bank 
+Publications. 
+ 
+  
+
+=== PAGE 32 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   32 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Community Planning MPUR – 2306B Lecture and Assignment Written Exam  2 2  Knowledge  
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+The objective of the course is 
+to inculcate the 
+understanding of:  
+ Concepts of participatory 
+decision making and social 
+motivation for the same in 
+local planning concept 
+ Principles, theoretical 
+perspectives end stages in 
+community planning 
+processes 
+ Methods of participation 
+and their application and 
+planning process 
+ 
+Module 1: Community Planning: History and Social 
+Motivation 
+History of Community Involvement in Planning; Concept of 
+Participatory Decision Making and Legal Background;  Societal 
+Change and Community Involvement; Context; Benefits and 
+Challenges in Community Development 
+Module 2: Community Planning: Principles and Stages 
+Principles of community planning and design; stakeholders in 
+the making of a community plan; stages in the preparation of a 
+community plan; community planning orientations in urban 
+planning; coordination at different scales 
+Module 3: Community Planning: Theoretical Perspectives 
+Community planning in the theories of planning and design; 
+current views of community participation; role of storytelling 
+and community engagement; role of advocacy planning; 
+community group dynamics 
+Module 4: Community Participation Methods in Planning 
+Community Participation Methods; Strategic Planning – 
+Charrette Process; PLA participatory action research, SWOT 
+analysis, workshops, participation techniques, Community 
+Action planning, feedback, etc. Statues for community 
+participation 
+Module 5: Case Studies on Community based Development 
+Cases of community plan preparation addressing the role of 
+local authorities in community planning process, community 
+participation, neighborhood planning and community-based 
+development 
+Upon the completion, students would 
+be able to:   
+ Explain principles, methods and 
+processes involved in community 
+planning and development 
+ Engage in discourses on the efficacy 
+of different methods of community 
+participation for community planning 
+activities 
+ Draw upon lessons learned from case 
+studies to prepare methodology of 
+community participation and 
+Community Action planning 
+ Wales, N. (2014). The community planning 
+handbook. Earthscan from Routledge (Taylor & 
+Francis Group). 
+ Norton, P., & Hughes, M. (2018). Public consultation 
+and community involvement on planning: A twenty-
+first century guide. Earthscan from Routledge (Taylor 
+& Francis Group). 
+ Toker, U. (2012). Making community design work: A 
+guide for planners. American Planning Association, 
+Planners Press. 
+ Sanoff, H. (2000). Community participation methods 
+in design and planning. John Wiley & Sons, Inc. 
+ Whitzman, C. (2008). The handbook of community 
+safety, gender and violence prevention: Practical 
+planning tools. Earthscan from Routledge. 
+ Peterman, W. (2000). Neighbourhood planning and 
+community-based development: The potential and 
+grassroots action. Sage Publications. 
+ Chatterton, P. (2015). Low impact living: A field 
+guide to ecological, affordable community building. 
+Earthscan from Routledge (Taylor & Francis Group). 
+ 
+ 
+  
+
+=== PAGE 33 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   33 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Urban Redevelopment MPUR – 2306C Lecture, Guided Practice, and Group Exercise Written Exam  2 2  Knowledge  
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Define urban 
+redevelopment, renewal, 
+regeneration, 
+reconstruction and the 
+distinction thereof  
+ Explain the economic and 
+spatial implication of urban 
+renewal programmes  
+ Appreciate both the 
+tangible and intangible 
+aspects of redevelopment 
+and conservation 
+ Appreciate the imperatives 
+of slum improvement plans 
+ Explain the salient features 
+of different statutory 
+provisions for conservation 
+and redevelopment 
+Module 1: Introduction  
+Urban redevelopment / renewal /reconstruction / 
+regeneration – definitions and distinctions; Urban 
+redevelopment as a part of urban plan; Identification of areas 
+to be redeveloped; Conservation, rehabilitation and 
+redevelopment – the interrelationship  
+Module 2: Economic, Financial and Management Aspects 
+Economic and spatial implications of urban renewal programs; 
+Mobilization of resources; Urban renewal through Incentive 
+zoning  
+Module 3: Urban Conservation and Development 
+Understanding the context of both built heritage and historic 
+neighbourhoods; Conservation: socio-economic and traffic 
+management aspects; Redevelopment of brown fields; 
+Heritage conservation - case studies  
+Module 4: Housing Redevelopment  
+Issues of old, dilapidated, vacant stock; Infrastructure inserts in 
+old city area and augmentation of services; land management; 
+FSI utilisation and re-densification/de-densification issues; 
+socio- economic issues; gentrification and de-gentrification; 
+public participation; Convergence of government schemes  
+Module 5: Legal and Administrative Aspects  
+Implementation of urban renewal programs – an overview of 
+national and international experiences; Legal and 
+administrative aspects: archaeological acts/ charters and 
+institutional mechanism in urban redevelopment and 
+conservation in India 
+Upon the completion, students would 
+be able to:   
+ Identify the built forms, land parcels 
+and historic neighbourhoods for 
+redevelopment  
+ Assess the form, extent and direction 
+of planning interventions for 
+redevelopment  
+ Workout a planned layout for the 
+existing slums 
+ Refer to the statutory provisions for 
+redevelopment 
+ Adams, D. (1994). Urban planning and development 
+process in renewal. UCL Press. 
+ Sivaramakrishnan, K. C. (2011). Re-visioning Indian 
+cities: The urban renewal mission. Sage. 
+ Coch, C. (1990). Urban renewal: Theory and practice. 
+Palgrave Macmillan. 
+ Reddy, N. B. (1996). Urban redevelopment. Concept 
+Publishing Company. 
+ Mehta, A. K. (1991). The politics of urban 
+redevelopment. Sage Publications. 
+ Kelly, S. (Ed.). (2009). Reclaiming the urbanism of 
+Mumbai. Super Books. 
+ Gotham, K. F. (2001). Urban redevelopment: Past 
+and present (Vol. 6). Elsevier Science Ltd. 
+ Reddy, K. N. (1996). Urban redevelopment: A study 
+of high-rise buildings. Concept Publishing Co. 
+ Koebel, C. T. (1996). Urban redevelopment, 
+displacement, and the future of the American city. 
+Community Affairs Office. 
+ Lees, L. (Ed.). (2015). Global gentrifications: Uneven 
+development and displacement. Policy Press. 
+ Koizumi, H. M. (Ed.). (2009). Innovations in 
+collaborative urban regeneration. Springer. 
+ Paloscia, R. (Ed.), & INURA. (2004). Contested 
+metropolis. Birkhäuser. 
+ Degen, M. M. (2008). Sensing cities: Regenerating 
+public life in Barcelona and Manchester. Routledge. 
+ Pagano, M. A. (1997). Cityscapes and capital: The 
+politics of urban development. John Hopkins 
+University Press. 
+ Gupta, K. R., & Maiti, P. (2005). Urban development 
+debates in the new millennium. Atlantic. 
+ INTACH. (2014). Heritage and urban renewal. Aryan 
+Books International. 
+
+=== PAGE 34 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   34 
+ 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Urban Innovations MPUR – 2307A Lecture, Guided Practice, and Group Exercise Written Exam  3 3  Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Conceive urban innovation 
+in terms of relevant 
+theories 
+ Appreciate the 
+opportunities in innovation 
+with respect to the shared 
+economy 
+ Develop entrepreneurial 
+mindset 
+ Formulate basic innovation 
+projects and apply for 
+grants/funding 
+ 
+ 
+Module 1: Urban Innovation Theories and Practice 
+Social theories on innovation; Design thinking; Concept of 
+urban innovation labs; Linking innovation to practice 
+Module 2: Principles of Shared Economy  
+Understanding disruptive technology trends; Principles of 
+shared systems like co-working, co-living, ride sharing etc.; 
+Social dimensions of shared economy 
+Module 3: Urban Entrepreneurship 
+Conceiving social and digital innovation ideas; Making business 
+cases; Role of incubators; Government programmes/policies 
+Module 4: Projectization of Innovation 
+Typical nature of contracts for innovation under low revenue 
+visibility; Developing, financing and managing innovation 
+projects; Implementing complex contracts e.g. smart poles, 
+public charging infrastructure 
+ 
+Upon the completion, students would 
+be able to:   
+ Communicate about urban 
+innovation using the relevant terms 
+and terminologies 
+ Integrate theory and practice 
+relevant for innovation  
+ Write project reports for innovation 
+ Simulate situations to synthesize 
+arguments into final products 
+ Here is the list in APA referencing style: 
+ Gassmann, O., Böhm, J., & Palmié, M. (2019). Smart 
+cities: Introducing digital innovation to cities. 
+Emerald. 
+ Stimmel, C. L. (2016). Building smart cities: Analytics, 
+ICT and design thinking. CRC. 
+ Crisostomi, E., Ghaddar, B., Häusler, F., Naoum-
+Sawaya, J., Russo, G., & Shorten, R. (2020). Analytics 
+for the sharing economy: Mathematics, engineering 
+and business perspectives. Springer. 
+ Kent, A., Curtis, C., Legacy, C., Binder, G., Gurran, N., 
+Burton, P., & Maginn, P. J. (2020). Disruptive 
+urbanism: Implications of the ‘sharing economy’ for 
+cities, regions, and urban policy. Taylor & Francis. 
+ Bardhi, F., Eckhardt, G. M., & Belk, R. W. (2019). 
+Handbook of the sharing economy. Edward Elgar. 
+ Baisya, R. K. (2021). Managing start-ups for success: 
+Entrepreneurship in difficult times. Taylor & Francis. 
+ Iftikhar, M. N., Justice, J. B., & Audretsch, D. B. 
+(2019). Urban studies and entrepreneurship. 
+Springer. 
+ Pratap, K. V., & Chakrabarti, R. (2018). Public-private 
+partnerships in infrastructure: Managing the 
+challenges. Springer. 
+ Lopes, N. V. M. (2019). Smart governance for cities: 
+Perspectives and experiences. Springer. 
+ Balas, V. E., Kumar, R., Saravanan, K., & Robinson, Y. 
+H. (2021). Blockchain for smart cities. Elsevier. 
+ Chandra, P. (2019). Projects: Planning, analysis, 
+selection, financing, implementation and review. 
+McGraw Hill. 
+  
+
+=== PAGE 35 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 3rd Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   35 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+AI and Big Data in Urban 
+Planning MPUR – 2307B Lecture, Guided Practice, and Group Exercise Viva Voce  3 3  Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+The objective of the course is 
+to Inculcate the 
+understanding of: 
+ Concept of Big Data with 
+special emphasis on 
+applications in Urban and 
+Regional Planning 
+ 
+ 
+At the end of the course 
+student should be able to use 
+the analysis techniques in 
+respective studio works.  
+ 
+ 
+Module 1: Big Data Concepts 
+Evolution of Concept: Cloud platform, Internet of Things and 
+Types of Big Data; Big Data in Urban Planning and Urban 
+Metabolism; Data structure and types; Open-Source data and 
+data scraping Methods 
+Module 2: Concepts of AI / Machine Learning 
+Basic statistical concepts of Probability, Linear regression, 
+Logistic Regression, Neural Network; Understanding of Python, 
+Pandas, NumPy, etc. Online repository managers and Library.  
+Module 3: Urban Sensing 
+Context and Currently Available Datasets for Urban Sensing, 
+Real-Time’ Planning, Digital Footprint; Urban Dynamics and 
+Applications of Urban Sensing: Mobile Phone Network Data, 
+Event Driven Network Data etc.; Monitoring Land Use and 
+Land Use Inferences, Sensing Urban Mobility and other urban 
+issues 
+Module 4: Predictive and Generative AI 
+Application of AI/ Machine Learning for Predictive AI; 
+Application of Generative AI in spatial planning domain. 
+Module 5: Case Studies and Relevant Research 
+Global and national case studies for Sensing Urban Problems, 
+Sensing Urban Mobility, Deciphering Urban Activities etc. using 
+big data applications. 
+Upon the completion, students would 
+be able to:   
+ Know and use the Big Data sources 
+for evaluating urban issues 
+ Explore the applicability of Big Data 
+in spatial planning 
+ Basic application of AI in Spatial 
+Planning Domain 
+ Rathore, M. M., Ahmad, A., & Paul, A. (n.d.). Big data 
+and the Internet of Things: An asset for urban 
+planning. ACM Digital Library. 
+ Zheng, Y. (n.d.). Urban computing: Enabling urban 
+intelligence with big data. SpringerLink. 
+ Russell, S., & Norvig, P. (2010). Artificial intelligence: 
+A modern approach (3rd ed.). Prentice Hall. 
+ Mueller, J. P., & Massaron, L. (2016). Machine 
+learning for dummies. Wiley. 
+ Chandra, S. S. (n.d.). Artificial intelligence and 
+machine learning. (No publisher info available). 
+ Rashid, T. (2016). Make your own neural network. 
+CreateSpace. 
+ Yigitcanlar, T. (n.d.). Urban artificial intelligence: A 
+guidebook for understanding concepts and 
+technologies. (No publisher info available). 
+ Kirwan, C. G. (2020). Smart cities and artificial 
+intelligence: Convergent systems for planning, 
+design, and operations. CRC Press. 
+ Urban Design Lab. (2020). AI and urbanism 
+strategies: Unlocking urban intelligence for 
+sustainable development. (No publisher info 
+available). 
+ As, I., Basu, P., & Talwar, P. (Eds.). (2021). Artificial 
+intelligence in urban planning and design: 
+Technologies, implementation, and impacts. 
+Springer. 
+ Great Learning. (n.d.). Artificial intelligence and 
+urban design. Retrieved from 
+https://www.mygreatlearning.com/blog/artificial-
+intelligence-books/. 
+ 
+
+=== PAGE 36 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 4th  Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal 
+ 
+ 
+ 
+SECOND YEAR – 4TH SEMSTER (M. Plan-URP) 
+Second Year – 4th Semester (M. Plan – URP) 
+Category Learning Domain Subject Code Subject Credits Method of Evaluation 
+RESEARCH Comprehensive Learning MPUR2401 Thesis 12 VV 
+RESEARCH Skill + Knowledge MPUR2402 Research Methodology for Planning 2 VV 
+CORE Values MPUR2403 Professional Practice and Research Ethics  2 WR 
+ ELECTIVE  MPUR2404 Electives (2 credits)    
+ Skill + Knowledge MPUR2404A Quantitative Research Methods  2 VV 
+ Skill + Knowledge MPUR2404B Qualitative Research Methods 2 VV 
+ Skill + Knowledge MPUR2404C Data Ethics in Research 2 WR  
+ ELECTIVE  MPUR2405 Electives (2 credits)    
+ Knowledge MPUR2405A Public Policy Analysis 2 WR + VV 
+ Skill + Knowledge MPUR2405B Sustainable Urbanism 2 WR + VV 
+ Knowledge MPUR2405C Indian Knowledge Systems 2 WR + VV 
+ Skill + Knowledge MPUR2405D  Land-based Financing and Land Value Capture 2 WR + VV 
+ 20 Total Credits 
+ 
+  
+
+=== PAGE 37 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 4th Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   37 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Thesis MPUR – 2401 Lecture, Guided Practice, and Group Exercise Viva Voce 24 12  Comprehensive Learning 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Follow the guided path to 
+research a topic of his/her 
+choice finalized in the 
+previous semester 
+ Arrive at a spatial planning 
+solution preceded by an 
+extensive and intensive 
+analysis of socio- economic, 
+physical, institutional and 
+statutory aspects 
+Module 1: Finalization of Research Design 
+Finalization of dissertation title; Finalization of aim and 
+objectives, research questions, scope and limitations 
+Module 2: Literature Review and Research Methodology 
+Survey of literature; Validation of research methodology  
+Module 3: Data Collection and Compilation 
+Tabulation of collected data; Preparation of charts, graphs, 
+and maps; Assessing additional data requirement 
+Module 4: Data Analysis and Findings 
+Analysis of collected information and data sets, Findings and 
+inferences 
+Module 5: Proposals and Recommendations 
+Specific proposals, preferably in spatial terms 
+Upon the completion, students would 
+be able to:   
+ Write a thesis identifying and 
+analysing the issues following 
+research principles and suggest 
+planning imperatives 
+ Silva, E., et al. (Eds.). (2014). Research methods in 
+spatial planning: A case-based guide to research 
+design. Routledge. 
+ Wang, X., & Hofe, R. (2008). Research methods in 
+urban and regional planning. Springer. 
+ Ward, K. (2014). Researching the city: A guide for 
+students. Sage. 
+ Somekh, B., & Lewin, C. (2009). Research methods in 
+the social sciences. Vistaar. 
+ Adams, J., et al. (2012). Research methods. Sage. 
+ Kapoor, D. R. (2013). Research methodology: 
+Methods and techniques. Regal Publishers. 
+ Walliman, N. (2015). Research methods: The basics. 
+Routledge. 
+ 
+  
+
+=== PAGE 38 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 4th Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   38 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of 
+Weekly 
+Periods  
+Credits Learning 
+Domain  
+Research Methodology for 
+Planning BPLN – 2402 Lecture, Guided Practice, and Group Exercise Viva Voce 2 2  Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+ To impart necessary 
+knowledge and skills to 
+enable students: 
+ Understand the concept 
+of research and the 
+different types of 
+research domains 
+ Differentiate between 
+methods and 
+methodology, and 
+comprehend the 
+research process 
+ Learn the essentials of 
+conducting a literature 
+review, including 
+bibliometric analysis and 
+systematic reviews 
+ Explore various data 
+collection methods and 
+design effective surveys 
+and questionnaires 
+ Formulate and test 
+hypotheses using 
+parametric and non-
+parametric tests 
+ Understand and apply 
+advanced research 
+methods, including 
+qualitative, quantitative, 
+and mixed methods, as 
+well as spatial analysis 
+and big data techniques 
+Module 1: Introduction 
+Introduction to research in urban planning, Types of Research (basic, applied, 
+exploratory, descriptive, and explanatory), Methods vs Methodology, Qualitative vs 
+Quantitative Research, Research Process in planning, Ethical considerations in 
+planning research 
+Module 2: Literature Review 
+Basics of Literature Review in planning research, Conducting a Bibliometric Analysis, 
+Systematic Literature Review (SLR) for planning, Meta-Analysis in planning studies, 
+Proper Referencing techniques (APA, MLA, Chicago) for urban planning 
+Module 3: Data Collection 
+Types of Data in Research (primary, secondary, qualitative, quantitative), 
+Measurement and Scaling Techniques in planning, Types of Surveys (cross-sectional, 
+longitudinal), Sources of Data (government reports, field surveys, secondary data), 
+Designing Survey Questionnaires, Methods of Data Collection (interviews, focus 
+groups, online surveys) 
+Module 4: Hypothesis Testing 
+Formulation of Hypothesis in urban planning context, Types of Hypotheses (null and 
+alternative), Hypothesis Testing procedure, Parametric Tests (t-test, z-test), Non-
+parametric Tests (Chi-square, Mann-Whitney U test), Real-world applications in 
+planning 
+Module 5: Research Approaches and Advanced Research Approaches 
+Qualitative Research Methods (interviews, case studies), Quantitative Research 
+Methods (surveys, experiments), Mixed-Methods Research (combining qualitative and 
+quantitative); Spatial Analysis Techniques for urban planning, Big Data applications in 
+planning, Using GIS and Remote Sensing for data analysis 
+Upon the completion, 
+students would be able to:   
+ Identify and define a 
+suitable research domain 
+and choose appropriate 
+research methods 
+ Conduct a literature 
+review using different 
+approaches, such as 
+bibliometric analysis and 
+meta-analysis 
+ Collect and analyze data 
+effectively using various 
+data collection methods, 
+measurement techniques, 
+and survey designs 
+ Formulate and test 
+hypotheses, applying 
+parametric and non-
+parametric statistical tests 
+ Apply advanced research 
+techniques in urban and 
+regional planning, 
+including qualitative, 
+quantitative, and mixed 
+methods, as well as 
+utilizing spatial analysis 
+and big data tools 
+ Ewing, R., & Park, K. (2020). Basic 
+quantitative research methods for urban 
+planners. Routledge Taylor & Francis. 
+ Silva, A. E., Heasley, P., Harries, N., & 
+Broeck, P. V. (2015). The Routledge 
+handbook of planning research methods. 
+Routledge Taylor & Francis. 
+ Li, Y., & Zhang, S. (2020). Applied research 
+methods in urban and regional planning. 
+Routledge. 
+ Wang, X., & vom Hofe, R. (2015). Research 
+methods in urban and regional planning. 
+Routledge. 
+ Kothari, C. R. (2004). Research 
+methodology: Methods and techniques 
+(2nd ed.). New Age International 
+Publishers. 
+ Hart, C. (1998). Doing a literature review: 
+Releasing the social science research 
+imagination. Sage Publications. 
+ 
+  
+
+=== PAGE 39 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 4th Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   39 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Professional Practice and 
+Research Ethics MPUR – 2403 Lectures Written Exam 3 3  Values 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Explain planner’s role in 
+decision making process 
+ Appreciate the importance 
+of planner’s relationship 
+with others 
+ Explain the roles and 
+responsibilities of planners’ 
+professional bodies 
+ Explain the procedures for 
+undertaking planning 
+consultancy 
+ Appreciate the importance 
+of IPR and copyright 
+ Explain the methods of 
+conflict resolution and 
+consensus building 
+ Explain the instruments of 
+negotiation 
+ Explain the code of 
+professional conduct 
+Module 1: Role of Planner  
+Planner's role in decision making processes; Relationship with 
+client, developers, institutions and other professionals  
+Module 2: Professional Bodies and Responsibilities  
+Aims and objectives of professional institutes, sister bodies, 
+Responsibilities towards clients, fellow professionals and 
+general public.  
+Module 3: Planning Consultancy  
+Acquaintance with bidding process, safeguards etc; Contract 
+agreement; Structure of professional charges; Office 
+procedure and management; An overview of IPR and 
+Copyrights  
+Module 4: Conflicts Resolution, Negotiation and Consensus 
+Building  
+Nature of conflicts, pre-empting conflicts and conflict 
+resolution measures; Instruments of negotiation; Information 
+based and principal-based negotiation; Survey of court cases 
+Module 5: Ethics in Planning Profession  
+Ethics in planning profession; Moral reasoning; Planning 
+practice and ethical dilemmas and its resolution; Code of 
+professional conduct 
+Upon the completion, students would 
+be able to:   
+ List planner’s institutional 
+responsibility 
+ List planner’s accountability towards 
+clients  
+ Formulate project proposals 
+ Initiate and execute the bidding 
+process  
+ Negotiate and resolve conflicts  
+ Accomplish consensual decision-
+making list the code of professional 
+conduct 
+ Geertman, S. (Ed.). (n.d.). Planning support systems: 
+Best practice and new methods. Springer. 
+ Morphet, J. (2015). Applying leadership and 
+management in planning: Theory and practice. Policy 
+Press. 
+ Peacock, G. (1979). The pragmatic planner: Social 
+change and the role of town planning. University of 
+New South Wales. 
+ Krishnamurthy, K. G., & Ravindra, S. V. (2014). 
+Professional practice. PHI Learning Pvt. Ltd. 
+ Kulshreshtha, S. K. (2012). Urban and regional 
+planning in India: A handbook for professional 
+practice. Sage. 
+ Hendler, S. (1995). Planning ethics: A reader in 
+planning theory, practice and education. Center for 
+Urban Policy Research. 
+ Greed, C. (1996). Investigating town planning: 
+Changing perspectives and agendas. Routledge. 
+ 
+  
+
+=== PAGE 40 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 4th Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   40 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Quantitative Research 
+Methods MPUR – 2404A Lecture, Tutorial, and Assignment Viva Voce 2 2  Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To objective of the course is 
+to inculcate the 
+understanding of and develop 
+skills for application of:  
+ Quantitative methods in 
+data analysis for arriving at 
+descriptions and inferences 
+after studying a scenario or 
+a planning related issue or 
+phenomenon 
+ 
+Module 1: Index Numbers and Nonparametric Methods 
+Unweighted and weighted aggregates Index, quantity and 
+value Indices, Nonparametric Methods: Rank sum Tests: 
+Mann-Whitney U test, Kruskal Wallis test, Rank Correlation, 
+Kolmogorov-Smirnov test. 
+Module 2: Probability & Logistic Regression 
+Types of Probability, Use of Expected Value in Decision 
+Making, Binomial and multinomial logistic models.  
+Module 3 Optimization Problems  
+Continuous and discrete optimization, Linear and Non-linear 
+programming for optimization. 
+Module 4: Introduction to Bayesian Statistics 
+Certainty, Uncertainty & Probability, Bayes’ Rule, Parameter 
+Estimation, Hypothesis Testing & Marginal Likelihood, Markov 
+Chain Monte Carlo. 
+Module 5: Introduction to Game Theory 
+Game Theory & the Theory of Competitive  Equilibrium, Nash 
+Equilibrium, Strategic Games, Games with perfect & Imperfect 
+Information  
+Upon the completion, students would 
+be able to:   
+ Apply the quantitative methods to 
+aptly describe or draw inferences 
+after analyzing data about a scenario 
+or a planning related issue 
+ 
+ Levin, R. I., et al. (1997). Statistics for management. 
+Pearson. 
+ Gujarati, D. (2004). Econometrics. Tata McGraw Hill. 
+ Sharma, J. K. (2013). Quantitative methods: Theory 
+and applications. Macmillan. 
+ Swiff, (2013). Quantitative methods for business, 
+management and finance. Palgrave. 
+ Stephens, L. J. (2013). Statistics. Tata McGraw Hill; 
+Sage India. 
+ Osborne, M. J., & Rubinstein, A. (1994). A course in 
+game theory. MIT Press. 
+ Brewer, B. J. (2013). STATS 331 Introduction to 
+Bayesian statistics. Creative Commons. 
+ Strang, G. (2016). Introduction to linear algebra. 
+Wellesley-Cambridge Press. 
+ 
+  
+
+=== PAGE 41 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 4th Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   41 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Qualitative Research 
+Methods MPUR – 2404B Lecture and Project Work Viva Voce 2 2  Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Define social research and 
+explain its significance in 
+understanding social 
+phenomena. 
+ Identify and differentiate 
+between the various types 
+of social research. 
+ Understand the 
+relationship between 
+theory and research in the 
+context of social sciences. 
+ Recognize the importance 
+of research design and its 
+role in structuring a 
+research project. 
+ Formulate a research 
+problem based on a social 
+issue or topic. 
+Module 1: Introduction to Qualitative Research 
+Definition, importance, and types of qualitative research; The 
+relationship between theory and research; Concept and 
+Importance of Research Design; Formulation of Research 
+Problem 
+Module 2: Data Collection Methods & Analysis Techniques 
+Primary Data Collection; Secondary Data Collection; Ethical 
+Considerations in Data Collection; Methods of Data Collection 
+and analysis; Qualitative Data Analysis: Content Analysis; 
+Thematic Analysis; Grounded Theory; Use of Software; Mixed 
+Methods Approach: Combining Qualitative and Quantitative 
+Methods 
+Module 3: Ethical Issues in Qualitative Research 
+Research Ethics and Integrity; Researcher-Participant 
+Relationship; Plagiarism and Avoiding Bias 
+Module 4: Application in Urban Planning and Policy Research 
+Project Work 
+Upon the completion, students would 
+be able to:   
+ Develop a comprehensive 
+understanding of the key concepts, 
+theories, and methodologies in 
+qualitative research. 
+ Be able to design, conduct, and 
+analyze qualitative research 
+ Demonstrate critical thinking  
+ Be equipped to conduct independent 
+qualitative research that can 
+contribute to addressing challenges 
+in urban planning and policy 
+development. 
+ 
+ Creswell, J. W. (2014). Research design: Qualitative, 
+quantitative, and mixed methods approaches (4th 
+ed.). SAGE Publications. 
+ Bryman, A. (2016). Social research methods (5th ed.). 
+Oxford University Press. 
+ Robson, C. (2011). Real world research (3rd ed.). 
+Wiley. 
+ Hall, P. (2014). Urban and regional planning (5th 
+ed.). Routledge. 
+ Yin, R. K. (2018). Case study research and 
+applications: Design and methods (6th ed.). SAGE 
+Publications. 
+ Basu, R. (2018). Research methodology in social 
+sciences (1st ed.). Sage Publications. 
+ Sarantakos, S., & S. K. S. (2015). Social research: 
+Principles, methods, and practices. Sage India. 
+ 
+ 
+  
+
+=== PAGE 42 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 4th Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   42 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Data Ethics in Research MPUR – 2404C Lecture and Assignment Written Exam 2 2  Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Understand the key ethical 
+issues in research. 
+ To introduce the key ethical 
+challenges that arise in 
+data-driven research. 
+ To familiarize students with 
+various ethical frameworks 
+and principles related to 
+data usage. 
+ To equip students with the 
+skills to critically assess the 
+ethical aspects of research 
+design, data collection, 
+analysis, and dissemination. 
+ To provide insights into 
+data privacy laws, 
+regulations, and best 
+practices, particularly 
+within the Indian context. 
+ To enhance students' ability 
+to balance ethical 
+considerations with 
+research objectives. 
+Module 1: Data Ethics in research 
+Overview of data ethics and its importance in research; Ethical 
+considerations at various stages of research; Ethical challenges 
+in big data, AI, and machine learning 
+Module 2: Ethical Principles in Data Research 
+Definition of privacy in research; Privacy risks and 
+considerations in data collection (e.g., sensitive data, 
+personally identifiable information); Techniques for protecting 
+privacy (anonymization, encryption). 
+Informed Consent; Principles of informed consent in data-
+driven research; Ethical challenges related to obtaining and 
+documenting consent. Addressing fairness and biases 
+Addressing bias in data collection and analysis. 
+Module 3: Legal and Regulatory Frameworks 
+General Data Protection Regulation (GDPR), California 
+Consumer Privacy Act (CCPA), and other international data 
+privacy frameworks; Key provisions of The Personal Data 
+Protection Bill (PDPB): data sovereignty, data processing, rights 
+of individuals.  
+Module 4: Addressing Ethical Issues in Planning Research 
+Domains 
+Ethical challenges in social science research involving sensitive 
+data; Ethics of surveillance and data mining in behavioural 
+studies; Data ethics in humanitarian projects: consent, power 
+dynamics, and data stewardship; Ethics in environmental data 
+collection and analysis 
+Module 5: Ethical Challenges in Data Sharing and Publication 
+Benefits and ethical challenges of open data sharing; The 
+ethics of publishing research data and findings; Intellectual 
+property rights and attribution in shared datasets. 
+Upon the completion, students would 
+be able to:   
+ Estimate elasticity of demand for 
+multiple urban phenomenon 
+ Identify ethical dilemmas in data-
+driven research. 
+ Apply ethical principles to research 
+design, data collection, and analysis. 
+ Navigate the legal and regulatory 
+landscape related to data ethics in 
+India and globally. 
+ Critically evaluate the impact of data 
+ethics on various stakeholders, 
+including participants, researchers, 
+and the broader community. 
+ Propose strategies for ensuring 
+ethical compliance in data research 
+projects 
+ Personal Data Protection Bill, 2019. (Indian 
+Government Publication). Introduced in the Lok 
+Sabha on December 11, 2019. 
+ Ives, J., MacLeod, D. C., & Lomas, J. T. (2013). 
+Research ethics: A philosophical guide to the 
+responsible conduct of research. Cambridge 
+University Press.  
+ Kennesaw State University. (n.d.). The ethics of data 
+and analytics. 
+ Davis, K., & Patterson, D. (2012). Ethics of big data. 
+ Hasselbalch, G., & Tranberg, P. (2016). Data ethics: 
+The new competitive advantage. 
+ National Data Protection Authority of India. (n.d.). 
+NPDPA website.  
+ Journal of Ethics in Data Science. (n.d.). Journal 
+Name. 
+ Data & Society Research Institute. (n.d.). Journal 
+Name. 
+ 
+  
+
+=== PAGE 43 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 4th Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   43 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Public Policy Analysis MPUR – 2405A Lectures and Assignments Written Exam and Viva Voce 2 2  Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Appreciate the significance 
+of public policies in the 
+urban domain 
+ Understand the policy 
+making process and 
+institutions/ actors involved 
+ To appreciate the various 
+theoretical models of public 
+policy analysis 
+ 
+Module 1: Introduction to public policy in India 
+Public Policy: Concept, Nature and Scope; Models, Major Types 
+of Public Policy; Constitutional Provisions and Existing Policies 
+in the urban domain; role of executive, legislature and 
+judiciary; inter-governmental relations 
+Module 2: Approaches to the study of public Policy 
+Group approach, rational choice approach, incremental 
+approach, interpretive; and policy networks approach 
+Module 3: The policy processes and theories 
+Policy Agenda; Policy Formulation; Policy Adoption; Policy 
+Evaluation; behavioural public policy 
+Module 4: Policy Actors and Institutions 
+State and Extra-government; policy networks and 
+communities; Street Level Bureaucracy; interest groups and 
+pressure groups; power and Governmentality 
+Upon the completion, students would 
+be able to:   
+ Evaluate any policy for its agenda, 
+output and outcomes 
+ Appreciate the evolution of urban 
+development policies in India 
+ Develop a framework of policy 
+analysis 
+ 
+ Fischer, F., & Miller, G. J. (Eds.). (2006). Handbook of 
+public policy analysis: Theory, politics, and methods. 
+CRC Press. 
+ Public Policy Analysis: New Developments. (2012). 
+Springer US. 
+ Sapru, R. K. (2010). Public policy: Art and craft of 
+policy analysis. PHI Learning Private Limited. 
+ Chakrabarty, B., & Chand, P. (2016). Public policy in 
+India: Concepts, theories, and practice. Sage 
+Publications. 
+ 
+  
+
+=== PAGE 44 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 4th Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   44 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Sustainable Urbanism: 
+Planning and Practices MPUR – 2405B Lecture, Guided Practice, Case Study Method, and Group Exercise Written Exam and Viva Voce 2 2  Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Understand the principles 
+of sustainable urbanism 
+and its importance in the 
+context of global 
+urbanization and climate 
+change. 
+ Explore tools, techniques, 
+and frameworks for 
+sustainable urban planning 
+and design. 
+ Analyze case studies of 
+sustainable urban 
+development from different 
+contexts globally. 
+ Develop strategies to 
+integrate sustainability into 
+urban policies, 
+infrastructure, and 
+community planning. 
+ Evaluate the 
+environmental, social, and 
+economic impacts of urban 
+development projects. 
+Module 1: Introduction to Sustainable Urbanism 
+Definition, scope, and evolution of sustainable urbanism; Key 
+principles: livability, resilience, equity, and resource efficiency; 
+Global frameworks: UN Sustainable Development Goals 
+(SDGs), New Urban Agenda; Relationship between 
+urbanization, climate change, and sustainability 
+Module 2: Sustainable Urban Design and Planning 
+Compact cities and mixed-use development; Transit-oriented 
+development (TOD); Green and blue infrastructure planning; 
+Urban morphology and design for walkability; Use of MaaS 
+Transit, NMT, Case studies 
+Module 3: Environmental Sustainability in Urban Areas 
+Urban climate change mitigation and adaptation strategies; 
+Energy-efficient urban infrastructure and renewable energy 
+integration; Urban water management: water-sensitive urban 
+design (WSUD); Waste management and circular economy 
+approaches; Case studies 
+Module 4: Social and Economic Dimensions of Sustainable 
+Urbanism 
+Equity in urban planning and reducing spatial disparities; 
+Affordable housing and inclusive urban development; 
+Community engagement and participatory planning; 
+Sustainable urban economies; Case studies 
+Module 5: Policies, Tools, and Governance for Sustainable 
+Urbanism 
+Policy instruments for sustainable urban development; Role of 
+urban governance and institutions; Assessment tools: LEED-
+ND, BREEAM Communities, Smart Growth; Financing 
+sustainable urban infrastructure; Case studies 
+Upon the completion, students would 
+be able to:   
+ Explain the fundamental concepts of 
+sustainable urbanism and their 
+relevance in contemporary urban 
+planning. 
+ Apply principles of sustainable urban 
+design to real-world urban 
+challenges. 
+ Critically assess urban policies and 
+projects for their sustainability 
+performance. 
+ Formulate actionable plans for 
+sustainable urban development, 
+incorporating environmental, social, 
+and economic dimensions. 
+ Promote community participation 
+and stakeholder engagement in 
+urban sustainability initiatives. 
+Books 
+ Farr, D. (2008). Sustainable Urbanism: Urban Design 
+with Nature. Wiley. 
+ Newman, P., Beatley, T., & Boyer, H. (2017). Resilient 
+Cities: Overcoming Fossil Fuel Dependence. Island 
+Press. 
+ Wheeler, S. M., & Beatley, T. (2014). Sustainable 
+Urban Development Reader. Routledge. 
+ Lehmann, S. (2010). The Principles of Green 
+Urbanism: Transforming the City for Sustainability. 
+Routledge. 
+ 
+Articles & Reports 
+ UN-Habitat. (2016). New Urban Agenda. 
+ World Bank. (2020). World Cities Report 2020: The 
+Value of Sustainable Urbanization. 
+ IPCC. (2022). Climate Change 2022: Impacts, 
+Adaptation, and Vulnerability. 
+ Sustainable Development Solutions Network (SDSN). 
+(2015). Indicators and a Monitoring Framework for 
+the SDGs. 
+ 
+ 
+  
+
+=== PAGE 45 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 4th Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   45 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Indian Knowledge Systems MPUR – 2405C Lecture, Guided practice, and Group Exercise Written Exam and Viva Voce 2 2  Knowledge  
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ To understand Indian 
+Knowledge System (IKS) 
+in urban planning. 
+ To explore traditional 
+planning principles and 
+their relevance. 
+ To analyse cultural, 
+artistic, and indigenous 
+influences on 
+settlements. 
+ To study sustainable 
+practices in traditional 
+urbanism. 
+ To evaluate historical 
+governance models for 
+modern applications. 
+Module 1: Introduction to Indian Knowledge System in Town 
+Planning 
+Overview of Indian Knowledge System (IKS) and its relevance, 
+philosophical foundations in the context of urbanism, key 
+elements: sustainability, harmony, and cosmic order, 
+relationship between nature, culture, and spirituality in 
+traditional planning, the role of Vedic, Buddhist, and Islamic 
+traditions in shaping urban spaces 
+Module 2: Culture, Art Forms, and Spatial Identity 
+Role of culture and traditions in urban form, Temple towns, 
+pilgrimage circuits, and sacred landscapes, Influence of 
+traditional art forms (Warli, Madhubani, Rangoli, frescoes) on 
+urban aesthetics, Performing arts and public spaces—
+Kathakali, Yakshagana, and storytelling spaces 
+Module 3: Cultural Landscaping and Traditional Knowledge 
+Cultural landscaping—Sacred geography, ritual landscapes, and 
+pilgrimage routes, Vastu Shastra as a tool for cultural landscape 
+design, Spirituality and cultural symbolism in the physical 
+layout of urban spaces, Traditional knowledge systems in 
+managing urban landscapes—Water management, planting, 
+and architecture, Sacred groves, water bodies, and their role in 
+shaping the city’s identity 
+Module 4: Governance, Policies, and Applications of Indian 
+Knowledge System 
+IKS in governance, Indigenous land tenure, revenue systems, 
+and their impact on urban planning, Integration of IKS in 
+modern urban planning, Urban resilience through traditional 
+wisdom and community-driven approaches 
+Module 5: Case Studies and Contemporary Relevance 
+Case studies of ancient Indian cities, Lessons from vernacular 
+settlements (Jaisalmer, Bishnoi Villages), Reviving traditional 
+planning principles in modern urbanism, Bridging tradition and 
+modernity for sustainable cities 
+Upon the completion, students would 
+be able to:   
+ Apply IKS concepts in urban 
+planning. 
+ Assess cultural and artistic 
+influences on spaces. 
+ Utilize traditional wisdom for 
+sustainable solutions. 
+ Analyze historical case studies for 
+planning insights. 
+ Integrate IKS principles into 
+contemporary policies. 
+ 
+ Acharya, P. K. (1931). Indian architecture according 
+to Manasara-Silpasastra Manasara Series. 
+Munshiram Manoharlal. 
+ Jha, G. (1939). Manusmriti with Bhashya of 
+Medhatiithi Vol 1-3. The Indian Press. 
+ Shamasastry, R. (1915). Kautilya’s Arthasastra. Sri 
+Raghuveer Printing Press. 
+ Sastri, I. C. (1917). Yukti-Kalpataru. Narendra Nath 
+Bharatiya Kala Prakashan. 
+ Sharma, R. (1934). Smriti Shastra. 
+ Mankad, A. (1950). Aparajitpraccha. 
+ Kangle, R. P. (1960). Kautilya Arthasastra Vol 1-3. 
+Motilal Banarasidass. 
+ Ganapatisastri, T. (1966). Samarangana Sutradhara. 
+University of Baroda Press. 
+ Kumar, P. (1989). Kautilya Arthasastra: An appraisal. 
+Nag Publishers. 
+ Rangarajan, L. N. (1992). Kautilya The Arthashastra. 
+Penguin Books. 
+ Dagens, B. (1995). Mayamata: An Indian treatise on 
+housing architecture and iconography, Vol I & II. 
+Sitaram Bhartia Institute of Science and Research. 
+ Pandey, S. (2007). Mayamata: An Indian treatise on 
+housing architecture and iconography. Chaukhamba 
+Surbharati Prakashan. 
+ Sharma, B. L. (2010). Vishvakarma - vastushastram. 
+Parimal Publications. 
+ Jugnu, S. K. (2011). Aparajitpraccha. Parimal 
+Publications. 
+ Olivelle, P. (2013). King, governance, and law in 
+ancient India: Kauṭilya's Arthaśāstra: A new 
+annotated translation. Oxford University Press. 
+ Apte, P. (2023). Samarangana Sutradhara. IGNCA. 
+ 
+ 
+
+=== PAGE 46 ===
+ M. Plan- URP – Scheme and Syllabus 
+Second Year – 4th Semester (M. Plan - URP) 
+Department of Urban and Regional Planning, School of Planning and Architecture, Bhopal   46 
+Subject Name  Subject Code  Mode of Instruction Method of Evaluation Number of Weekly 
+Periods  
+Credits Learning 
+Domain  
+Land based Financing and 
+Land Value Capture MPUR – 2405D Lecture and Assignment Written Exam and Viva Voce 2 2  Skill & Knowledge 
+Learning Objectives Subject Contents Learning Outcome  Recommended Readings 
+To impart necessary 
+knowledge and skills to 
+enable students: 
+ Understand the strategies 
+for land value capture 
+ To appreciate the 
+application of LVC tools for 
+master plan 
+implementation 
+ Analyze the role of land as a 
+resource in financing urban 
+development and its 
+associated policy 
+implications. 
+ Examine international 
+practices and innovative 
+tools in LVC mechanisms 
+and their adaptability to the 
+Indian context. 
+ Explore the applications of 
+LVC in urban renewal, slum 
+redevelopment, and 
+transportation 
+infrastructure financing in 
+India. 
+Module 1: Financing Urban development 
+History of Land Value Capture and Land based Financing, 
+Innovations in urban finance mechanisms, The concept of 
+"Land as a Resource" and its implications for sustainable urban 
+development. 
+Module 2: LVC as a financial policy and strategy 
+Differentiating cost recovery mechanisms from LVC; Pre-
+requisites for efficient LVC implementation (legal, institutional, 
+and administrative); Assessing the feasibility and constraints of 
+LVC policies. 
+Module 3: LVC Tools and mechanisms- International practices 
+Overview of international LVC practices (e.g., Tax Increment 
+Financing in the US, Transit-Oriented Development in Hong 
+Kong); Successful case studies: Mechanisms, challenges, and 
+outcomes; Lessons from global experiences for Indian 
+adaptation 
+Module 4: LVC Tools and Mechanisms- Indian Beginnings 
+Urban renewal initiatives and LVC applications (e.g., Smart 
+Cities Mission); Slum redevelopment and financing models; 
+Transportation infrastructure financing using LVC (e.g., Delhi 
+Metro, Mumbai Metro); Challenges and future opportunities 
+for LVC in India 
+Upon the completion, students would 
+be able to:   
+ Demonstrate a comprehensive 
+understanding of LVC concepts, 
+tools, and mechanisms. 
+ Apply knowledge of LVC strategies to 
+design feasible financial models for 
+urban infrastructure projects. 
+ Critically evaluate international and 
+Indian LVC practices and recommend 
+context-specific adaptations. 
+ Develop innovative approaches for 
+financing urban renewal, slum 
+redevelopment, and transportation 
+infrastructure. 
+ Ingram, G. K., & Hong, Y. H. (Eds.). (n.d.). Land value 
+capture: Types and outcomes. Lincoln Institute of 
+Land Policy. 
+ Phatak, V. K. (2024). Planning for India’s 
+urbanization. CEPT Press. 
+ Peterson, G. E. (n.d.). Unlocking land values to 
+finance urban infrastructure. World Bank 
+Publications. 
+ Suzuki, H., Murakami, J., Hong, Y., & Tamayose, B. 
+(n.d.). Financing transit-oriented development with 
+land values: Adapting land value capture in 
+developing countries. World Bank Publications. 
+ World Bank. (2020). Innovative land-based financing 
+for urban infrastructure: International experiences 
+and key lessons for developing countries. 
+ Ministry of Housing and Urban Affairs (MoHUA). 
+(n.d.). Best practices in land value capture policy in 
+India. 
+ Hong, Y., & Brubaker, D. (n.d.). Integrating land 
+value capture in urban development projects: 
+Lessons from international practices. 
+ Shah, P. (n.d.). Land value capture in India: Current 
+policies and future potential. Economic and Political 
+Weekly. 
+ Delhi Metro Rail Corporation (DMRC) and value 
+capture financing. 
+ Hong Kong Mass Transit Railway (MTR) and transit-
+oriented development. 
+ 

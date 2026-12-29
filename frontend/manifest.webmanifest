@@ -1,0 +1,17 @@
+{
+  "name": "Atlas · Meridian Urban Planning Atlas",
+  "short_name": "Atlas",
+  "description": "Source-linked urban and regional planning intelligence atlas covering global projects, research, schools, curricula, and spatial datasets.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071822",
+  "theme_color": "#071822",
+  "icons": [
+    {
+      "src": "/frontend/assets/brand/atlas-app-icon.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

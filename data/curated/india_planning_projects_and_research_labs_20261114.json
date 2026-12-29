@@ -1,0 +1,180 @@
+{
+  "last_checked": "2026-11-14",
+  "source_note": "Official authority and university pages reviewed on 2026-11-14. Planning records use approximate city references only; no route or project boundary is inferred.",
+  "projects": [
+    {
+      "id": "dda-master-plan-delhi-2047",
+      "title": "Master Plan for Delhi 2047",
+      "sector": "Urban and regional planning",
+      "project_type": "Statutory city master plan",
+      "place_id": "delhi",
+      "status": "Approved",
+      "client_id": "dda",
+      "reported_date": "2026-08-20",
+      "source_url": "https://www.dda.gov.in/master_plan_2047",
+      "secondary_urls": [
+        {"label": "DDA · Gazette notification", "url": "https://dda.gov.in/master-plan-delhi-2047-gazette", "context": "The DDA lists the Gazette notification published 20 August 2026."}
+      ],
+      "description": "Delhi Development Authority's notified 2047 master-plan framework, with linked policy publications, land-use material, spatial maps and explanatory pages for area-level planning topics. This profile points to the authority's plan hub; component schedules and implementation stages should be checked on their own source pages.",
+      "evidence_summary": "DDA's official plan hub links the MPD-2047 Gazette notification, plan publications, land-use plan, GIS policy and land-use maps, and topic pages for Narela, transit-oriented development, land pooling and neighbourhood redevelopment. The DDA Gazette page lists publication on 20 August 2026. The map marker is a Delhi city reference; no plan boundary is represented.",
+      "status_note": "Notified plan framework; implementation of individual policies and projects has separate stages.",
+      "location_precision": "Delhi city reference · approximate; no plan boundary or route geometry supplied"
+    },
+    {
+      "id": "dda-land-pooling-delhi",
+      "title": "Delhi Land Pooling Policy and service-planning programme",
+      "sector": "Urban and regional planning",
+      "project_type": "Urban extension and land-readjustment planning programme",
+      "place_id": "delhi",
+      "status": "Status Unclear",
+      "client_id": "dda",
+      "reported_date": null,
+      "source_url": "https://www.dda.gov.in/about-land-pooling",
+      "secondary_urls": [
+        {"label": "DDA · land-pooling status page", "url": "https://dda.gov.in/status-land-pooling", "context": "A separate status page is available; its figures and reporting date require direct checking before use."}
+      ],
+      "description": "Delhi's land-pooling programme links urban-extension planning with landowner participation, GIS scrutiny and service planning for mobility, water, sewerage and solid waste. This is a programme-level record, not a mapped sector or parcel.",
+      "evidence_summary": "DDA describes the land-pooling policy, GIS-based scrutiny and consultant work for transport, mobility and infrastructure planning. The page also contains older dated participation figures, so no numeric total or current delivery milestone is asserted here. Check the dated status page before making a current-status decision.",
+      "status_note": "Programme-level planning status; current participation and delivery figures need source-date review.",
+      "location_precision": "Delhi city reference · approximate; no pooled-sector boundary supplied"
+    },
+    {
+      "id": "dda-narela-subcity-area-plans",
+      "title": "Narela sub-city development plan and area layouts",
+      "sector": "Urban and regional planning",
+      "project_type": "Sub-city development plan and area-layout planning",
+      "place_id": "delhi",
+      "status": "Status Unclear",
+      "client_id": "dda",
+      "reported_date": null,
+      "source_url": "https://dda.gov.in/tor-engagement-consultants",
+      "secondary_urls": [
+        {"label": "DDA · Master Plan for Delhi 2047", "url": "https://www.dda.gov.in/master_plan_2047", "context": "The plan hub includes Narela and urban-extension planning material."}
+      ],
+      "description": "Area-level plan preparation for Delhi's Narela sub-city, linking a development plan with layout planning and the relevant zonal framework. The available DDA page lists the consultant terms of reference and planning documents; this record does not infer a current contract milestone.",
+      "evidence_summary": "DDA's consultant-engagement page lists terms of reference for a development plan and area-layout plans for Narela sub-city, alongside zonal planning material. The available page does not establish a current completion or construction stage. The marker is only a Delhi city reference.",
+      "status_note": "The source identifies the planning scope but does not confirm a current milestone.",
+      "location_precision": "Delhi city reference · approximate; Narela plan boundary not supplied"
+    },
+    {
+      "id": "auda-town-planning-schemes-programme",
+      "title": "Ahmedabad Urban Development Authority · Town Planning Scheme programme",
+      "sector": "Urban and regional planning",
+      "project_type": "Land readjustment and detailed-area planning programme",
+      "place_id": "ahmedabad-in",
+      "status": "Status Unclear",
+      "client_id": "auda",
+      "reported_date": null,
+      "source_url": "https://www.auda.org.in/Content/development-46",
+      "secondary_urls": [
+        {"label": "AUDA · Town Planning Scheme process", "url": "https://www.auda.org.in/TPScheme.aspx", "context": "Authority overview of the scheme process and statutory purpose."}
+      ],
+      "description": "AUDA's town-planning scheme portfolio coordinates detailed land readjustment, roads, public facilities and infrastructure as part of development-plan implementation. This entry is a programme profile; it does not imply that all schemes share one lifecycle stage.",
+      "evidence_summary": "AUDA describes preparing draft Town Planning Schemes, implementing revised schemes and monitoring development against the development plan. Its current development page lists scheme material but gives inconsistent aggregate counts between the page summary and table; no programme total is asserted. Verify an individual scheme and its stage before use.",
+      "status_note": "Multiple schemes at different stages; aggregate page count is internally inconsistent.",
+      "location_precision": "Ahmedabad city reference · approximate; individual scheme boundaries are not shown"
+    },
+    {
+      "id": "mumbai-development-plan-2034",
+      "title": "Greater Mumbai Development Plan 2034",
+      "sector": "Urban and regional planning",
+      "project_type": "Statutory city development plan",
+      "place_id": "mumbai",
+      "status": "Approved",
+      "client_id": "mcgm",
+      "reported_date": "2018-09-01",
+      "source_url": "https://portal.mcgm.gov.in/irj/portal/anonymous/qlcedeveplan",
+      "secondary_urls": [
+        {"label": "BMC · Environment Status Report 2021–22", "url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/Environment/Resources/Environment%20Status%20Report/2021-22%20English%20ESR.pdf", "context": "BMC reports the sanctioned plan's effective date and later excluded-part notifications."}
+      ],
+      "description": "Greater Mumbai's sanctioned 2014–2034 development plan, governing land use and development reservations across the municipal planning area. Later modifications and excluded parts have separate notifications.",
+      "evidence_summary": "BMC's official Environment Status Report records that the State sanctioned the Greater Mumbai Development Plan 2034 and that the sanctioned plan came into effect on 1 September 2018; later notifications address excluded parts and regulations. The marker is a Mumbai city reference, not a plan boundary.",
+      "status_note": "The base plan is sanctioned; check later notifications and excluded-part modifications for the specific parcel or policy.",
+      "location_precision": "Mumbai city reference · approximate; no plan boundary supplied"
+    },
+    {
+      "id": "lucknow-master-plan-2031",
+      "title": "Lucknow Master Plan 2031",
+      "sector": "Urban and regional planning",
+      "project_type": "Statutory city master plan",
+      "place_id": "lucknow-in",
+      "status": "Approved",
+      "client_id": "lucknow-development-authority",
+      "reported_date": "2016-12-19",
+      "source_url": "https://www.ldaonline.co.in/doc/LDA/welcome/homepage/DOWNLOADS/46/MasterPlan2031.pdf",
+      "secondary_urls": [],
+      "description": "Lucknow's approved master plan to 2031, providing a statutory spatial framework for the development area. Users should check for subsequent amendments before relying on a specific land-use designation.",
+      "evidence_summary": "The official LDA/UP Town and Country Planning document records Government approval of Lucknow Master Plan 2031 on 19 December 2016 and states that it became effective upon publication. Check later amendments and applicable development controls for current parcel-level decisions.",
+      "status_note": "Approved plan; later amendments should be checked for current parcel-level use.",
+      "location_precision": "Lucknow city reference · approximate; no plan boundary supplied"
+    },
+    {
+      "id": "surat-tapi-riverfront-rejuvenation",
+      "title": "Tapi Riverfront Development and Rejuvenation Project",
+      "sector": "Waterfront and environmental planning",
+      "project_type": "River-corridor planning and public-realm programme",
+      "place_id": "surat-in",
+      "status": "Proposed",
+      "client_id": "surat-municipal-corporation",
+      "reported_date": null,
+      "source_url": "https://www.suratmunicipal.gov.in/Departments/ProjectsUnderPlanningTendering",
+      "secondary_urls": [],
+      "description": "Surat Municipal Corporation's concept for an integrated Tapi river-corridor response linking flood management, river health, public access, land use and continuous public realm. The authority describes an approximately 33 km study reach; no project route geometry is represented in this profile.",
+      "evidence_summary": "SMC lists the Tapi Riverfront Development and Rejuvenation Project under projects in planning/tendering and describes a concept for the river through Surat, including activity mapping, land-use study, flood-carrying capacity, inundation analysis, pollution and public-realm connectivity. The source presents a planning proposal, not evidence that the full corridor is constructed.",
+      "status_note": "Planning/tendering page presents a concept master plan; implementation stage should be checked from current tenders and work orders.",
+      "location_precision": "Surat city reference · approximate; no river-corridor geometry supplied"
+    }
+  ],
+  "research_outputs": [
+    {
+      "id": "urbanshift-coastal-resilient-planning-guidelines-2026",
+      "title": "Guidelines for Preparing Resilient Coastal Zone Development Plans",
+      "output_type": "Planning guideline",
+      "publisher": "National Institute of Urban Affairs · UrbanShift India",
+      "publication_date": null,
+      "themes": ["coastal planning", "climate resilience", "nature-based solutions", "spatial planning", "governance"],
+      "geography": "India · Dumas (Surat), Mahe and Karaikal examples",
+      "open_access_status": "Public official resource page",
+      "source_url": "https://urbanshift.niua.in/resource_detail/guidelines-for-preparing-resilient-coastal-zone-development-plan",
+      "evidence_summary": "The NIUA UrbanShift page describes a planning framework developed with UNEP/GEF and partner authorities, covering coastal-risk databases, nature-based solutions, governance, finance, monitoring and planning-system integration. The page does not state a publication date; none is inferred."
+    },
+    {
+      "id": "urbanshift-coastal-nbs-case-compendium",
+      "title": "Nature-based Solutions for Coastal Resilience · Case-study compendium",
+      "output_type": "Case-study compendium",
+      "publisher": "National Institute of Urban Affairs · UrbanShift India",
+      "publication_date": null,
+      "themes": ["coastal resilience", "nature-based solutions", "ecosystems", "climate adaptation", "community planning"],
+      "geography": "International cases for Indian coastal-city practice",
+      "open_access_status": "Public official resource page",
+      "source_url": "https://urbanshift.niua.in/resource_detail/nature-based-solutions-for-coastal-resilience-a-compendium-of-case-studies-for-sustainable-shorelines",
+      "evidence_summary": "UrbanShift describes a compendium of 17 international cases on coastal nature-based solutions, including mangroves, coral reefs, salt marshes, dunes and living shorelines. It discusses intervention context, stakeholders, outcomes and adoption challenges. The page does not state a publication date; none is inferred."
+    },
+    {
+      "id": "spa-delhi-research-projects-directory",
+      "title": "Research Projects · SPA Delhi public project directory",
+      "output_type": "Research-project catalogue",
+      "publisher": "School of Planning and Architecture, New Delhi",
+      "publication_date": null,
+      "themes": ["urban and regional planning", "transport", "climate", "urban informality", "governance", "heritage"],
+      "geography": "India and international collaborations",
+      "open_access_status": "Public directory page; project detail and status vary",
+      "source_url": "https://www.spa.ac.in/en/research-projects",
+      "evidence_summary": "SPA Delhi's public research-project directory lists faculty-led and sponsored work. Each project should be opened individually to verify its current status, dates and deliverables; this catalogue record is not itself a claim that listed projects remain active."
+    }
+  ],
+  "organizations": [
+    {"id":"dda","name":"Delhi Development Authority (DDA)","type":"Delhi planning and development authority","country":"India","website":"https://dda.gov.in/","source":"https://www.dda.gov.in/planning1","place":"delhi","sectors":["master planning","land pooling","urban extension","transport planning"],"evidence":"DDA's planning page describes the Authority's master, zonal, action-area and urban-extension planning work."},
+    {"id":"auda","name":"Ahmedabad Urban Development Authority (AUDA)","type":"Metropolitan planning and development authority","country":"India","website":"https://www.auda.org.in/","source":"https://www.auda.org.in/Content.aspx?Id=42&Type=C","place":"ahmedabad-in","sectors":["regional planning","town planning schemes","infrastructure planning"],"evidence":"AUDA describes preparing physical plans, draft Town Planning Schemes, implementing revised schemes and monitoring development."},
+    {"id":"lucknow-development-authority","name":"Lucknow Development Authority (LDA)","type":"City planning and development authority","country":"India","website":"https://www.ldaonline.co.in/","source":"https://www.ldaonline.co.in/doc/LDA/welcome/homepage/DOWNLOADS/46/MasterPlan2031.pdf","place":"lucknow-in","sectors":["master planning","development control","urban development"],"evidence":"The LDA-hosted statutory plan identifies the Lucknow Development Authority as the plan authority and custodian."},
+    {"id":"surat-municipal-corporation","name":"Surat Municipal Corporation (SMC)","type":"Municipal government","country":"India","website":"https://www.suratmunicipal.gov.in/","source":"https://www.suratmunicipal.gov.in/Departments/ProjectsUnderPlanningTendering","place":"surat-in","sectors":["municipal planning","riverfront planning","flood management","public realm"],"evidence":"SMC's project page identifies the Corporation's Tapi Riverfront Development and Rejuvenation Project and describes its planning scope."},
+    {"id":"spa-delhi-centre-gis","name":"Centre for Geographic Information Systems (GIS) · SPA Delhi","type":"University geospatial research and training centre","country":"India","website":"https://spa.ac.in/en/research/research-centres/gis","source":"https://spa.ac.in/en/research/research-centres/gis","place":"delhi","sectors":["GIS","spatial data science","urban and regional planning","geospatial training"],"evidence":"SPA Delhi describes the Centre for GIS as a research, training, spatial-data and planning-support hub."},
+    {"id":"spa-delhi-centre-remote-sensing","name":"Centre for Remote Sensing · SPA Delhi","type":"University remote-sensing research centre","country":"India","website":"https://www.spa.ac.in/index.php/en/research/research-centres/remote-sensingrs","source":"https://www.spa.ac.in/index.php/en/research/research-centres/remote-sensingrs","place":"delhi","sectors":["remote sensing","Earth observation","urban planning","climate and disaster analysis"],"evidence":"SPA Delhi describes the Centre for Remote Sensing's Earth-observation research, planning applications and training role."},
+    {"id":"spa-delhi-centre-urban-design-innovation","name":"Centre for Urban Design Innovation · SPA Delhi","type":"University urban-design research centre","country":"India","website":"https://www.spa.ac.in/en/research/research-centres/centre-for-urban-design-innovation","source":"https://www.spa.ac.in/en/research/research-centres/centre-for-urban-design-innovation","place":"delhi","sectors":["urban design","urban form","social urbanism","rural urbanization"],"evidence":"SPA Delhi describes this centre's Urban Form Laboratories and collaborative urban-design research themes."},
+    {"id":"mit-via-learning-lab","name":"Visualization, Inquiry, and Analysis (VIA) Learning Lab · MIT DUSP","type":"University planning pedagogy and geospatial learning laboratory","country":"United States","website":"https://dusp.mit.edu/labs?page=1","source":"https://dusp.mit.edu/labs?page=1","place":"cambridge-ma","sectors":["planning pedagogy","mapping","data science","urban design"],"evidence":"MIT DUSP describes the VIA Learning Lab as developing contextual teaching resources in mapping, design and data science for planners and urban designers."},
+    {"id":"mit-spatial-analysis-action-research","name":"Spatial Analysis and Action Research Group · MIT DUSP","type":"University spatial-analysis and action-research laboratory","country":"United States","website":"https://dusp.mit.edu/labs/spatial-analysis-and-action-research-group","source":"https://dusp.mit.edu/labs/spatial-analysis-and-action-research-group","place":"cambridge-ma","sectors":["spatial data science","participatory mapping","environmental justice","housing"],"evidence":"MIT DUSP describes the group as using spatial data science and mapping to support place-based movements for social justice."},
+    {"id":"mit-science-impact-collaborative","name":"Science Impact Collaborative · MIT DUSP","type":"University collaborative planning and decision research laboratory","country":"United States","website":"https://dusp.mit.edu/labs/science-impact-collaborative","source":"https://dusp.mit.edu/labs/science-impact-collaborative","place":"cambridge-ma","sectors":["collaborative planning","environmental decision-making","public engagement","climate adaptation"],"evidence":"MIT DUSP describes the Collaborative's work on planning and decision techniques for natural-resource management and environmental disputes."},
+    {"id":"mit-urban-mobility-lab","name":"Urban Mobility Lab (JTL) · MIT DUSP","type":"University mobility research laboratory","country":"United States","website":"https://dusp.mit.edu/labs?page=1","source":"https://dusp.mit.edu/labs?page=1","place":"cambridge-ma","sectors":["transport planning","travel behaviour","mobility systems","transport policy"],"evidence":"MIT DUSP describes the Urban Mobility Lab as connecting behavioural science and transportation technology to mobility systems and policy."},
+    {"id":"cept-coe-urban-planning-design","name":"Centre of Excellence in Urban Planning and Design · CEPT University","type":"University centre of excellence","country":"India","website":"https://admissions.cept.ac.in/news/cept-recognized-as-centre-of-excellence-coe-in-urban-planning-and-design-by-the-goi","source":"https://admissions.cept.ac.in/news/cept-recognized-as-centre-of-excellence-coe-in-urban-planning-and-design-by-the-goi","place":"ahmedabad-in","sectors":["urban planning","urban design","professional education","research"],"evidence":"CEPT's official announcement records Government of India recognition of CEPT as a Centre of Excellence in Urban Planning and Design."}
+  ]
+}

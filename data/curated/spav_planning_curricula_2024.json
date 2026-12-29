@@ -1,0 +1,167 @@
+{
+  "catalogue_version": "1.0",
+  "institution_id": "uni-031693825c7fd4b7cd22967e",
+  "institution_name": "School of Planning and Architecture, Vijayawada",
+  "department": "Department of Planning",
+  "country": "India",
+  "city_or_region": "Vijayawada, Andhra Pradesh",
+  "institutional_type": "Institute of National Importance",
+  "website_url": "https://spav.ac.in/",
+  "department_url": "https://www.spav.ac.in/planningdepartment.php",
+  "curriculum_landing_url": "https://www.spav.ac.in/Course_Structure.php",
+  "current_lecture_plans_url": "https://www.spav.ac.in/plan-lectureplans.php",
+  "source_note": "Structured course metadata transcribed from SPA Vijayawada Department of Planning course structures approved for AY 2024-25. The common integrated semester is listed under each programme because each degree requires its own programme-course link. Elective rows preserve the published one-of groups; option rows are not treated as simultaneously required. Audit placeholders with no defined title or credit value are excluded from credit-bearing rows. The institution's live 2026-27 lecture-plan page is linked separately and is not used to imply that the 2024-25 structure has been revised or remains unchanged.",
+  "common_semester": {
+    "sequence": 1,
+    "label": "Semester 1 · Integrated",
+    "credits": 30,
+    "courses": [
+      {"code":"MPIS111","title":"Area Planning Studio","credits":15,"category":"SC"},
+      {"code":"MPIS112","title":"Planning Theories and Concepts","credits":3,"category":"TC"},
+      {"code":"MPIS113","title":"Data Analytics and Techniques in Planning","credits":3,"category":"TC"},
+      {"code":"MPIS114","title":"Habitat and Environment Planning","credits":3,"category":"TC"},
+      {"code":"MPIS115","title":"Infrastructure Planning","credits":3,"category":"TC"},
+      {"code":"MPIS116","title":"Socio-Economic Dimensions in Planning","credits":3,"category":"TC"}
+    ]
+  },
+  "programmes": [
+    {
+      "id":"spav-mplan-urp-2024-25",
+      "name":"Master of Planning (Urban and Regional Planning)",
+      "degree_level":"M.Plan",
+      "specialisation":"Urban and Regional Planning",
+      "duration":"2 years · 4 semesters · 120 credits (AY 2024-25 structure)",
+      "programme_url":"https://spav.ac.in/murp.php",
+      "structure_url":"https://spav.ac.in/2024/pdf/Master%20of%20Urban%20and%20Regional%20Planning%20(MURP).pdf",
+      "syllabus_url":"https://spav.ac.in/2024/pdf/Master%20of%20Urban%20and%20Regional%20Planning%20(MURP).pdf",
+      "curriculum_version":"AY 2024-25 · official department structure",
+      "selection_notes":["Semester 2 Elective 1: choose one listed option.","Semester 3 Elective 2: choose one listed option.","The official document also lists ECOC and PBOC audit-course choices without credit values; these are not counted as credit-bearing courses.","The 2024-25 structure requires six weeks of summer professional training after Semester 2."],
+      "semesters":[
+        {"sequence":2,"label":"Semester 2 · Urban planning","credits":30,"courses":[
+          {"code":"MURP121","title":"Urban Planning Studio","credits":15,"category":"SC"},
+          {"code":"MURP122","title":"Geomatics and Analytics in Planning","credits":3,"category":"JC"},
+          {"code":"MURP123","title":"City and Metropolitan Planning","credits":3,"category":"TC"},
+          {"code":"MURP124","title":"Land Economics and Management","credits":3,"category":"TC"},
+          {"code":"MURP125","title":"Planning Legislation and Governance","credits":3,"category":"TC"},
+          {"code":"MURP1210","title":"Inclusive Planning","credits":3,"category":"OE","selection_group":"MURP-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MURP1211","title":"Social Impact Assessment and Rehabilitation Planning","credits":3,"category":"PE","selection_group":"MURP-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MURP1212","title":"Smart Cities","credits":3,"category":"OE","selection_group":"MURP-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MURP1213","title":"Urban Renewal and Heritage Conservation","credits":3,"category":"PE","selection_group":"MURP-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MURP1214","title":"Systems Thinking and System Dynamics","credits":3,"category":"OE","selection_group":"MURP-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MURP1215/MTP 124","title":"Urban Transport Planning","official_title_as_published":"Urban Trasport Planning","credits":3,"category":"OE","selection_group":"MURP-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MURP1216","title":"Course from another Master’s programme or department-approved online platform","credits":3,"category":"OE","selection_group":"MURP-S2-E1","selection_rule":"Elective 1 · choose any one"}
+        ]},
+        {"sequence":3,"label":"Semester 3 · Regional planning","credits":30,"courses":[
+          {"code":"MURP211","title":"Regional Planning Studio","credits":15,"category":"SC"},
+          {"code":"MPIS212","title":"Research Methods","credits":3,"category":"JC"},
+          {"code":"MURP213","title":"Rural Planning and Development","credits":3,"category":"TC"},
+          {"code":"MURP214","title":"Project Planning and Management","credits":3,"category":"TC"},
+          {"code":"MURP215","title":"Disaster Preparedness and Management","credits":3,"category":"TC"},
+          {"code":"MURP2110","title":"Human Settlements and Climate Change","credits":3,"category":"OE","selection_group":"MURP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MURP2111","title":"Special Area Planning","credits":3,"category":"PE","selection_group":"MURP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MURP2112","title":"Future Settlements","credits":3,"category":"OE","selection_group":"MURP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MURP2113","title":"Tourism Planning and Development","credits":3,"category":"OE","selection_group":"MURP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MURP2114","title":"Planning and Politics","credits":3,"category":"PE","selection_group":"MURP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MURP2115","title":"Advanced Quantitative Methods for Planning","credits":3,"category":"OE","selection_group":"MURP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MURP2116","title":"Principles of Sustainable Development","credits":3,"category":"OE","selection_group":"MURP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MURP2117","title":"Globalization and Social Equity","credits":3,"category":"PE","selection_group":"MURP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MURP2118","title":"Indian Knowledge Systems","credits":3,"category":"OE","selection_group":"MURP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MURP2119","title":"Course from another Master’s programme or department-approved online platform","credits":3,"category":"OE","selection_group":"MURP-S3-E2","selection_rule":"Elective 2 · choose any one"}
+        ]},
+        {"sequence":4,"label":"Semester 4 · Thesis and professional practice","credits":30,"courses":[
+          {"code":"MURP221","title":"Planning Thesis","credits":24,"category":"SC"},
+          {"code":"MURP222","title":"Development Finance","credits":3,"category":"TC"},
+          {"code":"MURP223","title":"Professional Practice in Planning","credits":3,"category":"TC"}
+        ]}
+      ]
+    },
+    {
+      "id":"spav-mplan-epm-2024-25",
+      "name":"Master of Planning (Environmental Planning and Management)",
+      "degree_level":"M.Plan",
+      "specialisation":"Environmental Planning and Management",
+      "duration":"2 years · 4 semesters · 120 credits (AY 2024-25 structure)",
+      "programme_url":"https://spav.ac.in/mepm.php",
+      "structure_url":"https://spav.ac.in/2024/pdf/Master%20of%20Environmental%20Planning%20Management%20(MEPM).pdf",
+      "syllabus_url":"https://spav.ac.in/2024/pdf/Master%20of%20Environmental%20Planning%20Management%20(MEPM).pdf",
+      "curriculum_version":"AY 2024-25 · official department structure",
+      "selection_notes":["Semester 2 Elective 1: choose one listed option.","Semester 3 Elective 2: choose one listed option.","The official document also lists ECOC and PBOC audit-course choices without credit values; these are not counted as credit-bearing courses.","The 2024-25 structure requires six weeks of summer professional training after Semester 2."],
+      "semesters":[
+        {"sequence":2,"label":"Semester 2 · Urban environmental planning","credits":30,"courses":[
+          {"code":"MEPM121","title":"Urban Environmental Planning Studio","credits":15,"category":"SC"},
+          {"code":"MEPM122","title":"Geo-informatics and Analytics in Planning","credits":3,"category":"JC"},
+          {"code":"MEPM123","title":"Environmental Monitoring and Assessment Tools","credits":3,"category":"JC"},
+          {"code":"MEPM124","title":"Theory of Environmental Planning and Design","credits":3,"category":"TC"},
+          {"code":"MEPM125","title":"Environmental Economics","credits":3,"category":"TC"},
+          {"code":"MEPM1210","title":"Ecological Footprint and Carrying Capacity","credits":3,"category":"OE","selection_group":"MEPM-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MEPM1211","title":"Water-centric Planning and Management","credits":3,"category":"OE","selection_group":"MEPM-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MEPM1212","title":"Planning for Healthy Cities","credits":3,"category":"OE","selection_group":"MEPM-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MEPM1213","title":"Planning for Resilient Infrastructure","credits":3,"category":"PE","selection_group":"MEPM-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MEPM1214","title":"Course from another Master’s programme or department-approved online platform","credits":3,"category":"OE","selection_group":"MEPM-S2-E1","selection_rule":"Elective 1 · choose any one"}
+        ]},
+        {"sequence":3,"label":"Semester 3 · Regional environmental planning","credits":30,"courses":[
+          {"code":"MEPM211","title":"Regional Environmental Planning Studio","credits":15,"category":"SC"},
+          {"code":"MPIS212","title":"Research Methods","credits":3,"category":"JC"},
+          {"code":"MEPM213","title":"Environmental Impact Assessment Techniques","credits":3,"category":"TC"},
+          {"code":"MEPM214","title":"Project Planning and Management","credits":3,"category":"TC"},
+          {"code":"MEPM215","title":"Energy Studies in Planning","credits":3,"category":"TC"},
+          {"code":"MEPM2110","title":"Human Settlements and Climate Change","credits":3,"category":"OE","selection_group":"MEPM-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MEPM2111","title":"Integrated Waste Management","credits":3,"category":"PE","selection_group":"MEPM-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MEPM2112","title":"Environmental Data Analytics","credits":3,"category":"PE","selection_group":"MEPM-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MEPM2113","title":"Course from another Master’s programme or department-approved online platform","credits":3,"category":"OE","selection_group":"MEPM-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MEPM2114/MURP215","title":"Disaster Preparedness and Management","credits":3,"category":"OE","selection_group":"MEPM-S3-E2","selection_rule":"Elective 2 · choose any one"}
+        ]},
+        {"sequence":4,"label":"Semester 4 · Thesis and environmental governance","credits":30,"courses":[
+          {"code":"MEPM221","title":"Environmental Planning Thesis","credits":24,"category":"JC"},
+          {"code":"MEPM222","title":"Environmental Justice and Professional Practice","credits":3,"category":"TC"},
+          {"code":"MEPM223","title":"Environmental Law, Policy and Governance","credits":3,"category":"TC"}
+        ]}
+      ]
+    },
+    {
+      "id":"spav-mplan-transport-2024-25",
+      "name":"Master of Planning (Transport Planning)",
+      "degree_level":"M.Plan",
+      "specialisation":"Transport Planning",
+      "duration":"2 years · 4 semesters · 120 credits (AY 2024-25 structure)",
+      "programme_url":"https://spav.ac.in/mtip.php",
+      "structure_url":"https://spav.ac.in/2024/pdf/Master%20of%20Transport%20Planning%20(MTP).pdf",
+      "syllabus_url":"https://spav.ac.in/2024/pdf/Master%20of%20Transport%20Planning%20(MTP).pdf",
+      "curriculum_version":"AY 2024-25 · official department structure",
+      "selection_notes":["The AY 2024-25 structure names this programme M.Plan (Transport Planning) / MTP. SPAV’s current profile page uses Master of Transportation and Infrastructure Planning (MTIP); the catalogue does not assume the two curricula are equivalent.","Semester 2 Elective 1: choose one listed option.","Semester 3 Elective 2: choose one listed option.","The official document also lists ECOC and PBOC audit-course choices without credit values; these are not counted as credit-bearing courses.","The 2024-25 structure requires six weeks of summer professional training after Semester 2."],
+      "semesters":[
+        {"sequence":2,"label":"Semester 2 · Transport planning","credits":30,"courses":[
+          {"code":"MTP121","title":"Transport Planning Studio II","credits":15,"category":"SC"},
+          {"code":"MTP122","title":"Geospatial Techniques for Transportation","credits":3,"category":"JC"},
+          {"code":"MTP123","title":"Highway Planning and Traffic System Design","credits":3,"category":"TC"},
+          {"code":"MTP124","title":"Urban Transport Planning","credits":3,"category":"TC"},
+          {"code":"MTP125","title":"Public Transport Planning","credits":3,"category":"TC"},
+          {"code":"MTP1210","title":"Sociology and Transport Planning","credits":3,"category":"OE","selection_group":"MTP-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MTP1211","title":"Road Safety and Environment","credits":3,"category":"OE","selection_group":"MTP-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MTP1212","title":"Smart Mobility","credits":3,"category":"PE","selection_group":"MTP-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MTP1213","title":"Travel Behaviour","credits":3,"category":"PE","selection_group":"MTP-S2-E1","selection_rule":"Elective 1 · choose any one"},
+          {"code":"MTP1214","title":"Course from another Master’s programme or department-approved online platform","credits":3,"category":"OE","selection_group":"MTP-S2-E1","selection_rule":"Elective 1 · choose any one"}
+        ]},
+        {"sequence":3,"label":"Semester 3 · Transport infrastructure planning","credits":30,"courses":[
+          {"code":"MTP211","title":"Transport Infrastructure Planning Studio","credits":15,"category":"SC"},
+          {"code":"MPIS212","title":"Research Methods","credits":3,"category":"TC"},
+          {"code":"MTP213","title":"Logistics and Freight Distribution","credits":3,"category":"TC"},
+          {"code":"MTP214","title":"Transport Economics","credits":3,"category":"TC"},
+          {"code":"MTP215","title":"Transport Infrastructure Design","credits":3,"category":"TC"},
+          {"code":"MTP2110","title":"Port Planning","credits":3,"category":"PE","selection_group":"MTP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MTP2111","title":"Transport Infrastructure for Tourism Sector","credits":3,"category":"OE","selection_group":"MTP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MTP2112","title":"Transport Infrastructure Finance","credits":3,"category":"PE","selection_group":"MTP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MTP2113","title":"Regional Transport Planning","credits":3,"category":"PE","selection_group":"MTP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MTP 2114","title":"Logistics Inventory Management","credits":3,"category":"PE","selection_group":"MTP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MTP 2115/MEPM215","title":"Energy Studies in Planning","credits":3,"category":"OE","selection_group":"MTP-S3-E2","selection_rule":"Elective 2 · choose any one"},
+          {"code":"MTP 2116","title":"Course from another Master’s programme or department-approved online platform","credits":3,"category":"OE","selection_group":"MTP-S3-E2","selection_rule":"Elective 2 · choose any one"}
+        ]},
+        {"sequence":4,"label":"Semester 4 · Thesis and project appraisal","credits":30,"courses":[
+          {"code":"MTP221","title":"Transport Planning Thesis","credits":24,"category":"SC"},
+          {"code":"MTP222","title":"Project Formulation and Appraisal","credits":3,"category":"TC"},
+          {"code":"MTP223","title":"Transport Policy and Governance","credits":3,"category":"TC"}
+        ]}
+      ]
+    }
+  ]
+}

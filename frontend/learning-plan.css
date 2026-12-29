@@ -1,0 +1,21 @@
+.learning-plan-summary{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr);gap:18px;margin:18px 0;padding:18px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--teal-soft) 42%,var(--surface)),var(--surface));box-shadow:var(--shadow)}
+.learning-plan-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;align-content:start}
+.learning-plan-metrics article{display:grid;gap:6px;min-height:82px;padding:13px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}
+.learning-plan-metrics span,.learning-plan-completion>div:first-child span{color:var(--muted);font-size:12px}
+.learning-plan-metrics strong,.learning-plan-completion>div:first-child b{color:var(--ink);font:500 26px/1 Georgia,"Times New Roman",serif}
+.learning-plan-completion{display:grid;align-content:start;gap:10px}
+.learning-plan-completion>div:first-child{display:flex;align-items:baseline;gap:9px}
+.learning-plan-progress-track{height:9px;overflow:hidden;border-radius:999px;background:var(--line)}
+.learning-plan-progress-track i{display:block;height:100%;border-radius:inherit;background:var(--teal);transition:width .25s ease}
+.learning-plan-completion p{margin:0;color:var(--muted);font-size:11px;line-height:1.5}
+.learning-plan-controls{display:grid;grid-template-columns:minmax(150px,.38fr) minmax(0,1fr);gap:10px;margin:2px 0 4px;padding:12px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--teal-soft) 24%,var(--surface))}
+.learning-plan-controls label{display:grid;align-content:start;gap:5px;color:var(--secondary);font-size:11px;font-weight:650}
+.learning-plan-controls select,.learning-plan-controls textarea{width:100%;min-height:38px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);font:inherit}
+.learning-plan-controls details{min-width:0}
+.learning-plan-controls summary{cursor:pointer;color:var(--secondary);font-size:11px;font-weight:650}
+.learning-plan-controls textarea{display:block;min-height:74px;margin-top:8px;resize:vertical;font-size:12px}
+.learning-plan-controls>details>small{display:block;margin-top:5px;color:var(--muted);font-size:10px}
+.learning-plan-toggle[aria-pressed="true"]{border-color:color-mix(in srgb,var(--teal) 50%,var(--line));color:var(--teal)}
+.learning-empty{display:grid;grid-column:1/-1;justify-items:center;gap:10px;text-align:center}
+.learning-empty .btn{margin-top:3px}
+@media(max-width:640px){.learning-plan-summary{grid-template-columns:1fr;padding:14px}.learning-plan-metrics article{min-height:70px;padding:10px}.learning-plan-controls{grid-template-columns:1fr}}

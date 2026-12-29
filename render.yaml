@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: meridian-urban-atlas
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PLANNING_HOST
+        value: 0.0.0.0
+      - key: PLANNING_KNOWLEDGE_DB
+        value: /app/data/knowledge.sqlite

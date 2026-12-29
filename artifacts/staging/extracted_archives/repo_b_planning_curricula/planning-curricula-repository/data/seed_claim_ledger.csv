@@ -1,0 +1,842 @@
+﻿claim_id,page,block_number,block_type_candidate,text,verification_status,resolution,evidence_url
+seed-p01-b001,1,1,content block,"Global & Indian Planning Curricula:
+Master Subject, Concept & Reading
+Repository
+Exhaustive Classification by Planning Departments, Studio Pedagogies, Core & Frontier Concepts, and
+Canonical Texts Across Premier Institutes
+Institutional & Statutory Scope: This reference compendium synthesizes the official undergraduate,
+postgraduate, and doctoral curricula across India's statutory frameworks (AICTE M.Plan Model Curriculum and
+AICTE B.Plan Model Curriculum), the Schools of Planning and Architecture (SPA Delhi, SPA Bhopal, and SPA
+Vijayawada), the Indian Institutes of Technology (IIT Kharagpur ARP & CoE-UPD, IIT Roorkee DAP, IIT Bombay
+TSE, and IIT Delhi SPP), CEPT University Faculty of Planning, and TISS Mumbai School of Habitat Studies,
+alongside leading global planning schools including MIT DUSP, UC Berkeley DCRP, Harvard GSD, UCL Bartlett
+School of Planning, TU Delft Urbanism, and ETH Zurich SD&IS.
+Master Departmental Taxonomy & Structure
+Departmental Classified Specializations & Thematic Scope Degrees Covered
+Cluster
+Part I: Institutional Comparative mapping of 16 Indian & global institutes; Planning B.Plan, M.Plan (URP),
+Matrix & Core History & Theory, Human Settlements, Demography, Sociology; MCP, MURP, MUP, MSc
+Foundations (Depts. Physical & Urban Planning (Master Plans, URDPFI norms, Spatial Planning
+1–2) Threshold & Location analysis, Urban Renewal).
+Part II: Regional, Regional, Rural & International Development (73rd/74th CAA, M.Plan (RP, TP, Housing),
+Transport & Housing Input-Output, Growth Poles, Corridors); Transport Planning & MUTS, MUH, M.Tech TSE,
+Sectors (Depts. 3–5) Traffic Engineering (4-Stage Modeling, Discrete Choice, MIT/Berkeley HCED & IDG
+LUTI/TOD, ITS, Freight, Aviation); Housing, Real Estate &
+Community Dev. (PMAY, Slum Upgrading, TPS, RERA,
+DCF/REITs).
+Part III: Environment, Environmental Planning, Ecology, EIA/SEA/SIA, Climate Change M.Plan (EP / MEPM), MUI,
+Infrastructure & & Disaster Risk Resilience; Urban Infrastructure, Water BUD, MUD,
+Urban Design (Depts. (IUWM/WASH), Sanitation (DEWATS/FSSM), SWM & Energy; MAUD/MLAUD, MSc
+6–8) Urban Design, Heritage Conservation & Quantitative Urban MIPAD, TISS ECCSS &
+Morphology / Microclimate Physics (SVF, H/W, Oke Flow WPG
+Regimes, LCZs, ENVI-met).
+Part IV: Policy, Law, Public Policy Analysis, Urban & Regulatory Governance, MPP (IITD), MA/MSc UPG
+Finance, Urban AI & Planning Law (LARR 2013, Police Power vs. Eminent Domain), & RPG (TISS), MIT Course
+Studios (Depts. 9–11) Municipal Finance & Land Value Capture (TDR, TIF, Bonds, 11-6, All Studio Tracks
+PPP); Geoinformatics, Remote Sensing, Spatial Econometrics,
+Big Data & AI/ML; Progressive Studio & Thesis/Capstone
+Pedagogy.
+Compilation Basis & Grounding: Extracted directly from senate-approved syllabi, AICTE/ITPI model curricula,
+and official university catalogs. Every subject code, theoretical framework, mathematical indicator, software
+stack, and textbook reference is cross-linked to primary institutional documentation.",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p02-b001,2,1,content block,"1. Institutional & Departmental Matrix: Major Planning Schools in India &
+Abroad
+Planning education operates through specialized departmental divisions that integrate spatial design,
+applied social sciences, civil and environmental engineering, legal-institutional governance, and
+computational urban analytics. Across India, the curriculum is anchored by the AICTE Model Curriculum for
+Bachelor of Planning (B.Plan, 160 credits) and the AICTE Model Curriculum for Master of Planning (M.Plan,
+80 credits), with specialized autonomous adaptations across the three Schools of Planning and
+Architecture (SPAs), the Indian Institutes of Technology (IITs), CEPT University, and TISS Mumbai. Globally,
+top-ranked schools organize coursework around thematic program groups, interdisciplinary studios, and
+quantitative/qualitative methods gateways.
+Institute Planning Departments / Centres / Program Flagship Degrees & Credit Architecture
+Groups
+SPA Delhi Depts. of Physical Planning, Urban Planning, B.Plan (4 yrs); M.Plan (UP, RP, TP, HG, EP — 2
+(SPAD) Regional Planning, Transport Planning, yrs, 84 credits, Common Integrated Sem I);
+Housing, Environmental Planning, Urban MUD; M.Arch (Landscape).
+Design, Landscape Architecture.
+SPA Bhopal Depts. of Urban & Regional Planning (URP), B.Plan (8 semesters, ~180 credits); M.Plan
+(SPAB) Environmental Planning, Transport Planning & (URP, Environmental Planning, TPLM); M.Arch
+Logistics Management (TPLM), Conservation, (Urban & Regional Design, Conservation,
+Landscape. Landscape).
+SPA Department of Planning (Urban & Regional B.Plan (4 yrs); M.Plan (URP), M.Plan (EPM),
+Vijayawada Planning, Environmental Planning & M.Plan (TP) — 2 yrs, 120 credits (30
+(SPAV) Management, Transport Planning). credits/sem across 4 semesters).
+IIT Kharagpur Dept. of Architecture & Regional Planning Master of City Planning (MCP, 2 yrs); M.Tech
+(IIT KGP) (ARP); CoE in Urban Planning & Design (CoE- in Infrastructure Design & Management;
+UPD); Ranbir & Chitra Gupta School of B.Arch (5Y) with Town Planning & Urban
+Infrastructure Design & Management. Design depth; PhD.
+IIT Roorkee Department of Architecture and Planning Master of Urban and Rural Planning (MURP)
+(IITR) (DAP). (2 yrs, 66 credits with PCC, PEC, STAR, SSC
+& 24-credit Thesis); B.Arch; M.Arch; PhD.
+IIT Bombay Transportation Systems Engineering (TSE — M.Tech / PhD in Transportation Systems
+(IITB) CE1, Dept. of Civil Engineering); Centre for Engineering; B.Tech/DD Civil Engineering;
+Urban Science & Engineering (CUSE); CTARA. Interdisciplinary Urban Science & Rural
+Technology programs.
+IIT Delhi (IITD) School of Public Policy (SPP); Transportation Master in Public Policy (MPP) (2 yrs, 54
+Research & Injury Prevention Centre (TRIPP); credits covering STI, Urban Policy,
+Civil Engineering (Transport). Energy/Climate, Infrastructure Finance & 18-
+credit Thesis); PhD.
+CEPT Faculty of Planning (established 1972) & Bachelor of Urban Design (BUD); 2-Year PG
+University Faculty of Design / Architecture. Masters (80 credits) with Common Sem I
+Foundation Studio + MUP, MUH, MUI, MUTS,
+and MUD.
+2",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p03-b001,3,1,content block,"Institute Planning Departments / Centres / Program Flagship Degrees & Credit Architecture
+Groups
+TISS Mumbai School of Habitat Studies (SoHS): Centres for 2-Year M.A./M.Sc. in Urban Policy &
+Urban Policy & Governance, Water Policy, Governance (UPG), Water Policy &
+Climate Change, and Regulatory Governance. Governance (WPG), Environment/Climate
+(ECCSS), and Regulatory Governance (RPG).
+MIT DUSP 4 Program Groups: City Design & SB in Planning (Course 11); SB in Urban
+(USA) Development (CDD); Environmental Policy & Science & Planning with Computer Science
+Planning (EPP); Housing, Community & (Course 11-6); Master in City Planning (MCP);
+Economic Development (HCED); International SM; PhD.
+Development (IDG) + UIS & Mobility.
+UC Berkeley 4 Concentrations: Environmental Planning & Master of City Planning (MCP, 48 units);
+DCRP Healthy Cities (EPHC); Housing, Community & Concurrent MCP/MS (Civil Eng), MCP/MPH
+Economic Development (HCED); (Public Health), MCP/MArch, MCP/MLA; PhD.
+Transportation Planning & Policy; Urban
+Design.
+Harvard GSD Department of Urban Planning and Design Master in Urban Planning (MUP, 80 units: 28
+(USA) (UPD). core, 12 concentration, 8 project-based);
+MAUD / MLAUD; MRE.
+UCL Bartlett The Bartlett School of Planning (BSP) & 1-Yr MSc (180 credits, RTPI/RICS accredited):
+(UK) Development Planning Unit (DPU). Spatial Planning, International Planning,
+Transport, Housing, UDCP, Urban
+Regeneration, MIPAD, IREP, Sustainable
+Urbanism.
+TU Delft (NL) & TU Delft Dept. of Urbanism (Urban Design, TU Delft MSc AUBS — Urbanism Track (120
+ETH Zurich Landscape, Spatial Planning); ETH Zurich D- ECTS); ETH Zurich MSc Spatial Development
+(CH) BAUG / Institute for Spatial and Landscape & Infrastructure Systems (120 ECTS).
+Development (IRL) & IVT.
+2. Department 1: Foundation Core — Planning History, Theory & Human
+Settlements
+Across every major planning school—including the First-Semester Integrated PG Programme at SPA Delhi
+(CA1, CA2, CA3), SPA Vijayawada (MPIS112, MPIS116), AICTE M.Plan Core (MPC101, MHS101, MHS201),
+SPA Bhopal B.Plan (BPLN0114, BPLN0115, BPLN0116, BPLN0316, BPLN0415), IIT Roorkee (ARC-623, ART-
+502, ARS-504), MIT DUSP (11.200 Gateway, 11.013, 11.242), UC Berkeley (CYPLAN 200), UCL Bartlett
+(BENVGPL4 Pillars of Planning), and ETH Zurich (103-0327-00L, 103-0572-00L)—students begin with the
+intellectual foundations of human settlements, historiography, demography, urban sociology, and planning
+theory.
+Exhaustive Concept Repository: History, Theory, Demography & Sociology
+Ancient, Classical & Indigenous Settlement Systems: Neolithic agricultural revolution and surplus
+mobilization; Indus Valley Civilization urbanism (Mohenjo-Daro, Harappa, Dholavira, Lothal — orthogonal
+gridiron, citadel-lower town duality, hydraulic water/drainage engineering); Vedic and classical Indian
+town planning (Nagara Vaastu Shastra, Manasara and Mayamata typologies: Dandaka, Sarvatobhadra,
+Nandyavarta, Padmaka, Swastika, Prastara, Karmuka, Chaturmukha); Chola temple-urbanism
+(Thanjavur, Kanchipuram, Madurai); Mesopotamian, Egyptian, Hellenic (Hippodamian grid, Agora, Polis
+in MIT 11.037), and Roman castrum planning (Cardo-Decumanus, Forum, aqueducts in MIT 11.039).
+3",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p04-b001,4,1,candidate formula or indicator block,"Medieval, Mughal, Colonial & Modernist Planning: Medieval walled towns, guild quarters, and Islamic
+urban morphology; Mughal and Vijayanagara capitals (Shahjahanabad, Fatehpur Sikri, Hampi); British
+colonial spatial restructuring in India (Presidency port cities of Bombay, Calcutta, Madras; Civil Lines,
+Railway Colonies, Cantonments, Hill Stations, and Improvement Trusts); Portuguese enclaves (Goa,
+Cochin, Daman); Political capitals (Lutyens' New Delhi, Le Corbusier's Chandigarh, Otto Koenigsberger's
+Bhubaneswar, Lucio Costa & Niemeyer's Brasilia, Burnham's City Beautiful & 1909 Chicago Plan).
+Utopian & Post-Industrial Pioneers: Ebenezer Howard's Garden City (Three Magnets, polycentric Social
+Cities, Green Belts); Sir Patrick Geddes' Folk-Work-Place triad, Valley Section, Diagnostic Survey before
+Plan, and Conservative Surgery in Indian towns; Tony Garnier's Une Cité Industrielle; Arturo Soria y
+Mata's Linear City; Le Corbusier's Ville Contemporaine, Ville Radieuse, and CIAM Athens Charter
+(functional segregation of dwelling, work, recreation, circulation); Frank Lloyd Wright's Broadacre City;
+Clarence Perry's Neighbourhood Unit and Clarence Stein & Henry Wright's Radburn Superblock; Lewis
+Mumford's regionalism (Eotechnic, Paleotechnic, Neotechnic phases); Constantinos Doxiadis' Ekistics (5
+elements: Nature, Anthropos, Society, Shells, Networks; 15 Ekistic logarithmic scales from Anthropos to
+Ecumenopolis).
+Classical Ecological & Spatial-Economic Urban Theories: Chicago School human ecology (Robert
+Park, Ernest Burgess's Concentric Zone Model, Louis Wirth's Urbanism as a Way of Life); Homer Hoyt's
+Sector Theory; Chauncy Harris & Edward Ullman's Multiple Nuclei Model; James Vance's Urban Realms
+Model; Walter Christaller's Central Place Theory (threshold, range, hexagonal lattices for K = 3 market,
+K = 4 transport, and K = 7 administrative principles); August Lösch's economic landscapes; Johann
+Heinrich von Thünen's agricultural land rent rings; William Alonso's Bid-Rent Curve Theory (locational
+equilibrium of households, firms, and agriculture); George Kingsley Zipf's Rank-Size Rule (P = P / rq)
+r 1
+and Mark Jefferson's Law of the Primate City.
+Procedural & Normative Theories of Planning: Synoptic / Rational-Comprehensive Planning Model
+(survey-analysis-plan, Meyerson & Banfield, Andreas Faludi); Bounded Rationality & Satisficing (Herbert
+Simon); Charles Lindblom's Disjointed Incrementalism (""Muddling Through""); Amitai Etzioni's Mixed
+Scanning; Brian McLoughlin & George Chadwick's Systems Approach to Planning (cybernetic feedback
+loops); Paul Davidoff's Advocacy and Pluralism in Planning; Norman Krumholz's Equity Planning; Sherry
+Arnstein's Ladder of Citizen Participation; John Friedmann's Transactive Planning and Radical Planning;
+Jürgen Habermas, Patsy Healey, Judith Innes & John Forester's Communicative / Collaborative Planning
+Theory; Lawrence Susskind's Consensus Building & Public Dispute Resolution (MIT 11.011/11.255); Susan
+Fainstein's The Just City (equity, diversity, democracy); Post-colonial, Southern, and Insurgent Planning
+(Faranak Miraftab, Ananya Roy's ""idiom of informality"", Gautam Bhan, Vanessa Watson).
+Demography & Urban Sociology: Malthusian, Marxian, Coale-Hoover, and Ravenstein's Laws of
+Migration; Everett Lee's Push-Pull Migration Framework; Todaro Rural-Urban Migration Model;
+Demographic Transition Model; Fertility & Mortality measures (CBR, CDR, TFR, ASFR, IMR, MMR); Age-
+Sex Pyramids, Dependency Ratio, Labour Force & Work Force Participation Rates (LFPR/WFPR);
+Population forecasting (Arithmetic, Geometric, Exponential, Logistic Curve, Cohort-Component Method,
+Ratio & Apportionment Method); Social stratification (caste, class, gender, ethnicity), M.N. Srinivas's
+Sanskritisation, Pierre Bourdieu's Social/Cultural Capital, Henri Lefebvre's Production of Space and Right
+to the City, David Harvey's Spatial Fix and Accumulation by Dispossession, Manuel Castells' Network
+Society & Space of Flows, Saskia Sassen's Global City.
+4",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p05-b001,5,1,candidate course or reading block,"Course Code & Institutes Offering Canonical & Syllabus-Prescribed Readings
+Title
+MPC101 / CA1 / AICTE M.Plan, SPA Peter Hall (2014) Cities of Tomorrow; Lewis Mumford (1961) The
+MPIS112: Planning Delhi, SPAV, SPAB City in History; Patrick Geddes (1915) Cities in Evolution; Ebenezer
+History & Theory BPLN0116/0316, IITR Howard (1898) Garden Cities of To-Morrow; C.A. Doxiadis (1968)
+ARC-623 Ekistics; Philip Allmendinger (2017) Planning Theory; Susan
+Fainstein & James DeFilippis (2016) Readings in Planning Theory;
+John Friedmann (1987) Planning in the Public Domain; Patsy Healey
+(2010) Making Better Places; Ashok Kumar, Sanjeev Vidyarthi &
+Pratyush Prakash (2020) City Planning in India, 1947–2017; M.N.
+Buch (1987) Planning the Indian City; Anthony King (1976) Colonial
+Urban Development.
+11.200 / CYPLAN MIT DUSP, UC Susan Fainstein (2010) The Just City; John Forester (1989)
+200 / BENVGPL4: Berkeley, Harvard Planning in the Face of Power; Jane Jacobs (1961) The Death and
+Gateway Planning GSD, UCL Bartlett, Life of Great American Cities; Henri Lefebvre (1991) The Production
+Theory & History ETH Zurich of Space; David Harvey (1973) Social Justice and the City; Ananya
+Roy & Aihwa Ong (2011) Worlding Cities; Faranak Miraftab & Neema
+Kudva (2014) Cities of the Global South Reader; Peter Hall & Mark
+Tewdwr-Jones (2020) Urban and Regional Planning.
+BPLN0114 / SPA Bhopal, SPA Saskia Sassen (2001) The Global City; Manuel Castells (1977) The
+BPLN0115 / Delhi, AICTE, CEPT, Urban Question; Arjun Appadurai (2001) Deep Democracy; M.S.A.
+MHS101: Human TISS Rao (1990) Urban Sociology in India; Sujata Patel & Kushal Deb
+Settlements, (2009) Urban Studies; R.Y. Singh (2002) Geography of
+Demography & Settlements; P.K. Majumdar (2013) India's Demography; William
+Sociology Alonso (1964) Location and Land Use.
+3. Department 2: Department of Physical & Urban Planning
+The Department of Physical Planning (Undergraduate B.Plan) and the Department of Urban Planning
+(Postgraduate M.Plan at SPA Delhi, MURP at SPA Vijayawada, URP at SPA Bhopal, MUP at CEPT, MCP at
+IIT Kharagpur, MURP at IIT Roorkee, MSc Spatial Planning at UCL Bartlett, and TU Delft Urbanism) form the
+operational core of statutory plan-making, development control, land use planning, urban regeneration,
+and metropolitan management.
+Exhaustive Concept Repository: Physical & Urban Planning
+Hierarchy of Statutory & Strategic Plans: National & State Perspective Plans (20–25 years); Regional
+Plans; Metropolitan Development Plans; Statutory Master Plans / Comprehensive Development Plans
+(CDPs, 20-year horizon); Structure Plans vs. Strategic Spatial Plans; Zonal Development Plans (ZDPs);
+Local Area Plans (LAPs) and Town Planning Schemes (TPS); Detailed Project Reports (DPRs) and Annual
+Action Plans.
+Planning Techniques, Surveys & Base Mapping (AICTE MPC103, BPLN0112/0214/0414): Chain,
+compass, plane table, theodolite, Total Station, and Differential GPS (DGPS) surveying; contouring, spot
+levels, and slope gradient analysis; cartographic scale hierarchy (1:250,000 to 1:50,000 for regional
+plans; 1:25,000 to 1:10,000 for Master Plans; 1:5,000 to 1:2,500 for Zonal Plans; 1:1,000 to 1:500 for
+Local Area / Site layouts); Physical land-use and building surveys (existing land-use classification, 24-
+category URDPFI colour/hatch coding, structural condition, building age, height/FSI, ground coverage,
+residential vs. non-residential density); Socio-economic sampling (stratified, cluster, systematic, quota
+sampling; questionnaire design; focus group discussions).
+5",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p06-b001,6,1,candidate course or reading block,"Spatial Standards & Development Control Regulations (SPA UP2.01, URDPFI 2015): Floor Area Ratio
+(FAR) / Floor Space Index (FSI — base, premium/purchasable, and incentive FAR); Ground Coverage,
+Setbacks, Building Envelope & Light-Plane rules; Gross vs. Net Residential Density (Persons Per Hectare
+[PPH] and Dwelling Units Per Hectare [DU/Ha]); Euclidean Zoning, Performance Zoning, Form-Based
+Codes (FBCs), Incentive/Bonus Zoning, Inclusionary Zoning, Floating Zones, and Mixed-Use Overlay
+Zones; National Building Code of India (NBC) and URDPFI Guidelines (2015) spatial norms for education,
+healthcare, recreation, socio-cultural facilities, and commercial hierarchies.
+Metropolitan Growth, Peri-Urbanization & Spatial Analytical Models (MPC102, UP2.01): Core-Frame
+Theory; Urban Sprawl metrics (leapfrog, ribbon/strip, low-density continuous sprawl; Shannon's Entropy
+index); Peri-Urban Interface (PUI) dynamics, Rurbanisation, and Terry McGee's Desakota (extended
+metropolitan regions in Asia); Boleslaw Malisz's Threshold Analysis (physical, technological, and
+structural thresholds and stepped marginal per-capita capital costs); Economic Base Theory (Basic vs.
+Non-Basic sectors, Location Quotient LQ = (e / e) / (E / E), Economic Base Multiplier); Shift-Share
+i i i
+Analysis (National Growth, Industrial Mix, and Regional Competitive Shift components); Retail
+Gravitation (Reilly's Law of Retail Gravitation, Converse's Breaking-Point Formula, Huff's Probabilistic
+Retail Model); Lorenz Curve, Gini Coefficient, and Theil's Entropy Index of spatial concentration.
+Urban Renewal, Redevelopment & Special Area Planning (UP3.01, UP3.06, UP3.08, UCL MSc Urban
+Regeneration): Distinctions between Urban Renewal, Redevelopment, Rehabilitation, Revitalization,
+Regeneration, Adaptive Reuse, and Infill/Brownfield Development; Plot reconstitution and pooling;
+Special Economic Zones (SEZs), Industrial Townships, Eco-Sensitive Zones, Cantonment towns,
+Port/Coastal cities, and Hill Settlement planning; Informal sector spatial integration (street vendors act,
+home-based enterprises, informal commercial hubs).
+Course Code & Title Institutes Canonical & Syllabus-Prescribed Readings
+Offering
+UP2.01 / MPC102 / SPA Delhi, AICTE Ministry of Urban Development (2015) URDPFI Guidelines (Vol. I &
+MURP123: City & M.Plan, SPAV, II); DDA Master Plan for Delhi 2021 / 2041; Philip R. Berke, David R.
+Metropolitan Planning CEPT MUP, IIT Godschalk, Edward J. Kaiser & Daniel A. Rodriguez (2006) Urban
+KGP MCP Land Use Planning (5th Ed., Univ. of Illinois Press); Norma Evenson
+(1989) The Indian Metropolis; Lewis Keeble (1969) Principles and
+Practice of Town and Country Planning.
+MPC103 / BPLN0214 / AICTE, SPA Ian Bracken (2007) Urban Planning Methods: Research and Policy
+BPLN0414: Planning Bhopal, SPA Analysis; Richard E. Klosterman et al. (2018) Planning Support
+Techniques & Delhi, SPAV Methods: Urban and Regional Analysis and Projection; Xinhao
+Analytical Methods MPIS113 Wang & Rainer vom Hofe (2007) Research Methods in Urban and
+Regional Planning; Mark Monmonier (1996) How to Lie with Maps;
+Nathaniel Lichfield (1996) Community Impact Evaluation.
+UP3.06 / BENVGUR6 / SPA Delhi, UCL Peter Roberts, Hugh Sykes & Rachel Granger (2016) Urban
+BPLN0615: Urban Bartlett, SPA Regeneration (Sage); Nick Gallent & Daniela Ciaffi (2014)
+Regeneration & Bhopal, UC Community Action and Planning; Andrea Cornwall (2011) The
+Community Planning Berkeley Participation Reader; Nabeel Hamdi (1995) Housing Without
+CYPLAN 260 Houses: Participation, Flexibility, Enablement.
+4. Department 3: Department of Regional, Rural & International
+Development Planning
+Taught as a dedicated postgraduate specialization at SPA Delhi (Department of Regional Planning — RPC
+201 to RPS 401), a core pillar of the Master of Urban and Rural Planning (MURP) at IIT Roorkee (ARL-630,
+6",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p07-b001,7,1,candidate course or reading block,"ARL-631), IIT Kharagpur ARP, SPA Vijayawada (MURP211, MURP213), SPA Bhopal (BPLN0412, BPLN0514),
+and internationally through the MIT DUSP International Development Group (IDG — 11.005, 11.140, 11.142)
+and the UCL Bartlett Development Planning Unit (DPU) & MSc International Planning.
+Exhaustive Concept Repository: Regional, Rural & International Development
+Typology & Delineation of Regions (SPA Delhi RPC 201): Formal (homogeneous: physiographic, agro-
+climatic, resource, linguistic), Functional (nodal/polarized: metropolitan city-regions, commuting
+watersheds, market hinterlands), and Planning/Administrative Regions (Macro, Meso, Micro; Interstate,
+State, District, Block/Taluka, Gram Panchayat); Delineation techniques: Weighted Index / Principal
+Component & Factor Analysis for formal regions; Gravity Model, Graph Theory (Alpha, Beta, Gamma
+connectivity indices, König number, Shimbel index), Flow Analysis, and Reilly's Breaking-Point law for
+functional regions.
+Theories of Regional Economic Growth & Spatial Disparity: François Perroux's Growth Pole Theory
+and Jacques Boudeville's Growth Centres (propulsive industries, polarization and trickle-down effects);
+Gunnar Myrdal's Cumulative Causation Theory (Backwash vs. Spread effects); Albert Hirschman's
+Unbalanced Growth (Core-Periphery polarization vs. trickling-down, forward and backward linkages);
+Ragnar Nurkse's Balanced Growth; John Friedmann's Core-Periphery Stages Model (Pre-industrial,
+Transitional primacy, Industrial deconcentration, Post-industrial functionally interdependent polycentric
+system); Paul Krugman's New Economic Geography (NEG) (centripetal agglomeration economies vs.
+centrifugal dispersion forces); Michael Lipton's Urban Bias Thesis.
+Quantitative Regional Accounting & Input-Output Modeling (RPC 201 / CA3): Wassily Leontief's Input-
+Output Analysis (X = (I − A)−1Y, technical coefficients matrix A, Leontief inverse multiplier matrix);
+Walter Isard's Regional Science & Industrial Complex Analysis; Alfred Weber's Industrial Location
+Triangle (material index, isodapanes, labour and agglomeration deviations); Guttman's Scalogram and
+Sociogram for settlement hierarchy and functional centrality; Composite Index of Regional Deprivation.
+District, Block, Village & Corridor Planning in India (RPC 203, RPS 206, RPS 305): 73rd and 74th
+Constitutional Amendment Acts (1992) — 11th & 12th Schedules, Gram Sabha, Panchayati Raj
+Institutions (PRIs), District Planning Committees (DPCs under Article 243ZD), and Metropolitan Planning
+Committees (MPCs under Article 243ZE); Gram Panchayat Spatial Development Plans (GPDP); Shyama
+Prasad Mukherji Rurban Mission (SPMRM), Sansad Adarsh Gram Yojana (SAGY), PURA, MGNREGA, and
+vibrant village frameworks; Mega Industrial & Freight Corridors (Golden Quadrilateral, DMIC, CBIC,
+EDFC/WDFC); River Valley Authorities (DVC), Backward Region Grant Fund (BRGF), Aspirational Districts
+Programme, and Fifth/Sixth Schedule Tribal Sub-Plan (PESA Act) governance.
+Course Code & Title Institutes Canonical & Syllabus-Prescribed Readings
+Offering
+RPC 201 / ARL-630 / SPA Delhi, IIT John Glasson & Tim Marshall (2007) Regional Planning
+BPLN0412: Regional Roorkee, IIT KGP, (Routledge); Walter Isard (1975) Introduction to Regional Science;
+Planning & Dynamics SPA Bhopal, SPAV R.P. Misra (1992) Regional Planning: Concepts, Techniques,
+Policies and Case Studies; K.V. Sundaram (1977) Urban and
+Regional Planning in India; Chandrasekhara & Sundaram Regions
+and Regionalism in India; NCRPB Regional Plan 2021 / 2041.
+7",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p08-b001,8,1,candidate course or reading block,"Course Code & Title Institutes Canonical & Syllabus-Prescribed Readings
+Offering
+RPC 203 / ARL-631 / SPA Delhi, IIT Katar Singh (2009) Rural Development: Principles, Policies and
+MURP213: District & Roorkee, SPA Management (Sage); Robert Chambers (1983) Rural
+Rural Planning Vijayawada, SPAB Development: Putting the Last First; Planning Commission of India
+BPLN0514 (2008) Manual for Integrated District Planning; S.K. Kulshrestha
+(2012) Urban and Regional Planning in India: A Handbook for
+Professional Practice.
+11.005 / 11.140 / MIT DUSP (IDG), Amartya Sen (1999) Development as Freedom; Albert O.
+BENVGPL6: UCL Bartlett, UC Hirschman (1958) The Strategy of Economic Development;
+International Berkeley CYPLAN Gunnar Myrdal (1957) Economic Theory and Under-Developed
+Development & 250 Regions; Masahisa Fujita, Paul Krugman & Anthony Venables
+Comparative Planning (1999) The Spatial Economy (MIT Press).
+5. Department 4: Department of Transportation Planning, Traffic
+Engineering & Mobility Systems
+Transportation is taught both as a specialist planning degree (M.Plan Transport Planning at SPA Delhi,
+M.Plan TPLM at SPA Bhopal, MTP at SPA Vijayawada, Master of Urban Transport Systems [MUTS] at
+CEPT, MSc Transport and City Planning at UCL Bartlett, UC Berkeley Transportation Concentration, and
+MIT DUSP Mobility Systems) and as a quantitative engineering specialization (M.Tech Transportation
+Systems Engineering [CE1] at IIT Bombay and ETH Zurich Transport Systems & Behaviour).
+Exhaustive Concept Repository: Transport Planning, Engineering & Logistics
+Four-Stage Aggregate & Activity-Based Travel Demand Modeling (SPA TP2.01, TP3.08, ETH 101-
+0417-00L): Study area delineation (cordon line, screen lines, Traffic Analysis Zones [TAZs]); Household
+Interview Surveys (HIS), Roadside Origin-Destination (O-D), License Plate, and Classified Volume
+counts; (1) Trip Generation: Multiple Linear Regression, Cross-Classification / Category Analysis; (2) Trip
+Distribution: Growth Factor methods (Uniform, Average, Fratar, Furness) and Synthetic Gravity Models
+(singly and doubly constrained, impedance functions f(c ) = c −α exp(−βc )), Intervening Opportunities
+ij ij ij
+Model; (3) Modal Split & Discrete Choice Analysis: Random Utility Maximization (RUM), Binary &
+Multinomial Logit (MNL), Independence of Irrelevant Alternatives (IIA) property, Nested Logit, Mixed
+Logit, Probit, Revealed vs. Stated Preference (RP/SP) survey design, Value of Travel Time Savings
+(VTTS), and Generalized Cost; (4) Traffic Assignment: All-or-Nothing, Wardrop's First Principle (User
+Equilibrium [UE] via Frank-Wolfe algorithm) and Second Principle (System Optimum [SO]), Stochastic
+User Equilibrium (SUE), Capacity Restraint (BPR function), Dynamic Traffic Assignment (DTA), and
+Agent-Based Simulation (MATSim in ETH 101-0491-00L).
+Land Use–Transport Integration (LUTI) & Transit-Oriented Development (UP2.08, Berkeley CYPLAN
+C213): The Land Use–Transport Feedback Cycle (Wegener); Walter Hansen's Potential Accessibility
+Model (A = Σ O f(c )); Ira Lowry's Model of a Metropolis & Garin-Lowry Spatial Allocation Model (basic
+i j j ij
+employment → residential location → service employment iteration); UrbanSim (Paul Waddell, UC
+Berkeley); Transit-Oriented Development (TOD — 5Ds of Ewing & Cervero: Density, Diversity, Design,
+Destination accessibility, Distance to transit; station influence zones, value capture financing); Avoid-
+Shift-Improve (A-S-I) sustainable mobility framework; Non-Motorized Transport (NMT), Complete
+Streets, and 15-Minute City accessibility.
+Traffic Engineering, Geometric Design & Road Safety (TP2.02, TP2.07, TP2.08, IITB CE 334/773/774):
+Fundamental Diagram of Traffic Flow (q = u · k, Greenshields, Greenberg, Underwood models),
+8",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p09-b001,9,1,candidate course or reading block,"Shockwave & Queuing analysis (M/M/1, deterministic/stochastic queues), Car-Following & Lane-
+Changing micro-simulation; Static & Dynamic Passenger Car Units (PCU) in heterogeneous Indian
+traffic; Highway Capacity Manual (HCM / Indo-HCM) Level of Service (LOS A–F); Geometric design of
+urban/rural roads (IRC/AASHTO standards: sight distance [SSD, OSD, ISD], horizontal transition curves,
+superelevation, vertical summit/valley curves, channelized intersections, roundabouts, grade-separated
+interchanges); Traffic signal design (Webster's optimal cycle time C = (1.5L + 5) / (1 − Y), saturation
+0
+flow, green split, vehicle-actuated signals, green wave coordination, TRANSYT/SIDRA); Road Safety
+Audits (RSA), Blackspot crash modeling (Poisson/Negative Binomial), Haddon Matrix, Vision Zero, and
+Traffic Noise (L , L ) & vehicular emission dispersion modeling.
+10 eq
+Public Transport Operations, ITS, Urban Freight, Aviation & Transport Economics (TP2.03, TP2.04,
+TP3.01, TP3.02, TP3.03, TP3.06, TP3.07): Mass transit spectrum (Para-transit/IPT, City Bus, BRTS,
+LRT, Monorail, Metro Rail, Regional Rapid Transit [RRTS]); Transit network design, line capacity,
+headway, frequency setting, crew/vehicle scheduling (Ceder), depot & multimodal interchange planning;
+Intelligent Transport Systems (ITS — ATMS, ATIS, APTS, CVOs, V2X cooperative autonomous systems);
+City Logistics & Urban Freight (Vehicle Routing Problem [VRP], Travelling Salesman Problem [TSP],
+Freight Consolidation Centres, Low Emission Zones, Logistics Sprawl); Airport Planning (ICAO/FAA
+runway orientation by wind rose, basic runway length corrections, airside/landside terminal design in
+IITB CE 775); Transport Economics (Marginal Social Cost Pricing, Pigouvian Congestion Pricing, Mohring
+Effect, Price Elasticity, HDM-4 road asset evaluation, Economic Cost-Benefit Analysis [EIRR, NPV, VOC
+savings]); Software Lab stack: VISUM, VISSIM, CUBE, EMME, TRANSYT, SIDRA, MX-ROAD, HDM-4,
+MATSim, SUMO.
+Course Code & Title Institutes Canonical & Syllabus-Prescribed Readings
+Offering
+TP2.01 / TP3.08 / SPA Delhi, UC Juan de Dios Ortúzar & Luis G. Willumsen (2011) Modelling Transport
+CYPLAN C213 / 101- Berkeley, ETH (4th Ed., Wiley); Moshe Ben-Akiva & Steven R. Lerman (1985) Discrete
+0417: Urban & Zurich, CEPT Choice Analysis (MIT Press); Kenneth Train (2009) Discrete Choice
+Analytical Transport MUTS, IIT Methods with Simulation; Michael D. Meyer & Eric J. Miller (2001)
+Planning Bombay Urban Transportation Planning; Michael J. Bruton (1985) Introduction
+to Transportation Planning; P.K. Sarkar, V. Maitri & G.J. Joshi (2014)
+Transportation Planning: Principles, Practices and Policies.
+TP2.02 / TP2.07 / CE SPA Delhi, IIT L.R. Kadiyali (2016) Traffic Engineering and Transport Planning
+334 / CE 773–774: Bombay TSE, (Khanna Publishers); Roger P. Roess, Elena S. Prassas & William R.
+Traffic Engineering AICTE MPC105, McShane (2019) Traffic Engineering (Pearson); C.S. Papacostas & P.D.
+& Highway Design IITR ARL-623 Prevedouros (2015) Transportation Engineering and Planning; S.K.
+Khanna & C.E.G. Justo Highway Engineering; Adolf D. May (1990)
+Traffic Flow Fundamentals; CSIR-CRRI (2017) Indian Highway Capacity
+Manual (Indo-HCM).
+TP2.03 / TP2.04 / SPA Delhi, MIT Vukan R. Vuchic (2005) Urban Transit: Operations, Planning, and
+TP3.02 / 11.149: DUSP, UCL Economics & (2007) Urban Transit Systems and Technology (Wiley);
+Public Transit, Bartlett, ETH Avishai Ceder (2016) Public Transit Planning and Operation; Robert
+Freight & 101-0427 Cervero (1998) The Transit Metropolis; Ashish Verma & T.V.
+Sustainable Mobility Ramanayya (2014) Public Transport Planning and Management in
+Developing Countries; Kenneth Button (2010) Transport Economics;
+Dinesh Mohan et al. (2009) Road Safety in India.
+9",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p10-b001,10,1,candidate formula or indicator block,"6. Department 5: Department of Housing, Real Estate & Community
+Development
+Housing and Real Estate are taught through dedicated departments at SPA Delhi (Department of Housing
+— H 2.01 to H 4.03), CEPT University (Master of Urban Housing [MUH]), MIT DUSP (Housing, Community
+and Economic Development [HCED] & Center for Real Estate — 11.041, 11.137, 11.355, 11.404, 11.431,
+11.452), UC Berkeley DCRP (HCED Concentration — CYPLAN 207, 230, 235, 260), Harvard GSD (MUP &
+Master in Real Estate), and UCL Bartlett (MSc Housing and City Planning & MSc International Real Estate
+and Planning).
+Exhaustive Concept Repository: Housing, Land Markets & Real Estate
+Housing Need, Demand, Shortage & Typologies (SPA H2.01, H2.02, CB2): Census of India & TG-12
+methodology for estimating urban housing shortage (obsolescence, congestion factor,
+unacceptable/kutcha housing, homelessness); Housing Need vs. Effective Market Demand; Affordability
+indices (Housing Cost Burden / Price-to-Income Ratio [PIR], Rent-to-Income Ratio); Housing filtering
+theory (upward/downward filtering, vacancy chains) and Residential Mobility life-cycle theory; Housing
+typologies (plotted, row, walk-up, high-rise group housing, chawls, urban villages, co-housing,
+cooperative housing, rental & social housing); Layout optimization (Cluster/Court, Radburn, Site &
+Services incremental starter cores).
+Informal Settlements, Slum Upgrading & Anti-Displacement (H3.02, MIT 11.408/11.452, TISS UPG):
+John F.C. Turner's Self-Help Housing (""Housing as a Verb"" vs. ""Housing as a Noun"", freedom to build,
+dweller control); Hernando de Soto's land titling vs. Geoffrey Payne's Continuum of Land Rights and
+perceived tenure security; Typologies of informality (notified vs. non-notified slums, squatter
+settlements, unauthorized colonies, pavement dwellers, inner-city dilapidated tenements); Policy
+evolution in India: Slum Clearance (1950s) → Environmental Improvement of Urban Slums (EIUS) →
+World Bank Sites & Services → VAMBAY / JNNURM (BSUP/IHSDP) → Rajiv Awas Yojana (RAY) →
+Pradhan Mantri Awas Yojana (PMAY-Urban: ISSR in-situ slum redevelopment using land as a resource,
+CLSS credit-linked subsidy, AHP affordable housing in partnership, BLC beneficiary-led construction;
+and PMAY-Gramin); Gentrification (Ruth Glass, Neil Smith's Rent Gap Theory), racial capitalism, and
+anti-eviction planning.
+Urban Land Management, Real Estate Valuation & Housing Finance (H2.03, H2.04, H3.01, MPPE201):
+Land assembly mechanisms: Compulsory Acquisition vs. Town Planning Schemes (TPS in
+Gujarat/Maharashtra — land pooling & readjustment), Guided Urban Development, Accommodation
+Reservation, and Transferable Development Rights (TDR); Real Estate Valuation (Comparable Sales,
+Income Capitalization / Discounted Cash Flow [DCF], Residual Land Valuation, Hedonic Pricing Model);
+Real Estate Investment Analysis (Net Present Value [NPV], Internal Rate of Return [IRR], Debt Service
+Coverage Ratio [DSCR], Capitalization Rate, REITs, Mortgage-Backed Securitization in MIT
+11.353/11.424/11.431); Real Estate (Regulation and Development) Act (RERA 2016), Model Tenancy Act;
+Institutional housing finance (NHB, HUDCO, HFCs, micro-finance for housing) and alternative low-cost
+building technologies (BMTPC, Laurie Baker, Nirmithi Kendras, prefabricated/modular systems in H2.07).
+10",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p11-b001,11,1,candidate course or reading block,"Course Code & Title Institutes Canonical & Syllabus-Prescribed Readings
+Offering
+H2.01 / H3.02 / ARL- SPA Delhi, IIT John F.C. Turner (1976) Housing by People; Jorge E. Hardoy &
+626 / 11.404: Housing Roorkee, CEPT David Satterthwaite (1989) Squatter Citizen; Cedric Pugh (1990)
+Policy, Informality & MUH, MIT DUSP, Housing and Urbanisation: A Study of India; Paul Jenkins, Harry
+Slums UC Berkeley Smith & Ya Ping Wang (2007) Planning and Housing in the Rapidly
+Urbanising World; Alex F. Schwartz (2021) Housing Policy in the
+United States; Nicholas Dagen Bloom & Lawrence J. Vale (2015)
+Public Housing Myths.
+H2.03 / H2.04 / H3.01 SPA Delhi, AICTE David M. Geltner, Norman G. Miller, Jim Clayton & Piet Eichholtz
+/ MPPE201 / 11.431: M.Plan, MIT (2014) Commercial Real Estate Analysis and Investments; Llerena
+Land Management, DUSP, UCL G. Searle (2016) Landscapes of Accumulation: Real Estate and the
+Real Estate & Finance Bartlett IREP, IITR Neoliberal Imagination in Contemporary India; Sai Balakrishnan
+ARL-627/628 (2019) Shareholder Cities; Gerard van Bortel et al. (2018)
+Affordable Housing Governance and Finance; V.K. Kohli (2007)
+Housing Finance Agencies in India.
+7. Department 6: Department of Environmental Planning, Climate
+Change, Ecology & Disaster Resilience
+Environmental Planning is offered as a dedicated postgraduate degree at SPA Delhi (M.Plan Environmental
+Planning — EP 2.01 to EP 4.03), SPA Bhopal (Department of Environmental Planning), SPA Vijayawada
+(M.Plan Environmental Planning and Management [MEPM]), TISS Mumbai (M.A./M.Sc. Environment,
+Climate Change and Sustainability Studies [ECCSS]), MIT DUSP (Environmental Policy and Planning [EPP]
+— 11.169, 11.170, 11.171, 11.382), UC Berkeley DCRP (Environmental Planning and Healthy Cities [EPHC] —
+CYPLAN C251, 254, C256), and ETH Zurich (Landscape Planning & Environmental Systems).
+Exhaustive Concept Repository: Environmental Planning, Climate & Disasters
+Landscape Ecology, Carrying Capacity & Suitability Analysis (SPA EP2.01, EP3.08, MPC107): Ian
+McHarg's Ecological Determinism & Sieve-Map Overlay Method (physiography, geology, hydrology,
+soils, plant associations, wildlife habitats); Richard Forman's Patch-Corridor-Matrix landscape ecology
+model; Urban Metabolism (material and energy flow analysis [MEFA], circular urban metabolism);
+Ecological Footprint & Biocapacity accounting (Wackernagel & Rees); Carrying Capacity-Based
+Developmental Planning (Supportive vs. Assimilative capacity of air, water, land, and infrastructure);
+Millennium Ecosystem Assessment (Provisioning, Regulating, Cultural, and Supporting ecosystem
+services; InVEST valuation toolkits).
+Environmental Monitoring, Pollution Modeling & Remediation (EP2.02, EP2.03, EP2.08, EP3.09):
+Ambient Air Quality monitoring (PM , PM , SO , NO , CO, O , National Ambient Air Quality Standards
+2.5 10 2 x 3
+[NAAQS], Air Quality Index [AQI]); Meteorology & Atmospheric Dispersion Modeling (Adiabatic Lapse
+Rate, Atmospheric Stability Classes A–F [Pasquill-Gifford], Mixing Height, Plume behaviour [looping,
+coning, fanning, lofting, fumigation], Gaussian Plume & Line-Source Dispersion Models); Water Quality
+parameters (pH, DO, BOD, COD, TDS, TSS, Coliform, Streeter-Phelps Dissolved Oxygen Sag Curve); Soil
+erodibility (USLE) & Degraded/Contaminated Brownfield Land Remediation (Constructed Wetlands,
+Phytoremediation, Bioremediation, NEERI Phytorid & Root-Zone Treatment).
+Environmental, Strategic & Social Impact Assessment (EP2.04, EP3.04, EP3.10, IITR ARL-633): EIA
+Notification 2006 & amendments (Category A & B1/B2 projects, Screening, Scoping, Terms of Reference
+[ToR], Baseline Studies, Impact Prediction, Public Hearing, Environmental Management Plan [EMP]); EIA
+Methodologies (Ad-hoc, Checklists, Leopold Interaction Matrix, Sorensen Network Method, Battelle
+11",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p12-b001,12,1,candidate course or reading block,"Environmental Evaluation System [EES], GIS Overlay); Strategic Environmental Assessment (SEA) for
+policies, plans, and programmes; Social Impact Assessment (SIA) and Resettlement & Rehabilitation
+(R&R under LARR Act 2013); Environmental Economics & Valuation (EP3.01 — Pigouvian Taxes, Coase
+Theorem, Cap-and-Trade, Total Economic Value [Use, Option, Existence/Bequest value], Contingent
+Valuation Method [CVM], Travel Cost Method, Hedonic Pricing, Green GDP, ISO 14001 Environmental
+Auditing, Life Cycle Assessment [LCA], and ESG/BRSR reporting at TISS ECCSS).
+Climate Change, Healthy Cities & Disaster Risk Resilience (EP2.07, UP3.03/4.04, MPC203, MIT
+11.156/11.170, Berkeley CYPLAN C256): UNFCCC, Kyoto Protocol, Paris Agreement NDCs, IPCC AR6
+risk framework (Risk = f(Hazard, Exposure, Vulnerability)); City-scale GHG Inventories (GPC Scope 1, 2,
+and 3 emissions); National Action Plan on Climate Change (NAPCC — 8 Missions including National
+Mission on Sustainable Habitat [NMSH]) and State/Local Action Plans (SAPCC/LAPCC); Blue-Green
+Infrastructure (BGI), Sponge Cities, and Nature-Based Solutions (NbS); Sendai Framework for Disaster
+Risk Reduction (2015–2030), Hyogo Framework, India's Disaster Management Act (2005 — NDMA,
+SDMA, DDMA), BMTPC Vulnerability Atlas of India (seismic zones II–V, wind/cyclone, flood hazard
+micro-zonation), Incident Command System (ICS), and Post-Disaster Needs Assessment (PDNA) & Build
+Back Better; Urban Public Health & Healthy Cities (Health Impact Assessment [HIA], social determinants
+of health, environmental justice).
+Course Code & Title Institutes Canonical & Syllabus-Prescribed Readings
+Offering
+EP2.01 / MPC107 / SPA Delhi, Ian L. McHarg (1969/2008) Design with Nature (Wiley); Frederick
+MPIS114 / CYPLAN 254: AICTE, SPAV, R. Steiner (2008) The Living Landscape: An Ecological Approach
+Environmental Planning UC Berkeley, to Landscape Planning; Thomas L. Daniels (2014) The
+& Ecology ETH Zurich Environmental Planning Handbook (APA Planners Press); Forster
+Ndubisi (2014) The Ecological Design and Planning Reader;
+Richard T.T. Forman (2014) Urban Ecology: Science of Cities.
+EP2.04 / EP3.01 / SPA Delhi, SPAV John Glasson, Riki Therivel & Andrew Chadwick (2012)
+EP3.04 / ARL-633: EIA, MEPM, IIT Introduction to Environmental Impact Assessment; Larry W.
+SEA & Environmental Roorkee, TISS Canter (1996) Environmental Impact Assessment (McGraw-Hill);
+Economics ECCSS Riki Therivel (2010) Strategic Environmental Assessment in Action;
+Charles D. Kolstad (2011) Environmental Economics; Jetske A.
+Bouma & Pieter van Beukering (2015) Ecosystem Services: From
+Concept to Practice.
+EP2.07 / MPC203 / SPA Delhi, Harriet Bulkeley (2013) Cities and Climate Change (Routledge);
+11.170 / CYPLAN C256: AICTE, MIT Damon P. Coppola (2015) Introduction to International Disaster
+Climate Resilience, DUSP, UC Management; Jason Corburn (2009) Toward the Healthy City:
+Disasters & Healthy Berkeley, IITR People, Places, and the Politics of Urban Planning (MIT Press);
+Cities ARL-632 Lawrence Susskind & Shafiqul Islam (2012) Water Diplomacy;
+NDMA (2007) Disaster Management Guidelines.
+8. Department 7: Department of Urban Infrastructure, Utilities, Water &
+Energy Systems
+Infrastructure Planning is taught as a specialized degree at CEPT University (Master of Urban
+Infrastructure [MUI]), UCL Bartlett (MSc Mega Infrastructure Planning, Appraisal and Delivery [MIPAD]),
+ETH Zurich (Network Infrastructure & Urban Water Management — 101-0509-20L, 102-0248-00L), TISS
+Mumbai (M.A./M.Sc. Water Policy and Governance [WPG]), and IIT Kharagpur (School of Infrastructure
+Design & Management), as well as a mandatory core subject across all planning curricula (AICTE MPC104
+12",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p13-b001,13,1,candidate course or reading block,"& MPOE102, SPA Delhi UP2.02 & CB1, SPAV MPIS115, SPAB BPLN0312, IITR ARC-625, ARL-624, ARL-625,
+MIT 11.165, 11.381, UC Berkeley CYPLAN 214).
+Exhaustive Concept Repository: Utilities, Water, Sanitation, SWM & Energy
+Water Supply Systems & Integrated Urban Water Management (UP2.02, MPC104, MPOE102, TISS
+WPG): CPHEEO per-capita water supply norms (135 LPCD urban with sewerage, 70 LPCD without, 55
+LPCD under Jal Jeevan Mission rural) and institutional/industrial/fire demand formulas (Kuichling's,
+Freeman's, Buston's, National Board of Fire Underwriters); Raw water intake, treatment plant sizing
+(coagulation, flocculation, sedimentation, rapid sand filtration, disinfection), Mass Curve method for
+service reservoir storage, and distribution network topologies (Dead-End, Grid-Iron, Ring, Radial; Hardy
+Cross hydraulic head-loss balancing); Unaccounted-for Water (UFW) / Non-Revenue Water (NRW) &
+District Metered Areas (DMAs); Rainwater Harvesting & Aquifer Recharge, Water Footprint (Blue, Green,
+Grey water — Hoekstra), and Water Sensitive Urban Design (WSUD).
+Sanitation, Sewerage, Faecal Sludge & Stormwater Drainage (CB1, MPIS115): Separate, Combined,
+and Partially Separate sewerage networks; Dry Weather Flow (DWF, typically 80% of water supply),
+self-cleansing velocity (0.6–0.75 m/s), Manning's hydraulic formula; Centralized Sewage Treatment
+Plants (ASP, SBR, MBBR, UASB, Oxidation Ponds) vs. Decentralized Wastewater Treatment Systems
+(DEWATS — settler, baffled reactor, anaerobic filter, planted gravel filter) and Faecal Sludge & Septage
+Management (FSSM); Stormwater runoff estimation via the Rational Method (Q = C · I · A / 360), Time of
+Concentration (Kirpich formula), IDF curves, return periods, and Sustainable Drainage Systems (SuDS /
+bioswales, detention/retention basins, permeable pavements).
+Integrated Solid Waste Management (ISWM), Energy, Telecom & Service Benchmarks (UP2.02, MIT
+11.165): Solid Waste Management Rules (2016) — source segregation (wet/biodegradable,
+dry/recyclable, domestic hazardous), proximate & ultimate chemical analysis (C/N ratio, calorific value,
+moisture content), primary collection & transfer station optimization, Material Recovery Facilities
+(MRFs), biological processing (windrow/vermi-composting, biomethanation), thermal Waste-to-Energy
+(incineration, pyrolysis, gasification, RDF), and scientific sanitary landfill engineering (liner, leachate &
+landfill gas capture, bioremediation/biomining of legacy dumpsites); Construction & Demolition (C&D),
+E-Waste, Plastic, and Biomedical Waste Rules; Urban Energy Planning (substation hierarchy, HV/LV
+distribution land norms, rooftop solar PV, district cooling, EV charging infrastructure); MoHUA Service
+Level Benchmarks (SLBs) across 4 sectors (28 indicators across Water Supply, Wastewater, SWM, and
+Stormwater Drainage).
+Course Code & Title Institutes Canonical & Syllabus-Prescribed Readings
+Offering
+MPC104 / UP2.02 / AICTE M.Plan, Alvin S. Goodman & Makarand Hastak (2015) Infrastructure
+MPIS115 / BPLN0312: SPA Delhi, SPAV, Planning Handbook (ASCE / McGraw-Hill); W.R. Hudson, R. Haas &
+Infrastructure & SPA Bhopal, CEPT W. Uddin (1997) Infrastructure Management; CPHEEO Manuals on
+Utilities Planning MUI, IITR ARC- Water Supply and Treatment, Sewerage and Sewage Treatment,
+625 and Municipal Solid Waste Management (MoHUA, Govt. of India);
+George Tchobanoglous et al. Integrated Solid Waste Management
+& Metcalf & Eddy Wastewater Engineering.
+13",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p14-b001,14,1,candidate course or reading block,"Course Code & Title Institutes Canonical & Syllabus-Prescribed Readings
+Offering
+MPOE102 / AICTE, UCL Bent Flyvbjerg, Nils Bruzelius & Werner Rothengatter (2003)
+BENVGMP1 / 11.381: Bartlett MIPAD, Megaprojects and Risk: An Anatomy of Ambition (Cambridge Univ.
+Mega Infrastructure MIT DUSP, TISS Press); Stephen Graham & Simon Marvin (2001) Splintering
+& Water Security WPG, ETH Zurich, Urbanism: Networked Infrastructures, Technological Mobilities and
+IITR ARL-625 the Urban Condition; Arjen Y. Hoekstra (2013) The Water Footprint
+of Modern Consumer Society; Vandana Asthana & A.C. Shukla
+(2014) Water Security in India.
+9. Department 8: Department of Urban Design, Landscape, Heritage
+Conservation & Urban Morphology / Microclimate
+Urban Design, Landscape, and Heritage Conservation are taught through dedicated programs at SPA Delhi
+(Master of Urban Design & UP3.07), CEPT University (BUD & MUD), MIT DUSP (City Design and
+Development [CDD] — 11.301, 11.308, 11.328, 11.332), UC Berkeley DCRP (Urban Design Concentration —
+CYPLAN C240, C241, C243, 248), Harvard GSD (MAUD / MLAUD), UCL Bartlett (MSc Urban Design and
+City Planning — BENVGPLC, BENVGTC2, BENVGTC4), and TU Delft (MSc Urbanism Q1/Q2), alongside
+quantitative urban morphology and microclimate physics (SPA EP2.01 Micro-Climate Assessment).
+Exhaustive Concept Repository: Urban Design, Heritage & Quantitative Microclimate
+Morphology
+Urban Form, Typo-Morphology & Public Realm Design (SPA UP3.07, Berkeley CYPLAN C240/C243,
+UCL BENVGTC2): Kevin Lynch's Imageability & Cognitive Mental Mapping (5 elements: Paths, Edges,
+Districts, Nodes, Landmarks) and Good City Form normative performance dimensions (Vitality, Sense,
+Fit, Access, Control + Efficiency & Justice); Giambattista Nolli's figure-ground mapping (solid-void
+tissue analysis); Conzenian (town plan, building fabric, land use), Muratorian (typo-morphological
+process), and Versailles schools of urban morphology; Gordon Cullen's Townscape & Serial Vision;
+Camillo Sitte's artistic principles of civic squares; Jane Jacobs' Eyes on the Street, sidewalk ballet, and
+4 generators of urban diversity; Jan Gehl's Life Between Buildings (necessary, optional, and social
+outdoor activities); Roger Trancik's 3 theories of urban spatial design (Figure-Ground, Linkage, Place
+Theory) and Lost Space; Bill Hillier's Space Syntax (axial lines, convex spaces, isovists, global vs. local
+integration); New Urbanism & Congress for the New Urbanism (CNU — Andrés Duany & Elizabeth
+Plater-Zyberk's Rural-to-Urban Transect T1–T6), Tactical Urbanism, and Landscape Urbanism (Charles
+Waldheim, Mohsen Mostafavi's Ecological Urbanism in MIT 11.308).
+Heritage Conservation & Cultural Landscapes (UP3.07, IITR ARL-611, SPAV MURP1213): Venice
+Charter (1964), Burra Charter, Nara Document on Authenticity, UNESCO Historic Urban Landscape
+(HUL 2011) recommendation; ASI (AMASR Act 1958 & 2010 Amendment — 100m prohibited and 200m
+regulated zones), INTACH Charter for Unprotected Architectural Heritage in India, HRIDAY & PRASHAD
+schemes; Grading of heritage buildings (Grade I, II-A, II-B, III), Heritage Impact Assessment (HIA),
+Heritage TDR, façade retention, adaptive reuse, and intangible cultural heritage mapping.
+Specialized Frontier Repository — Quantitative Urban Morphology, Aerodynamic Regimes &
+Microclimate Modeling (SPA EP2.01, SPAV MPIS114 LCZs):
+Sky View Factor (SVF): Fraction of the hemispherical sky dome visible from ground level (SVF = (1/π)
+∫∫ cos θ dΩ ≈ cos(arctan(2H/W)) for an infinite canyon); governs nocturnal longwave radiative cooling
+(L↑) and Urban Heat Island (UHI) trapping.
+14",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p15-b001,15,1,candidate course or reading block,"Canyon Aspect Ratio (H/W): Ratio of mean building height (H̄ ) to street width (W ); controls
+bldg street
+daytime solar access vs. mutual shading (H/W > 1.0) and street ventilation.
+Building Footprint Density (λ ) & Frontal Area Density (λ ): Plan area fraction (λ = ΣA / A ) and
+p f p bldg total
+windward projected facade area per unit ground area (λ = ΣA / A ) governing thermal mass
+f front total
+and bulk aerodynamic drag.
+Aerodynamic Roughness Length (z ) & Zero-Plane Displacement Height (z ): Lettau/Grimmond
+0 d
+empirical approximations z ≈ 0.5 · H̄ · λ and z ≈ 0.7 · H̄ , separating the Urban Canopy Layer
+0 f d avg
+(UCL) from the logarithmic Urban Boundary Layer (UBL).
+Oke (1987) Canyon Wind Flow Regimes: (i) Isolated Roughness Flow (H/W < 0.3, λ < 0.15 — full
+p
+ground flushing); (ii) Wake Interference Flow (0.3 ≤ H/W ≤ 0.65, 0.15 ≤ λ ≤ 0.40 — interacting
+p
+downwind wakes); (iii) Skimming Flow (H/W > 0.65, λ > 0.40 — stable recirculating canyon vortex
+p
+trapping heat and vehicular pollutants).
+Surface Fractions, Local Climate Zones (LCZ) & Simulation: Vegetation fraction (λ , regulating Bowen
+v
+ratio H/LE and evapotranspiration) vs. Impervious fraction (λ); Stewart & Oke's 17 Local Climate
+i
+Zones (LCZ 1–10 built types, LCZ A–G land cover types); Pedestrian outdoor thermal comfort indices
+(PET, UTCI, PMV, MRT) modeled via ENVI-met, RayMan, and SOLWEIG.
+Course Code & Title Institutes Canonical & Syllabus-Prescribed Readings
+Offering
+UP3.07 / 11.301 / SPA Delhi, MIT Kevin Lynch (1960) The Image of the City & (1981) Good City Form
+CYPLAN C240 / DUSP, UC (MIT Press); Jan Gehl (2011) Life Between Buildings & (2010) Cities
+BENVGPLC: Urban Berkeley, UCL for People; Gordon Cullen (1961) The Concise Townscape; Matthew
+Design & Public Bartlett, CEPT Carmona et al. (2021) Public Places Urban Spaces (Routledge);
+Realm MUD, TU Delft Roger Trancik (1986) Finding Lost Space; Allan Jacobs (1993) Great
+Streets; Bill Hillier (1996) Space is the Machine.
+EP2.01 / ARL-611 / SPA Delhi, IIT Timothy R. Oke, Gerald Mills, Andreas Christen & James A. Voogt
+11.308: Urban Roorkee, MIT (2017) Urban Climates (Cambridge Univ. Press); T.R. Oke (1987)
+Climatology, DUSP, Harvard Boundary Layer Climates; Edward Ng (2009) Designing High-
+Ecological Urbanism GSD Density Cities: For Social and Environmental Sustainability; Mohsen
+& Heritage Mostafavi & Gareth Doherty (2010) Ecological Urbanism; Jukka
+Jokilehto (1999) A History of Architectural Conservation; Bernard
+Feilden Conservation of Historic Buildings.
+10. Department 9: Department of Public Policy, Urban Governance,
+Planning Law, Finance & Professional Practice
+Governance, Public Policy, Law, and Development Finance form the institutional backbone of planning at
+IIT Delhi (School of Public Policy — MPP), TISS Mumbai (School of Habitat Studies — UPG & RPG), AICTE
+M.Plan Core & Electives (MPC201, MPC202, MPC204, MPC206, MPPE102), SPA Delhi (UP2.04, UP3.01,
+UP3.02, UP4.01, UP4.02, RPC 303, RPC 304), SPA Bhopal (BPLN0416, BPLN0612, BPLN0613, BPLN0617,
+BPLN0716, BPLN0718, BPLN0812), IIT Roorkee (ARC-621, ARL-639, ARL-640, ARL-641, ARL-642), MIT
+DUSP (11.002, 11.003, 11.067, 11.147, 11.441), and UC Berkeley (CYPLAN 205, 235).
+Exhaustive Concept Repository: Policy, Governance, Law, Finance & Practice
+Constitutional Framework & Statutory Planning Legislation (MPC202, UP4.01, CYPLAN 205, MIT
+11.067): Jurisprudence of law, custom, precedent, ordinances, bills, acts, regulations, and bye-laws;
+15",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p16-b001,16,1,candidate formula or indicator block,"Police Power (regulating private property for public health, safety, morals, and general welfare without
+compensation, e.g., Euclid v. Ambler Realty) vs. Eminent Domain (compulsory taking for public purpose
+with compensation, Article 300A of the Indian Constitution & US 5th Amendment regulatory takings);
+Seventh Schedule of the Indian Constitution (Union, State, and Concurrent Lists); Model Town and
+Country Planning Act (1960) & Revised Model Regional and Town Planning and Development Law
+(1985); Development Authorities Acts (DDA Act 1957, MMRDA), Improvement Trusts, and Housing Board
+Acts; Evolution from the Land Acquisition Act (1894) to the Right to Fair Compensation and
+Transparency in Land Acquisition, Rehabilitation and Resettlement (LARR) Act, 2013 (70%/80% consent
+clauses, mandatory SIA, solatium, R&R entitlements); Urban Land (Ceiling and Regulation) Act (ULCRA
+1976) and its repeal; Coastal Regulation Zone (CRZ), Eco-Sensitive Zones, and National Green Tribunal
+(NGT Act 2010 — Polluter Pays, Precautionary Principle, Public Trust Doctrine).
+Urban Governance, Public Policy Analysis & Regulatory Governance (IIT Delhi MPP, TISS UPG & RPG,
+MPC201, MPPE102): 74th Constitutional Amendment Act (1992) — 3 tiers of Urban Local Bodies (Nagar
+Panchayat, Municipal Council, Municipal Corporation), Ward Committees, 18 functions under the 12th
+Schedule, State Election Commissions, and State Finance Commissions; Institutional fragmentation and
+overlap between ULBs, Parastatals/Water Boards, Development Authorities, and Smart City Special
+Purpose Vehicles (SPVs); Public Policy Cycle (Agenda Setting [Kingdon's Multiple Streams], Policy
+Formulation, Legitimation, Implementation [Top-Down vs. Lipsky's Street-Level Bureaucracy], and
+Causal Impact Evaluation [RCTs, Difference-in-Differences, Regression Discontinuity, Instrumental
+Variables in IITD MPP]); Regulatory Impact Assessment (RIA), utility tariff setting, and independent
+regulatory authorities (TISS RPG).
+Municipal Finance, Land Value Capture & Project Management (MPC206, UP2.04, UP3.02, IITR ARL-
+639): Fiscal Federalism (Central Finance Commission [CFC] & State Finance Commission [SFC]
+devolutions, GST compensation, tied/untied grants); Municipal Own-Source Revenue (Property Tax
+reforms via GIS & Unit Area Value [UAV] method, Vacant Land Tax, User Charges, Octroi abolition);
+Double-entry accrual municipal accounting (NMAM); Land-Based Financing & Value Capture Financing
+(VCF — Betterment Levy, Impact Fees, External Development Charges [EDC], Purchasable/Premium
+FAR, TDR, Tax Increment Financing [TIF], Land Readjustment, Public Land Monetization); Debt & Capital
+Markets (Credit Rating of ULBs, Tax-Free & Green Municipal Bonds, Pooled Finance Development Fund
+[PFDF]); Public-Private Partnerships (PPP modalities: BOT-Toll, BOT-Annuity, DBFOT, Hybrid Annuity
+Model [HAM], EPC, Swiss Challenge, Viability Gap Funding [VGF], Risk Allocation Matrix); Project
+Management (UP2.04 — Work Breakdown Structure [WBS], Gantt Charts, Critical Path Method [CPM —
+forward/backward pass, float/slack], PERT probabilistic 3-point time estimation t = (t + 4t + t ) / 6,
+e o m p
+Earned Value Management, and Social Cost-Benefit Analysis [shadow pricing, social discount rate]).
+Professional Practice, Ethics & Consultancy (MPC204, BPLN0812): Role of professional statutory and
+charter bodies (ITPI India, AICP/APA USA, RTPI/RICS UK, ISOCARP); Code of Professional Conduct,
+conflict of interest, and public interest ethics; Tendering & Procurement (EoI, RFP, QCBS [Quality and
+Cost Based Selection], technical and financial bids, Terms of Reference [ToR], scale of professional
+fees, arbitration and dispute resolution).
+16",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p17-b001,17,1,candidate course or reading block,"Course Code & Title Institutes Offering Canonical & Syllabus-Prescribed Readings
+MPC201 / MPC202 / AICTE M.Plan, SPA K.C. Sivaramakrishnan (2011) Re-visioning Indian Cities: The
+UP3.01 / UP4.01: Delhi, SPAB Urban Renewal Mission & (2013) Revisiting the 74th
+Governance & BPLN0416/0612, IITR Constitutional Amendment; Isa Baud & Joop de Wit (2008)
+Planning Legislation ARC-621, TISS UPG New Forms of Urban Governance in India; M. Laxmikanth
+Indian Polity; Carol D. Barrett (2001) Everyday Ethics for
+Practicing Planners (AICP); Huw Thomas & Patsy Healey
+(1991) Dilemmas of Planning Practice.
+MPC206 / UP3.02 / AICTE, SPA Delhi, MIT Prasanna K. Mohanty (2016) Financing Cities in India:
+11.147 / ARL-639: DUSP, IIT Roorkee, Municipal Reforms, Fiscal Accountability and Urban
+Urban Development SPAV MURP222 Infrastructure (Sage); Ronald C. Fisher (2018) State and Local
+Finance & PPP Public Finance (Routledge); Abhay Pethe & Mala Lalvani
+(2006) Towards Economic Empowerment of ULBs; E.R.
+Yescombe (2007) Public-Private Partnerships: Principles of
+Policy and Finance.
+MPPE102 / IITD MPP IIT Delhi SPP, TISS William N. Dunn (2018) Public Policy Analysis: An Integrated
+/ 11.002 / 11.011: RPG/UPG, AICTE, MIT Approach (Routledge); Kuldeep Mathur (2013) Public Policy
+Public Policy DUSP, IITR ARL-640 and Politics in India (OUP); Allan Cochrane (2007)
+Analysis & Understanding Urban Policy; Lawrence Susskind & Jeffrey
+Negotiation Cruikshank (1987) Breaking the Impasse: Consensual
+Approaches to Resolving Public Disputes.
+11. Department 10: Department of Geoinformatics, Urban Science, Big
+Data, AI/ML & Quantitative Methods
+Computational and geospatial planning is anchored by MIT DUSP's Urban Information Systems (UIS)
+group, Senseable City Lab, and Course 11-6 (SB in Urban Science and Planning with Computer Science —
+11.100, 11.118, 11.154, 11.188, 11.205, 11.220, 11.318, 11.457), IIT Roorkee (ARC-627, ARL-634 Big Data &
+Urban Analytics, ARL-635 AI & ML Application in Planning, ARL-636 Urban Dynamics), SPA Delhi (UP2.06,
+UP2.07, RPC 205, RPE 307 Spatial Data Infrastructure), SPA Vijayawada (MPIS113, MURP122, MURP1214,
+MURP2115), AICTE M.Plan (MPPE102 Big Data, MPOE202 Urban Information Systems), UC Berkeley
+(CYPLAN 201A/B, 255 Urban Informatics), UCL Bartlett (BENVGSC1/3 Smart Cities), and ETH Zurich (103-
+0251-00L, 052-0728-26L 4D-Geodesign).
+Exhaustive Concept Repository: GIS, Remote Sensing, Spatial Econometrics & Urban AI
+Remote Sensing, Photogrammetry & LiDAR (UP2.07, IITR ARC-627): Electromagnetic spectrum,
+spectral signatures of vegetation, water, soil, and impervious built surfaces; Spatial, spectral,
+radiometric, and temporal resolutions across satellite sensors (IRS Resourcesat/Cartosat, Landsat,
+Sentinel, WorldView, IKONOS); Aerial photogrammetry (stereoscopy, relief and parallax displacement,
+orthorectification, UAV/Drone mapping); LiDAR point-cloud processing for 3D building extraction, Digital
+Elevation Models (DEM), Digital Terrain Models (DTM), and Digital Surface Models (DSM); Digital Image
+Processing (geometric/radiometric correction, NDVI/NDBI/NDWI spectral indices, Supervised [Maximum
+Likelihood, Random Forest, SVM, CNN] vs. Unsupervised [K-Means, ISODATA] LULC classification, and
+Kappa accuracy assessment).
+Geographic Information Systems (GIS), Spatial Data Infrastructure & Geodesign (RPE 307, MPOE202,
+ETH 701-1674): Geodetic datums (WGS84), map projections (UTM, LCC), topology rules, vector (point,
+line, polygon, TIN) and raster data structures; Relational and PostGIS spatial databases; National Urban
+Information System (NUIS), AMRUT GIS-based Master Plan Formulation guidelines, NNRMS, and ISRO
+17",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p18-b001,18,1,candidate course or reading block,"Bhuvan portals; OGC Web Services (WMS, WFS, WCS) and Spatial Data Infrastructure (SDI); Multi-
+Criteria Decision Analysis (MCDA) & Analytic Hierarchy Process (Saaty's AHP pairwise comparison
+matrix & consistency ratio CR < 0.10) for land suitability modeling; Carl Steinitz's 6-stage Geodesign
+Framework (Representation, Process, Evaluation, Change, Impact, Decision models).
+Spatial Statistics, Econometrics, Complexity & Urban AI (MIT 11.118/11.154/11.220, IITR ARL-
+634/635/636, SPAV MPIS113/MURP1214): Exploratory Spatial Data Analysis (ESDA — Global and Local
+Moran's I [LISA], Getis-Ord G* hotspot analysis, Kernel Density Estimation, Geographically Weighted
+i
+Regression [GWR], Spatial Lag & Spatial Error econometric models in GeoDa/R/PySAL); Parametric and
+non-parametric inferential statistics (t-test, ANOVA, χ2, OLS, Logistic/Poisson regression, Factor &
+Principal Component Analysis [PCA], Cluster Analysis, Time-Series ARIMA); System Dynamics (Jay
+Forrester's Urban Dynamics — stocks, flows, causal loop diagrams), Cellular Automata (SLEUTH urban
+growth model), and Agent-Based Modeling (ABM — Schelling segregation, NetLogo); Big Data & Urban
+Sensing (mobile CDR trajectories, transit smart-card tap data, IoT air/traffic sensors, street-view
+computer vision, Urban Digital Twins, and algorithmic fairness/bias in civic AI).
+Course Code & Institutes Offering Canonical & Syllabus-Prescribed Readings
+Title
+UP2.07 / MPOE202 SPA Delhi, AICTE Jacek Malczewski (1999) GIS and Multicriteria Decision Analysis
+/ ARC-627 / M.Plan, IIT (Wiley); Paul A. Longley, Michael F. Goodchild, David J. Maguire &
+11.205: GIS, Roorkee, MIT David W. Rhind (2015) Geographic Information Science and Systems;
+Remote Sensing & DUSP, SPAV Qihao Weng (2010) Remote Sensing and GIS Integration; Thomas M.
+Spatial Analysis MURP122 Lillesand, Ralph W. Kiefer & Jonathan W. Chipman (2015) Remote
+Sensing and Image Interpretation; William E. Huxhold (1991) An
+Introduction to Urban GIS.
+MPPE102 / ARL- AICTE M.Plan, IIT Michael Batty (2013) The New Science of Cities (MIT Press) & (2005)
+634 / ARL-635 / Roorkee, MIT Cities and Complexity; Anthony M. Townsend (2013) Smart Cities:
+11.118 / 11.154: Big DUSP, UC Big Data, Civic Hackers, and the Quest for a New Utopia; Dietmar
+Data, Urban Berkeley CYPLAN Offenhuber & Carlo Ratti (2014) Decoding the City: Urbanism in the
+Science & AI 255, UCL Bartlett Age of Big Data; Silvio Carta (2019) Big Data, Code and the Discrete
+City; Jeffrey M. Wooldridge Introductory Econometrics.
+12. Department 11: Planning Studios, Practicums, Field Labs & Capstone /
+Thesis Pedagogy
+Across both Indian and international planning schools, 35% to 50% of total degree credits are dedicated
+to studio-based, client-facing, and field-immersive synthesis (30 of 80 credits in AICTE M.Plan; 69 of 120
+credits in SPAV M.Plan; 48 of 80 credits in CEPT PG Planning). Studios progress sequentially across spatial
+scales and institutional complexity.
+Studio / Capstone Undergraduate (B.Plan Sem I– Core Deliverables & Canonical Methodological
+Tier VIII) & Postgraduate (M.Plan / Guides
+MCP / MUP Sem I–IV) Scope
+Tier 1A: Graphics, B.Plan Sem I–II (BPLN0111, Orthographic/axonometric drawing, chain/total
+Surveying & 0112, 0211); Integrated station/DGPS surveying, contouring, and thematic base
+Cartography Labs Foundation Graphics & map preparation. Readings: Francis D.K. Ching (2014)
+Mapping Labs. Architecture: Form, Space, and Order; B.C. Punmia
+Surveying.
+18",Seed-only,Preserved as a source block; atomic claims not yet split or verified,
+seed-p19-b001,19,1,candidate course or reading block,"Studio / Capstone Undergraduate (B.Plan Sem I– Core Deliverables & Canonical Methodological
+Tier VIII) & Postgraduate (M.Plan / Guides
+MCP / MUP Sem I–IV) Scope
+Tier 1B: Area B.Plan Sem III (BPLN0311); PG Ward/precinct Area Appreciation, Participatory Rural
+Appreciation, Site & Sem I Integrated Studio (AICTE Appraisal (PRA) & Gram Panchayat Village Plan, and
+Village Studio MPS101, SPA Delhi, SPAV 10–50 Ha Site / Neighbourhood Layout. Readings:
+MPIS111, CEPT Foundation). Kevin Lynch & Gary Hack (1984) Site Planning; James
+A. LaGro Jr. (2013) Site Analysis.
+Tier 2A: Statutory B.Plan Sem V (BPLN0511); PG 20-year Statutory City Master Plan / Development Plan
+City Master Plan / Sem II Urban Studio (AICTE & Zonal Development Plan with multi-scenario
+Development Plan MPS102, SPA UP2.05, SPAV projections, land-use zoning, and DCRs. Readings:
+Studio MURP121, Berkeley CYPLAN MoUD (2015) URDPFI Guidelines.
+208).
+Tier 2B: Sectoral B.Plan Sem IV (BPLN0411); PG Comprehensive Mobility Plan (CMP), City Housing
+Domain Studios Sem II Domain Studios (SPA Strategy (HFAPOA), Urban Environmental Plan, or
+(CMP, Housing, TP2.05, H2.05, EP2.05, CEPT Public Realm Urban Design Plan. Readings: MoUD
+Environment) Domain Studio I, CYPLAN (2014) CMP Toolkit.
+218/248).
+Tier 3A: Regional, B.Plan Sem VI (BPLN0611); PG District Development Plan (73rd/74th CAA),
+Metropolitan & Sem III Regional Studio (AICTE Metropolitan Regional Structure Plan, or Eco-Sensitive
+Resource Region MPS203, SPA RPS 305, SPAV / Industrial Corridor Regional Plan with Input-Output &
+Studio MURP211, TU Delft Q3). Scalogram analysis.
+Tier 3B: Bankable B.Plan Sem VII (BPLN0711); PG Detailed Project Report (DPR) for urban infrastructure,
+DPR, Urban Renewal Sem III Project Studio (SPA brownfield redevelopment, transit interchange, or
+& Project Studio UP3.04, H3.04, ETH 16-ECTS affordable housing with EIA/SIA, NPV/IRR cash-flow,
+IPA, Berkeley CYPLAN and PPP structuring.
+238/268).
+Tier 4A: Research Mandatory 6–8 week Problem formulation, systematic literature review,
+Methodology, supervised training + Research research questions & hypotheses, sampling & IRB
+Colloquium & Seminar (AICTE MPDPT201, compliance, and professional practice appraisal.
+Summer Internship SPAB BPLN0712–0714, IITR Readings: Machi & McEvoy (2012) The Literature
+ARC-691/700, CYPLAN 290A). Review.
+Tier 4B: Terminal Sem VIII B.Plan (BPLN0811) & Independent empirical spatial research, fieldwork,
+Planning Thesis / Sem IV PG Thesis (AICTE econometric/GIS modeling, and policy/design
+Capstone Client MPTH202, IITR ARC-701A/B, recommendations defended before an external jury.
+Report UC Berkeley Plan I/II, UCL Readings: Wayne C. Booth et al. (2016) The Craft of
+BENVGPL7). Research; Umberto Eco (2015) How to Write a Thesis.
+19",Seed-only,Preserved as a source block; atomic claims not yet split or verified,

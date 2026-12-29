@@ -1,0 +1,59 @@
+{
+  "tested_at_iso": "2026-11-06T11:42:09.898020+00:00",
+  "runtimes": {
+    "python": {
+      "path": "C:\\Program Files\\ArcGIS\\Pro\\bin\\Python\\envs\\arcgispro-py3\\python.exe",
+      "version": "3.11.10"
+    },
+    "node": {
+      "available": true,
+      "path": "C:\\Users\\Dhruv Pandey\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.EXE",
+      "version": "v24.22.1"
+    },
+    "npm": {
+      "available": false
+    },
+    "pnpm": {
+      "available": true,
+      "path": "C:\\Users\\Dhruv Pandey\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\fallback\\pnpm.CMD",
+      "version": "11.25.0"
+    },
+    "yarn": {
+      "available": false
+    },
+    "python3": {
+      "available": true,
+      "path": "C:\\Users\\Dhruv Pandey\\AppData\\Local\\Microsoft\\WindowsApps\\python3.EXE",
+      "version": "Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases."
+    },
+    "sqlite3_cli": {
+      "available": true,
+      "path": "C:\\Program Files\\ArcGIS\\Pro\\bin\\Python\\envs\\arcgispro-py3\\Library\\bin\\sqlite3.EXE",
+      "version": "3.46.1 2024-08-13 09:16:08 c9c2ab54ba1f5f46360f1b4f35d849cd3f080e6fc2b6c60e91b16c63f69a1e33 (64-bit)"
+    }
+  },
+  "python_packages": {
+    "openpyxl": true,
+    "pypdf": true,
+    "pdfplumber": false,
+    "chardet": true,
+    "charset_normalizer": true,
+    "fastapi": false,
+    "flask": false
+  },
+  "sqlite": {
+    "version": "3.46.1",
+    "fts5": {
+      "available": false,
+      "reason": "no such module: fts5"
+    }
+  },
+  "loopback_http": {
+    "available": true,
+    "http_status": 200
+  },
+  "outbound_network": {
+    "available": true,
+    "probe": "TCP connection to example.com:443"
+  }
+}

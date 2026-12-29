@@ -1,0 +1,53 @@
+# NagarLens continuation handoff
+
+## Current location and running app
+
+- App folder: `D:\Spatial data repository\outputs\unified-planning-knowledge-infrastructure`
+- Open the local page: `http://127.0.0.1:8765/`. The service was left running; do not restart it just for inspection.
+- Open after a restart by double-clicking the Desktop shortcut named **NagarLens**.
+- Production database: `data\knowledge.sqlite`. Preserve it, saved items and personal records. Never replace it with a seed database.
+- Latest pre-import backup: `data\backups\knowledge-before-spa-delhi-bplan-2022-20261112_045720.sqlite3`. A prior phase archive is `data\backups\phase-files-before-spadelhi-learning-20261112_044404.zip`.
+- Read `docs\ASSESSMENT_2026-11-12.md`, `docs\BACKLOG.md`, both source registers, `artifacts\state\PROGRESS_LOG.md` and `artifacts\reports\automated_tests.json` first.
+
+## Current app coverage
+
+- Live API totals: 1,415 datasets, 415 organisations, 80 universities, 69 programmes, 128 semesters, 907 courses, 6,188 resource links, 22 planning sources and 2 favourites. SQLite integrity is ok with no foreign-key errors.
+- Digital Learning now has 101 resources: 34 courses, eight platforms, two tools, nine video channels, 34 readings, one curriculum reference and 13 dashboard, portal, digital-twin and project-case records; it also has six learning paths, 11 studio reading routes, 20 subject routes and a nine-area skill filter. **Dashboards & twins** filters interactive tools (10), digital twins (4), and project cases (2). Cards link publisher evidence and state access/freshness limits. A local-first My learning plan tracks progress and private notes and exports JSON; it does not claim provider credentials. All 20 NPTEL workbook links have official page headings, listed instructors and host institutes recorded; current runs and terms remain unconfirmed.
+- Planning Studio now has 19 formats: the eight original core formats, eight additional planning-topic formats and B.Plan Area Appreciation, Local Area Plan and site layout exercises. The latter have tailored checklists, analyses, outputs and matching editorial reading routes. Legal requirements must be checked locally.
+- Planning Schools now offers programme, labs/centres/research-group, and student-work/portfolio views with 15 facility records and 10 portfolio/archive links. The two views have distinct source previews; real photos, publisher visuals and NagarLens topic diagrams carry honest source/context labels.
+- Atlas organisation details now put named, direct project/research evidence links ahead of a generic company landing page. Up to three distinct source pages are shown first, duplicate project references are grouped, further links are tucked behind a disclosure, and the organisation profile remains available separately. Arup currently has eight linked project records across seven distinct source URLs. Connected-record cards retain their direct publisher link and the **Why this link appears** note.
+- Dark theme shared colours were rebalanced and visual galleries/cards use theme-aware styling. The current in-app preview confirms the Digital Learning dashboards shelf and its filter controls; the user's Edge window has not been directly checked.
+- SPA Delhi B.Plan uses the department-listed syllabus revision 2022: 58 course/option rows across eight terms and 223 published credits. One choice in each of three shared-code elective pools is inferred from the term totals because the PDF does not state the choose-count. The PDF is not a 2026 syllabus. All rows link to editorial subject reading routes.
+- SPA Bhopal has distinct B.Plan (62/eight terms), MURP (37/four), and integrated B.Plan-M.Plan URP (80/ten) curricula. The integrated document details the URP specialization stream only. The MURP brochure/syllabus credit discrepancy and thesis-rule conflict remain unresolved.
+- A prior service detail response omits joined semester fields; the current client reads term labels and order from verified per-course metadata. Overview map loading is now requested after the dashboard first paints, with its own 12-second abort and map-only fallback. A fresh in-app preview showed the dashboard first and the map loaded on the next snapshot. The user’s Edge startup, zoom/pan and popup behaviour still need direct acceptance.
+
+## Latest verification
+
+- `python tests/run_all_tests.py` passed all 53 tests with no failures or errors; the frontend smoke check also passed. The runner uses an isolated database and temporary port 8766.
+- The current page, `/api/summary`, `/api/atlas/map`, the versioned Atlas JS/CSS, and the organization-detail API returned HTTP 200 from the already-running app on `127.0.0.1:8765`. The Royal Government of Bhutan → Gelephu relationship returns Arup's project-information URL.
+- Read-only production database checks report SQLite integrity `ok`, zero foreign-key errors and two saved favourites. No production data or favourites were changed during verification.
+- An earlier in-app browser preview confirmed module navigation into Planning Schools' Programs/Labs/Student Work views and Digital Learning's channel tab. The current data has 15 facility cards and 10 student-work links; the Learning visual shelf has since been replaced with six distinct ITDP India study visuals. An Edge screenshot was not obtained in this turn.
+- The dashboard shelf was opened in the in-app preview: all 13 cards rendered, Digital twins filtered to 4 records, and Project cases filtered to 2 after Singapore was correctly reclassified as a twin reference. No Edge-specific check was performed.
+- The current Atlas source-link change has API, regression and asset-response checks; a post-change visual check in the user's Edge remains outstanding.
+- This was an in-app browser preview, not the user's Edge window. A fresh load showed the dashboard content and navigation while the map placeholder remained, then the map loaded on the next snapshot about 1.2 seconds later. Direct Edge capture timed out twice, so Edge, phone layout, map zoom/pan/popups and the historical hang remain unverified. Do not claim Edge-specific acceptance.
+- The latest API totals remain 1,415 datasets, 415 organisations, 80 universities, 69 programmes, 128 semesters, 907 courses, 6,188 resource links and 2 favourites.
+- Latest frontend checks: 101 learning resources; 11 studio routes; 20 subject routes; no dangling reading-route IDs; no repeated image URLs within the Schools facilities or work views. Learning and Schools asset versions were bumped in `frontend/index.html` to refresh cached Edge files. Six ITDP image URLs returned HTTP 200. Local page returned HTTP 200; direct Edge visual acceptance remains outstanding.
+- Official sources: [SPA Delhi curriculum listing](https://www.spa.ac.in/en/academics/departments/department-of-physical-planning/course-curriculum), [SPA Delhi B.Plan syllabus revision 2022](https://spa.ac.in/sites/default/files/2024-05/B.Planning-Course-Curriculum.pdf), [SPA Delhi department profile](https://www.spa.ac.in/department-of-physical-planning). The learning and school source registers link each added reference.
+
+## Top priorities
+
+1. Complete a direct browser acceptance pass when capture is available: Edge tab switching and scrolling, Digital Learning facets/save flow, curriculum selection, Studio checklists, and map startup, zoom/pan, layer toggles and popups on desktop and phone widths.
+2. Recheck IIRS, UrbanShift and UCL official sources after the earlier connection failures. For NPTEL, add current-run details only where official pages state them.
+3. Add more Indian planning-school curricula from official, dated sources; then a carefully scoped global sample. Keep source vintage, credits, elective assumptions and conflicts explicit.
+4. Improve India project and statutory-plan coverage only with traceable sources and honest location precision. Do not fabricate routes or map project centroids as exact locations.
+5. Add student learning progress or studio exports only after browser acceptance of current saves, checklists and brief workflows.
+
+## Ready-to-paste continuation prompt
+
+Continue improving NagarLens in `D:\Spatial data repository\outputs\unified-planning-knowledge-infrastructure`. Read `docs\HANDOFF_NEXT.md`, `docs\ASSESSMENT_2026-11-12.md`, `docs\BACKLOG.md`, both source registers, `artifacts\state\PROGRESS_LOG.md` and the automated test report first. Keep the existing app and preserve `data\knowledge.sqlite`, favourites and personal data. The local URL is `http://127.0.0.1:8765/`; do not stop or restart the live server just to inspect it. Open it by using the existing Desktop shortcut if it is not running.
+
+Pursue a professor-ready planning platform with both evidence quality and useful data breadth. Improve the existing app rather than replacing it. Focus India first for the Atlas; keep the map uncluttered, accurately sourced and explicit about geographic precision. Continue India planning-school curricula, studio-specific practical support, and Digital Learning for planning and allied skills, then add a well-chosen global sample. Keep course facts separate from editorial reading routes. Include NIUA/NULP, NPTEL, City Beautiful, TerraSpatial, Esri and other useful channels only with checked source links and clear availability status. Keep Planning Studio exercises differentiated by studio type, with printable field-survey checklists, methods, outputs, readings and relevant datasets.
+
+Current app state: SPA Delhi B.Plan revision 2022 is imported as 58 rows/eight semesters/223 credits; three elective choice counts are inferred from published semester totals and must stay labelled. SPA Bhopal B.Plan, MURP and integrated URP records are separate. Twenty NPTEL page titles, instructors and host institutes are verified; current runs, fee, duration, language, detailed syllabus and certificate terms are not. An in-app browser preview verified key learning, school and studio interactions, but Edge-specific behaviour, map zoom/pan/popups and the reported map startup hang remain unverified. Do not claim Edge-specific or map acceptance until actually observed.
+
+Before any database import, make and validate a timestamped SQLite backup. Test against a disposable copy and preserve unrelated records. After each meaningful phase, verify the local HTTP endpoints, database integrity and app syntax, and run the suite when code/data changes require it. Update the assessment, source registers, backlog, progress log, changelog, user guide and this handoff. Codex does not expose usage-limit percentages; never promise background work or account chaining. Leave a clear continuation note so the user can resume manually.

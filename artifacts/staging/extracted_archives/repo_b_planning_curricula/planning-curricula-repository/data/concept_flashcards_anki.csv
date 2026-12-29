@@ -1,0 +1,576 @@
+﻿Front,Back,Tags
+Planning history and theory,"Study of how planning ideas, institutions and practices emerge, travel and change.
+
+Compare planning as technical work with planning as political and ethical action. Include colonial and postcolonial institutions, informal practice and Indigenous knowledge, not only canonical Western authors.
+
+Level: Foundation
+
+Status: Partly verified
+
+Sources: https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf; https://dusp.mit.edu/masters; https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",planning theory history d01
+Cohort-component projection,"A population projection that advances age-sex cohorts using fertility, mortality and migration assumptions.
+
+It exposes assumptions rather than applying one growth rate to everyone. Scenarios are conditional estimates, not certainties.
+
+Formula/indicator: P(t+1) = P(t) + births - deaths + net migration, applied by cohort where data allow.
+
+Variables: P: population; births: births in interval; deaths: deaths in interval; net migration: in-migrants minus out-migrants
+
+Example: Hypothetical: 1,000 people + 20 births - 8 deaths + 15 net migration = 1,027 before cohort allocation.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Related: migration-and-population-change
+
+Sources: https://censusindia.gov.in/census.website/en/data; https://censusindia.gov.in/nada/index.php/catalog/10840",planning method demography d02
+Migration and population change,"Migration is a change in usual residence across a defined boundary and reference period.
+
+Measures depend on residence, duration, reason and boundary definitions. Tables support description but do not explain why people move or include everyone missed by enumeration.
+
+Level: Foundation
+
+Status: Partly verified
+
+Related: cohort-component-projection
+
+Sources: https://censusindia.gov.in/census.website/en/data; https://censusindia.gov.in/nada/index.php/catalog/10840",planning method data d02
+Statutory development plan,"A spatial plan prepared and approved under an applicable planning statute.
+
+Plan names, adoption steps and legal effect vary by state. Distinguish adopted plans from strategies, visions and project reports.
+
+Level: Foundation
+
+Status: Partly verified
+
+Related: floor-area-ratio
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf; https://ehcr.bhc.gov.in/items/90c3c2d2-05ae-4e0e-8735-ecbec3907f88",planning policy law plan d03
+Floor area ratio (FAR) / floor space index (FSI),"The ratio of counted building floor area to the plot area defined by the applicable regulation.
+
+Counted floor area, exemptions and plot denominator are jurisdiction-specific. Check local development control rules before comparing FAR/FSI.
+
+Formula/indicator: FAR = counted floor area / plot area.
+
+Variables: counted floor area: floor area included by local rule; plot area: plot denominator specified by local rule
+
+Example: 2,000 m2 / 1,000 m2 = FAR 2.0; local exclusions may change the numerator.
+
+Level: Foundation
+
+Status: Partly verified
+
+Prerequisites: statutory-development-plan
+
+Related: statutory-development-plan
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf; https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",planning norm policy d03
+Functional region,"A region defined by recurring flows and interactions around nodes, services or economic activity.
+
+Commuting, freight, service use and administrative ties may imply different boundaries. Test a planning boundary against more than one flow or network.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Related: regional-input-output-model
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf; https://iitr.ac.in/Departments/Architecture%20and%20Planning%20Department/Academics/Courses%20Structure.html; https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG",planning method spatial-analysis d04
+Regional input-output model,"A model of inter-industry purchases and sales used to estimate production linkages.
+
+The model uses a transactions table to represent direct and indirect requirements. Results depend on boundaries, coefficients and assumptions about prices and supply.
+
+Formula/indicator: x = (I - A)^(-1) y.
+
+Variables: x: gross output vector; I: identity matrix; A: input-coefficient matrix; y: final demand vector
+
+Example: Do not calculate without a declared input-output table and coefficient convention.
+
+Level: Advanced
+
+Status: Seed-only
+
+Related: functional-region
+
+Sources: https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG",planning method economics d04
+Four-stage travel demand model,"A model family that estimates trip generation, distribution, mode choice and traffic assignment in sequence.
+
+The sequence structures scenario comparison, but aggregation and behavioural assumptions can hide lived travel choices. Validate outputs before treating them as forecasts.
+
+Level: Advanced
+
+Status: Partly verified
+
+Related: accessibility-measure
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/CMP%20Report%20Revised.pdf; https://www.civil.iitb.ac.in/academics; https://dusp.mit.edu/masters",planning method transport d05
+Accessibility,"The ease with which people can reach opportunities using available transport, time, cost and personal capabilities.
+
+Accessibility concerns destinations people value, not simply vehicle speed or road length. Scores depend on opportunity weights, travel costs, modes and personal constraints.
+
+Formula/indicator: A_i = sum_j O_j f(c_ij).
+
+Variables: A_i: accessibility at origin i; O_j: opportunities at destination j; c_ij: generalized travel cost; f: impedance function
+
+Example: 100 jobs weighted 0.8 plus 50 weighted 0.4 gives score 100.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Prerequisites: four-stage-travel-demand-model
+
+Related: four-stage-travel-demand-model
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/CMP%20Report%20Revised.pdf; https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning; https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/spatial-planning-msc",planning indicator transport d05
+Housing affordability,"The relationship between housing costs and household resources, interpreted in a stated context.
+
+Measures may use cost burden, residual income or access to suitable housing. One ratio misses household size, transport costs, quality, location and insecure tenure.
+
+Level: Foundation
+
+Status: Partly verified
+
+Related: informal-housing-and-tenure
+
+Sources: https://www.indiacode.nic.in/indiacode/handle/123456789/2158?view_type=browse; https://www.indiacode.nic.in/handle/123456789/17043?col=123456789%2F2510; https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/",planning indicator housing equity d06
+Informal housing and tenure security,"Housing and land arrangements that operate partly outside formal planning, property or service systems.
+
+Informality is shaped by state action and uneven land access, not simply resident choice. Tenure security includes more than title and does not guarantee services or affordability.
+
+Level: Intermediate
+
+Status: Seed-only
+
+Related: housing-affordability
+
+Sources: https://www.indiacode.nic.in/bitstream/123456789/2124/1/a2014-07.pdf; https://www.indiacode.nic.in/handle/123456789/17043?col=123456789%2F2510; https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/",planning concept housing equity d06
+Environmental impact assessment (EIA),"A process to identify and evaluate likely environmental effects of a proposed project before a decision.
+
+Quality depends on alternatives, baseline evidence, impact pathways, public process and mitigation. Project EIA does not replace strategic assessment of policies or plans.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Related: ecological-suitability-analysis
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf; https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",planning method policy d07
+Ecological suitability analysis,"A spatial comparison of locations against ecological sensitivity and planning criteria.
+
+Weights and data resolution are value choices. Treat the result as decision support, not a neutral answer or substitute for field ecology.
+
+Level: Intermediate
+
+Status: Seed-only
+
+Related: environmental-impact-assessment
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf; https://moef.gov.in/state-action-plan-on-climate-change",planning method gis environment d07
+Climate risk,"Potential adverse consequences arising from interactions among climate hazards, exposure and vulnerability.
+
+Risk is place- and group-specific. Map who and what is exposed, why sensitivity differs and what response capacity exists; a hazard map alone is not a risk assessment.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Related: urban-greenhouse-gas-inventory
+
+Sources: https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf; https://moef.gov.in/state-action-plan-on-climate-change; https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",planning climate indicator policy d08
+Urban greenhouse-gas inventory,"An accounting of greenhouse-gas emissions for a city boundary, sector and reporting period.
+
+An inventory organizes activity data, emission factors, gases and boundary rules. It is a mitigation baseline, not proof that a policy caused change.
+
+Formula/indicator: Emissions = activity data x emission factor, summed under a declared boundary.
+
+Variables: activity data: fuel, electricity, waste or other activity; emission factor: emissions per activity unit; boundary: geographic, sectoral and time limits
+
+Example: 10,000 kWh x 0.5 kg CO2e/kWh = 5,000 kg CO2e for a hypothetical source.
+
+Level: Advanced
+
+Status: Partly verified
+
+Related: climate-risk
+
+Sources: https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf; https://unfccc.int/sites/default/files/NDC/2022-08/India%20Updated%20First%20Nationally%20Determined%20Contrib.pdf",planning method climate indicator d08
+Disaster risk reduction (DRR),"Policies and actions that prevent new disaster risk, reduce existing risk and manage residual risk.
+
+Planning links risk reduction to land, infrastructure, housing, ecosystems and institutions. Response is one phase; prevention and recovery choices also matter.
+
+Level: Intermediate
+
+Status: Verified
+
+Sources: https://www.indiacode.nic.in/bitstream/123456789/18558/1/dmeng.pdf; https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",planning policy risk d09
+Integrated urban water management,"A city-scale approach that coordinates water supply, wastewater, stormwater, ecosystems and reuse.
+
+It links engineering with demand, equity, catchments and operations. Project boundaries should reflect hydrology and service conditions as well as municipal jurisdictions.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Related: stormwater-runoff
+
+Sources: https://amrut.mohua.gov.in/uploads/AMRUT_2.0_Operational_Guidelines.pdf; https://cpheeo.gov.in/cms/manual-on-solid-waste-management.php",planning method infrastructure d10
+Stormwater runoff,"The portion of precipitation that flows over land or through drains rather than infiltrating, evaporating or being stored.
+
+Runoff estimates depend on rainfall intensity, catchment properties and drainage design. Check local rainfall records and observed drainage behaviour.
+
+Formula/indicator: Rational method: Q = C i A, with unit conversion as required.
+
+Variables: Q: peak runoff rate; C: runoff coefficient; i: rainfall intensity for selected duration and return period; A: drainage area
+
+Example: No numeric design example until local rainfall data and units are selected.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Prerequisites: integrated-urban-water-management
+
+Related: integrated-urban-water-management
+
+Sources: https://cpheeo.gov.in/cms/manual-on-solid-waste-management.php",planning method infrastructure hydrology d10
+Urban morphology,"The study of urban form and its transformation through streets, plots, buildings, open spaces and land uses.
+
+Morphological analysis can reveal inherited patterns and development processes. It does not by itself explain land control, distribution of benefits or lived experience.
+
+Level: Intermediate
+
+Status: Seed-only
+
+Related: public-space-network
+
+Sources: https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf; https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice",planning method urban-design d11
+Public-space network,"A connected system of streets, squares, parks and other shared spaces.
+
+Ask who can reach and use places, how they connect and who maintains them. Measure quality and inclusion in the field, not only area or proximity.
+
+Level: Foundation
+
+Status: Partly verified
+
+Related: urban-morphology
+
+Sources: https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice; https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",planning design equity public-space d11
+Historic urban landscape,"An approach that considers historic urban layers alongside contemporary social, economic and environmental change.
+
+Heritage can include settings, practices and everyday uses, not only isolated monuments. Make values and affected groups explicit in conservation choices.
+
+Level: Advanced
+
+Status: Seed-only
+
+Related: adaptive-reuse
+
+Sources: https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf; https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",planning policy heritage d12
+Adaptive reuse,"Continued use of an existing building or place after changes for new functions while managing heritage values.
+
+Reuse may conserve resources and cultural meaning, but may also displace residents or erase histories. Assess ownership, accessibility, energy and conservation rules.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Related: historic-urban-landscape
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf; https://www.indiacode.nic.in/handle/123456789/17043?col=123456789%2F2510",planning practice heritage d12
+Local Climate Zone (LCZ),"A classification grouping built and land-cover types by morphology and surface characteristics for urban climate analysis.
+
+Quality depends on local data, scale and field validation. An LCZ map does not replace measured microclimate or heat exposure.
+
+Level: Advanced
+
+Status: Seed-only
+
+Related: sky-view-factor
+
+Sources: https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf; https://www.tudelft.nl/onderwijs/opleidingen/masters/aubs/msc-architecture-urbanism-and-building-sciences/master-tracks/urbanism/",planning method climate urban-form d13
+Sky-view factor (SVF),"The fraction of the visible sky hemisphere seen from a point, used to characterize urban enclosure.
+
+SVF influences radiative exchange and is one factor in local thermal conditions. Interpret it with shade, wind, materials, humidity and human activity.
+
+Formula/indicator: Sky-view factor is a fraction from 0 to 1 describing visible sky hemisphere.
+
+Variables: SVF: visible sky divided by full hemisphere under a stated method
+
+Example: SVF 0.4 means about 40% of the sky dome is visible; it is not a temperature estimate.
+
+Level: Advanced
+
+Status: Seed-only
+
+Prerequisites: local-climate-zone
+
+Related: local-climate-zone
+
+Sources: https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf; https://www.tudelft.nl/onderwijs/opleidingen/masters/aubs/msc-architecture-urbanism-and-building-sciences/master-tracks/urbanism/",planning indicator microclimate d13
+Municipal governance and the 74th Constitutional Amendment,"The constitutional and state-law framework for municipal government, elections, powers and functions.
+
+Part IXA provides the national frame, while actual devolution depends on state law and practice. The 12th Schedule does not prove full devolution everywhere.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Related: planning-law-and-development-control
+
+Sources: https://upload.indiacode.nic.in/showfile?actid=AC_DD_63_859_00001_00001_1553767976751&filename=constitution_of_india.pdf&type=actfile",planning law governance d14
+Planning law and development control,"Legal rules and administrative processes guiding land use, development permission and public planning action.
+
+Identify jurisdiction, authority, adopted plan and current regulation before legal conclusions. National guidelines do not automatically operate as statutory rules.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Related: municipal-governance-and-74th-amendment
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf; https://ehcr.bhc.gov.in/items/90c3c2d2-05ae-4e0e-8735-ecbec3907f88",planning law policy d14
+Municipal finance,"The revenues, transfers, borrowing, expenditure and financial management used by local governments.
+
+Financial capacity shapes implementation and maintenance. Review revenue, transfers, responsibilities, debt and distributional effects together.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Related: land-value-capture
+
+Sources: https://www.india.gov.in/category/infrastructure-industries/subcategory/infrastructure/details/urban-water-supply-and-sanitation-programme-by-ministry-of-housing-and-urban-affairs; https://amrut.mohua.gov.in/uploads/AMRUT_2.0_Operational_Guidelines.pdf",planning finance governance d15
+Land value capture (LVC),"Policies that recover some land-value gains associated with public action or infrastructure investment.
+
+Instrument, authority, valuation and use of proceeds vary. Value increase is not automatically public revenue and can create displacement or affordability effects.
+
+Level: Advanced
+
+Status: Partly verified
+
+Related: municipal-finance
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf; https://ehcr.bhc.gov.in/items/90c3c2d2-05ae-4e0e-8735-ecbec3907f88",planning finance land policy d15
+Economic base analysis,"A comparison of local sector employment shares with a reference area to identify relative concentration.
+
+Location quotients are screening measures, not causal multipliers. Results depend on classification, geography and comparison region.
+
+Formula/indicator: LQ = (local sector employment / total local employment) / (reference sector employment / total reference employment).
+
+Variables: local sector employment: sector employment in study area; total local employment: all local employment counted; reference sector employment: same sector in comparison area; total reference employment: all comparison employment counted
+
+Example: A 20% local share / 10% reference share gives LQ 2.0; it does not prove exports or causation.
+
+Level: Intermediate
+
+Status: Seed-only
+
+Related: agglomeration-economies
+
+Sources: https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG; https://censusindia.gov.in/census.website/en/data",planning method economics d16
+Agglomeration economies,"Productivity or cost advantages that may arise when firms and workers locate near one another.
+
+Mechanisms include input sharing, matching and learning. Benefits may coexist with congestion, high land costs and unequal access.
+
+Level: Advanced
+
+Status: Seed-only
+
+Related: economic-base-analysis
+
+Sources: https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG; https://censusindia.gov.in/census.website/en/data",planning theory economics d16
+GIS data model,"A representation of geographic features and attributes in vector, raster or network form with an explicit coordinate reference.
+
+Choose the data model to fit the question. Record geometry, resolution, coordinate system, time, source and positional uncertainty.
+
+Level: Foundation
+
+Status: Partly verified
+
+Related: remote-sensing-classification
+
+Sources: https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf; https://www.spav.ac.in/pdf/bplancourcestructure.pdf",planning tool method spatial-data d17
+Remote-sensing land-cover classification,"A process assigning image pixels or objects to land-cover classes using spectral, spatial or temporal features.
+
+Labels depend on training data, resolution, date and class definitions. Report validation design and errors; a classified image is not ground truth.
+
+Formula/indicator: NDVI = (NIR - Red) / (NIR + Red).
+
+Variables: NIR: near-infrared reflectance; Red: red-band reflectance
+
+Example: If NIR is 0.6 and Red is 0.2, NDVI is 0.5; sensor and surface conditions matter.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Prerequisites: gis-data-model
+
+Related: gis-data-model
+
+Sources: https://spav.ac.in/pdf/bplansyllabus.pdf; https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",planning method remote-sensing d17
+Spatial autocorrelation,"A measure of whether nearby observations have similar or dissimilar values under a stated weights structure.
+
+Results depend on units and neighbour definitions. Clustering is descriptive evidence, not a causal explanation.
+
+Formula/indicator: Global Moran I = (n/S0) x [sum_i sum_j w_ij z_i z_j / sum_i z_i^2].
+
+Variables: n: number of units; w_ij: spatial weight between i and j; z_i: value at i minus the mean; S0: sum of all weights
+
+Example: A result requires a declared weights matrix and data; clustering alone is not causal.
+
+Level: Advanced
+
+Status: Seed-only
+
+Prerequisites: gis-data-model
+
+Related: land-use-transport-feedback
+
+Sources: https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG; https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",planning method spatial-statistics d18
+Land-use and transport feedback,"A two-way process where transport access shapes location and development while land use shapes travel and service viability.
+
+Infrastructure can reshape land values and activity, which then alter travel. Consider induced and distributional effects alongside travel-time benefits.
+
+Level: Advanced
+
+Status: Seed-only
+
+Related: spatial-autocorrelation
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/CMP%20Report%20Revised.pdf; https://dusp.mit.edu/masters",planning model transport land-use d18
+Urban digital twin,"A digital representation of urban assets or processes linked to data and models for monitoring or decisions.
+
+The term spans 3D asset models to real-time simulations. Specify updates, ownership, uncertainty, privacy, accessibility and appeal mechanisms.
+
+Level: Frontier
+
+Status: Partly verified
+
+Prerequisites: gis-data-model
+
+Related: algorithmic-bias-in-urban-ai
+
+Sources: https://www.nudm.mohua.gov.in/knowledge-standards/; https://dusp.mit.edu/masters",planning tool digital governance d19
+Algorithmic bias in urban AI,"Unequal errors or harms caused by biased data, design choices or institutional use of automated systems.
+
+Audit representation, objectives and appeal routes. High predictive accuracy does not make a deployment fair.
+
+Level: Frontier
+
+Status: Seed-only
+
+Related: urban-digital-twin
+
+Sources: https://www.nudm.mohua.gov.in/knowledge-standards/; https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",planning ethics ai equity d19
+Inclusive planning,"Planning that identifies and addresses unequal barriers, access, voice, resources and impacts.
+
+Ask who sets agendas, whose knowledge counts and whether institutions change decisions. Disaggregate data carefully and protect privacy.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Related: gender-responsive-planning
+
+Sources: https://www.indiacode.nic.in/handle/123456789/17043?col=123456789%2F2510; https://www.indiacode.nic.in/bitstream/123456789/2124/1/a2014-07.pdf; https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice",planning equity method policy d20
+Coastal risk planning,"A place-based approach managing coastal hazards, ecosystems, infrastructure and livelihoods over time.
+
+Risk varies with shoreline, elevation, settlement and livelihood. Coordinate land-use rules, ecosystems, warnings and relocation safeguards.
+
+Level: Advanced
+
+Status: Partly verified
+
+Sources: https://www.indiacode.nic.in/bitstream/123456789/18558/1/dmeng.pdf; https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030; https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf",planning climate risk coastal d21
+Cantonment and security-linked planning,"Planning where defence, restricted access and civilian settlement interact under distinct institutions.
+
+Identify the responsible authority and separate public civic evidence from protected operational data. Record access and use limits.
+
+Level: Advanced
+
+Status: Seed-only
+
+Sources: https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",planning policy special-area d22
+Peri-urban food systems,"Land, labour, infrastructure and distribution relationships connecting food production and consumption near cities.
+
+Peri-urban areas are dynamic and governed by overlapping institutions. Map land conversion and food access alongside livelihoods, water and ecology.
+
+Level: Intermediate
+
+Status: Seed-only
+
+Sources: https://censusindia.gov.in/census.website/en/data; https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",planning systems regional food d23
+Participatory planning,"Processes that involve affected people in defining problems, producing knowledge or shaping decisions.
+
+Participation ranges from information to delegated power. Make decision rights, selection, accessibility, compensation and response to input visible.
+
+Level: Foundation
+
+Status: Partly verified
+
+Sources: https://www.indiacode.nic.in/bitstream/123456789/2124/1/a2014-07.pdf; https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice; https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf",planning method governance equity d24
+Causal inference for planning,"Research designs and assumptions used to estimate an intervention’s effect on an outcome.
+
+A before-after difference is not automatically causal. State the estimand, counterfactual, assumptions and threats such as selection or spillovers.
+
+Level: Advanced
+
+Status: Partly verified
+
+Prerequisites: cohort-component-projection
+
+Sources: https://dusp.mit.edu/masters; https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning; https://www.gsd.harvard.edu/urban-planning-design/programs/master-in-urban-planning/degree-requirements/",planning method research d25
+Professional ethics in planning,"Principles and duties guiding planning decisions, conduct and public accountability.
+
+Ethics addresses conflicts, uncertainty, distributional effects, confidentiality and participation. Explain who benefits and who bears harm.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Sources: https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG; https://cept.ac.in/programs/masters-in-urban-planning",planning ethics practice d26
+Planning studio pedagogy,"A practice-based learning format integrating analysis, design, stakeholder knowledge and communication.
+
+A studio connects theory with field evidence, but its brief and jury criteria shape what students can see. Document roles, feedback and limits.
+
+Level: Foundation
+
+Status: Partly verified
+
+Sources: https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf; https://www.spabhopal.ac.in/Undergraduate.aspx; https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning; https://dusp.mit.edu/masters",planning pedagogy studio d27
+Southern urbanism,"A diverse and contested body of work treating Global South cities as theory-producing contexts.
+
+Do not reduce it to one Southern experience. Compare informality, colonial histories, labour, infrastructure and knowledge production across cases.
+
+Level: Advanced
+
+Status: Partly verified
+
+Related: right-to-the-city
+
+Sources: https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/; https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/spatial-planning-msc; https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf",planning theory critique global-south d28
+Gender-responsive planning,"Planning that examines gendered access, safety, care work, mobility, services and decision power.
+
+Do not treat women as a single group. Combine disaggregated data, accessible field methods and changes to decision processes.
+
+Level: Intermediate
+
+Status: Partly verified
+
+Related: inclusive-planning
+
+Sources: https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice; https://www.indiacode.nic.in/bitstream/123456789/2124/1/a2014-07.pdf; https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf",planning equity method policy d20
+Right to the city,"A family of arguments about inhabitants’ claims to participate in and shape urban life and space.
+
+The concept has varied theoretical and political uses. Distinguish normative claims from legal rights and specify whose claims are represented.
+
+Level: Advanced
+
+Status: Seed-only
+
+Related: southern-urbanism
+
+Sources: https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf; https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/",planning theory critique equity d28

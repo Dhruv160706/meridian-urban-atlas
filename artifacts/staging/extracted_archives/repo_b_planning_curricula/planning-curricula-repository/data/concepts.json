@@ -1,0 +1,2257 @@
+[
+  {
+    "id": "planning-history-and-theory",
+    "name": "Planning history and theory",
+    "departments": [
+      "D01"
+    ],
+    "sub_topic": "history / epistemology",
+    "level": "Foundation",
+    "definition": "Study of how planning ideas, institutions and practices emerge, travel and change.",
+    "explanation": "Compare planning as technical work with planning as political and ethical action. Include colonial and postcolonial institutions, informal practice and Indigenous knowledge, not only canonical Western authors.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "seed-patrick-geddes",
+      "seed-peter-hall"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "spa-delhi",
+        "url": "https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "mit-mcp",
+        "url": "https://dusp.mit.edu/masters",
+        "status": "Verified"
+      },
+      {
+        "source_id": "berkeley-mcp",
+        "url": "https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "theory",
+      "history"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "cohort-component-projection",
+    "name": "Cohort-component projection",
+    "departments": [
+      "D02"
+    ],
+    "sub_topic": "demography",
+    "level": "Intermediate",
+    "definition": "A population projection that advances age-sex cohorts using fertility, mortality and migration assumptions.",
+    "explanation": "It exposes assumptions rather than applying one growth rate to everyone. Scenarios are conditional estimates, not certainties.",
+    "formula_or_norm": {
+      "statement": "P(t+1) = P(t) + births - deaths + net migration, applied by cohort where data allow.",
+      "variables": {
+        "P": "population",
+        "births": "births in interval",
+        "deaths": "deaths in interval",
+        "net migration": "in-migrants minus out-migrants"
+      },
+      "worked_example": "Hypothetical: 1,000 people + 20 births - 8 deaths + 15 net migration = 1,027 before cohort allocation."
+    },
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "migration-and-population-change"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-census",
+      "r-census-d05"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "census",
+        "url": "https://censusindia.gov.in/census.website/en/data",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "census-d05",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10840",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "demography"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "migration-and-population-change",
+    "name": "Migration and population change",
+    "departments": [
+      "D02"
+    ],
+    "sub_topic": "migration",
+    "level": "Foundation",
+    "definition": "Migration is a change in usual residence across a defined boundary and reference period.",
+    "explanation": "Measures depend on residence, duration, reason and boundary definitions. Tables support description but do not explain why people move or include everyone missed by enumeration.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "cohort-component-projection"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-census-d05"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "census",
+        "url": "https://censusindia.gov.in/census.website/en/data",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "census-d05",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10840",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "data"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "statutory-development-plan",
+    "name": "Statutory development plan",
+    "departments": [
+      "D03"
+    ],
+    "sub_topic": "plan-making",
+    "level": "Foundation",
+    "definition": "A spatial plan prepared and approved under an applicable planning statute.",
+    "explanation": "Plan names, adoption steps and legal effect vary by state. Distinguish adopted plans from strategies, visions and project reports.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "floor-area-ratio"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-urdpfi"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "urdpfi",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "mp-act",
+        "url": "https://ehcr.bhc.gov.in/items/90c3c2d2-05ae-4e0e-8735-ecbec3907f88",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "policy",
+      "law",
+      "plan"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "floor-area-ratio",
+    "name": "Floor area ratio (FAR) / floor space index (FSI)",
+    "departments": [
+      "D03"
+    ],
+    "sub_topic": "development control",
+    "level": "Foundation",
+    "definition": "The ratio of counted building floor area to the plot area defined by the applicable regulation.",
+    "explanation": "Counted floor area, exemptions and plot denominator are jurisdiction-specific. Check local development control rules before comparing FAR/FSI.",
+    "formula_or_norm": {
+      "statement": "FAR = counted floor area / plot area.",
+      "variables": {
+        "counted floor area": "floor area included by local rule",
+        "plot area": "plot denominator specified by local rule"
+      },
+      "worked_example": "2,000 m2 / 1,000 m2 = FAR 2.0; local exclusions may change the numerator."
+    },
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [
+      "statutory-development-plan"
+    ],
+    "related_concepts": [
+      "statutory-development-plan"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-urdpfi"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "urdpfi",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "spa-delhi",
+        "url": "https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "norm",
+      "policy"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "functional-region",
+    "name": "Functional region",
+    "departments": [
+      "D04"
+    ],
+    "sub_topic": "regional planning",
+    "level": "Intermediate",
+    "definition": "A region defined by recurring flows and interactions around nodes, services or economic activity.",
+    "explanation": "Commuting, freight, service use and administrative ties may imply different boundaries. Test a planning boundary against more than one flow or network.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "regional-input-output-model"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-urdpfi",
+      "r-iitr-murp"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "urdpfi",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "iitr-murp",
+        "url": "https://iitr.ac.in/Departments/Architecture%20and%20Planning%20Department/Academics/Courses%20Structure.html",
+        "status": "Verified"
+      },
+      {
+        "source_id": "iitkgp-city",
+        "url": "https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "spatial-analysis"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "regional-input-output-model",
+    "name": "Regional input-output model",
+    "departments": [
+      "D04"
+    ],
+    "sub_topic": "regional economics",
+    "level": "Advanced",
+    "definition": "A model of inter-industry purchases and sales used to estimate production linkages.",
+    "explanation": "The model uses a transactions table to represent direct and indirect requirements. Results depend on boundaries, coefficients and assumptions about prices and supply.",
+    "formula_or_norm": {
+      "statement": "x = (I - A)^(-1) y.",
+      "variables": {
+        "x": "gross output vector",
+        "I": "identity matrix",
+        "A": "input-coefficient matrix",
+        "y": "final demand vector"
+      },
+      "worked_example": "Do not calculate without a declared input-output table and coefficient convention."
+    },
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "functional-region"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "seed-fujita-krugman-venables"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "iitkgp-city",
+        "url": "https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "economics"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "four-stage-travel-demand-model",
+    "name": "Four-stage travel demand model",
+    "departments": [
+      "D05"
+    ],
+    "sub_topic": "travel demand",
+    "level": "Advanced",
+    "definition": "A model family that estimates trip generation, distribution, mode choice and traffic assignment in sequence.",
+    "explanation": "The sequence structures scenario comparison, but aggregation and behavioural assumptions can hide lived travel choices. Validate outputs before treating them as forecasts.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "accessibility-measure"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-cmp"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "cmp",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/CMP%20Report%20Revised.pdf",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "iitb-tse",
+        "url": "https://www.civil.iitb.ac.in/academics",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "mit-mcp",
+        "url": "https://dusp.mit.edu/masters",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "transport"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "accessibility-measure",
+    "name": "Accessibility",
+    "departments": [
+      "D05"
+    ],
+    "sub_topic": "mobility and land use",
+    "level": "Intermediate",
+    "definition": "The ease with which people can reach opportunities using available transport, time, cost and personal capabilities.",
+    "explanation": "Accessibility concerns destinations people value, not simply vehicle speed or road length. Scores depend on opportunity weights, travel costs, modes and personal constraints.",
+    "formula_or_norm": {
+      "statement": "A_i = sum_j O_j f(c_ij).",
+      "variables": {
+        "A_i": "accessibility at origin i",
+        "O_j": "opportunities at destination j",
+        "c_ij": "generalized travel cost",
+        "f": "impedance function"
+      },
+      "worked_example": "100 jobs weighted 0.8 plus 50 weighted 0.4 gives score 100."
+    },
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [
+      "four-stage-travel-demand-model"
+    ],
+    "related_concepts": [
+      "four-stage-travel-demand-model"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-cmp"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "cmp",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/CMP%20Report%20Revised.pdf",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "berkeley-mcp",
+        "url": "https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",
+        "status": "Verified"
+      },
+      {
+        "source_id": "ucl-spatial",
+        "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/spatial-planning-msc",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "indicator",
+      "transport"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "housing-affordability",
+    "name": "Housing affordability",
+    "departments": [
+      "D06"
+    ],
+    "sub_topic": "housing and finance",
+    "level": "Foundation",
+    "definition": "The relationship between housing costs and household resources, interpreted in a stated context.",
+    "explanation": "Measures may use cost burden, residual income or access to suitable housing. One ratio misses household size, transport costs, quality, location and insecure tenure.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "informal-housing-and-tenure"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-rera",
+      "r-larr"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "rera",
+        "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/2158?view_type=browse",
+        "status": "Verified"
+      },
+      {
+        "source_id": "larr",
+        "url": "https://www.indiacode.nic.in/handle/123456789/17043?col=123456789%2F2510",
+        "status": "Verified"
+      },
+      {
+        "source_id": "tiss-upg",
+        "url": "https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "indicator",
+      "housing",
+      "equity"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "informal-housing-and-tenure",
+    "name": "Informal housing and tenure security",
+    "departments": [
+      "D06"
+    ],
+    "sub_topic": "informality",
+    "level": "Intermediate",
+    "definition": "Housing and land arrangements that operate partly outside formal planning, property or service systems.",
+    "explanation": "Informality is shaped by state action and uneven land access, not simply resident choice. Tenure security includes more than title and does not guarantee services or affordability.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "housing-affordability"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "seed-john-forester",
+      "r-larr"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "street-vendors",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/2124/1/a2014-07.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "larr",
+        "url": "https://www.indiacode.nic.in/handle/123456789/17043?col=123456789%2F2510",
+        "status": "Verified"
+      },
+      {
+        "source_id": "tiss-upg",
+        "url": "https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "concept",
+      "housing",
+      "equity"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "environmental-impact-assessment",
+    "name": "Environmental impact assessment (EIA)",
+    "departments": [
+      "D07"
+    ],
+    "sub_topic": "impact assessment",
+    "level": "Intermediate",
+    "definition": "A process to identify and evaluate likely environmental effects of a proposed project before a decision.",
+    "explanation": "Quality depends on alternatives, baseline evidence, impact pathways, public process and mitigation. Project EIA does not replace strategic assessment of policies or plans.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "ecological-suitability-analysis"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-urdpfi"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "urdpfi",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "sendai",
+        "url": "https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "policy"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "ecological-suitability-analysis",
+    "name": "Ecological suitability analysis",
+    "departments": [
+      "D07"
+    ],
+    "sub_topic": "landscape ecology",
+    "level": "Intermediate",
+    "definition": "A spatial comparison of locations against ecological sensitivity and planning criteria.",
+    "explanation": "Weights and data resolution are value choices. Treat the result as decision support, not a neutral answer or substitute for field ecology.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "environmental-impact-assessment"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "seed-ian-mcharg",
+      "r-urdpfi"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "urdpfi",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "sapcc",
+        "url": "https://moef.gov.in/state-action-plan-on-climate-change",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "gis",
+      "environment"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "climate-risk",
+    "name": "Climate risk",
+    "departments": [
+      "D08"
+    ],
+    "sub_topic": "adaptation",
+    "level": "Intermediate",
+    "definition": "Potential adverse consequences arising from interactions among climate hazards, exposure and vulnerability.",
+    "explanation": "Risk is place- and group-specific. Map who and what is exposed, why sensitivity differs and what response capacity exists; a hazard map alone is not a risk assessment.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "urban-greenhouse-gas-inventory"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-ndc2026",
+      "r-sapcc",
+      "r-sendai"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "ndc2026",
+        "url": "https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "sapcc",
+        "url": "https://moef.gov.in/state-action-plan-on-climate-change",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "sendai",
+        "url": "https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "climate",
+      "indicator",
+      "policy"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "urban-greenhouse-gas-inventory",
+    "name": "Urban greenhouse-gas inventory",
+    "departments": [
+      "D08"
+    ],
+    "sub_topic": "mitigation",
+    "level": "Advanced",
+    "definition": "An accounting of greenhouse-gas emissions for a city boundary, sector and reporting period.",
+    "explanation": "An inventory organizes activity data, emission factors, gases and boundary rules. It is a mitigation baseline, not proof that a policy caused change.",
+    "formula_or_norm": {
+      "statement": "Emissions = activity data x emission factor, summed under a declared boundary.",
+      "variables": {
+        "activity data": "fuel, electricity, waste or other activity",
+        "emission factor": "emissions per activity unit",
+        "boundary": "geographic, sectoral and time limits"
+      },
+      "worked_example": "10,000 kWh x 0.5 kg CO2e/kWh = 5,000 kg CO2e for a hypothetical source."
+    },
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "climate-risk"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-ndc2026",
+      "r-ndc2022"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "ndc2026",
+        "url": "https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "ndc2022",
+        "url": "https://unfccc.int/sites/default/files/NDC/2022-08/India%20Updated%20First%20Nationally%20Determined%20Contrib.pdf",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "climate",
+      "indicator"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "disaster-risk-reduction",
+    "name": "Disaster risk reduction (DRR)",
+    "departments": [
+      "D09"
+    ],
+    "sub_topic": "risk governance",
+    "level": "Intermediate",
+    "definition": "Policies and actions that prevent new disaster risk, reduce existing risk and manage residual risk.",
+    "explanation": "Planning links risk reduction to land, infrastructure, housing, ecosystems and institutions. Response is one phase; prevention and recovery choices also matter.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-dm-act",
+      "r-sendai"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Verified",
+    "sources": [
+      {
+        "source_id": "dm-act",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/18558/1/dmeng.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "sendai",
+        "url": "https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "policy",
+      "risk"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "integrated-urban-water-management",
+    "name": "Integrated urban water management",
+    "departments": [
+      "D10"
+    ],
+    "sub_topic": "water systems",
+    "level": "Intermediate",
+    "definition": "A city-scale approach that coordinates water supply, wastewater, stormwater, ecosystems and reuse.",
+    "explanation": "It links engineering with demand, equity, catchments and operations. Project boundaries should reflect hydrology and service conditions as well as municipal jurisdictions.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "stormwater-runoff"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-amrut2",
+      "r-cpheeo"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "amrut2",
+        "url": "https://amrut.mohua.gov.in/uploads/AMRUT_2.0_Operational_Guidelines.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "cpheeo",
+        "url": "https://cpheeo.gov.in/cms/manual-on-solid-waste-management.php",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "infrastructure"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "stormwater-runoff",
+    "name": "Stormwater runoff",
+    "departments": [
+      "D10"
+    ],
+    "sub_topic": "drainage",
+    "level": "Intermediate",
+    "definition": "The portion of precipitation that flows over land or through drains rather than infiltrating, evaporating or being stored.",
+    "explanation": "Runoff estimates depend on rainfall intensity, catchment properties and drainage design. Check local rainfall records and observed drainage behaviour.",
+    "formula_or_norm": {
+      "statement": "Rational method: Q = C i A, with unit conversion as required.",
+      "variables": {
+        "Q": "peak runoff rate",
+        "C": "runoff coefficient",
+        "i": "rainfall intensity for selected duration and return period",
+        "A": "drainage area"
+      },
+      "worked_example": "No numeric design example until local rainfall data and units are selected."
+    },
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [
+      "integrated-urban-water-management"
+    ],
+    "related_concepts": [
+      "integrated-urban-water-management"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-cpheeo"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "cpheeo",
+        "url": "https://cpheeo.gov.in/cms/manual-on-solid-waste-management.php",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "infrastructure",
+      "hydrology"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "urban-morphology",
+    "name": "Urban morphology",
+    "departments": [
+      "D11"
+    ],
+    "sub_topic": "urban form",
+    "level": "Intermediate",
+    "definition": "The study of urban form and its transformation through streets, plots, buildings, open spaces and land uses.",
+    "explanation": "Morphological analysis can reveal inherited patterns and development processes. It does not by itself explain land control, distribution of benefits or lived experience.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "public-space-network"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "seed-kevin-lynch",
+      "r-public-space"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "spa-delhi",
+        "url": "https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "public-space",
+        "url": "https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "urban-design"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "public-space-network",
+    "name": "Public-space network",
+    "departments": [
+      "D11"
+    ],
+    "sub_topic": "public realm",
+    "level": "Foundation",
+    "definition": "A connected system of streets, squares, parks and other shared spaces.",
+    "explanation": "Ask who can reach and use places, how they connect and who maintains them. Measure quality and inclusion in the field, not only area or proximity.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "urban-morphology"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-public-space"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "public-space",
+        "url": "https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice",
+        "status": "Verified"
+      },
+      {
+        "source_id": "berkeley-mcp",
+        "url": "https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "design",
+      "equity",
+      "public-space"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "historic-urban-landscape",
+    "name": "Historic urban landscape",
+    "departments": [
+      "D12"
+    ],
+    "sub_topic": "heritage planning",
+    "level": "Advanced",
+    "definition": "An approach that considers historic urban layers alongside contemporary social, economic and environmental change.",
+    "explanation": "Heritage can include settings, practices and everyday uses, not only isolated monuments. Make values and affected groups explicit in conservation choices.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "adaptive-reuse"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-new-urban-agenda"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "new-urban-agenda",
+        "url": "https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "urdpfi",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "policy",
+      "heritage"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "adaptive-reuse",
+    "name": "Adaptive reuse",
+    "departments": [
+      "D12"
+    ],
+    "sub_topic": "conservation",
+    "level": "Intermediate",
+    "definition": "Continued use of an existing building or place after changes for new functions while managing heritage values.",
+    "explanation": "Reuse may conserve resources and cultural meaning, but may also displace residents or erase histories. Assess ownership, accessibility, energy and conservation rules.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "historic-urban-landscape"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-urdpfi",
+      "r-larr"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "urdpfi",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "larr",
+        "url": "https://www.indiacode.nic.in/handle/123456789/17043?col=123456789%2F2510",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "practice",
+      "heritage"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "local-climate-zone",
+    "name": "Local Climate Zone (LCZ)",
+    "departments": [
+      "D13"
+    ],
+    "sub_topic": "urban climate",
+    "level": "Advanced",
+    "definition": "A classification grouping built and land-cover types by morphology and surface characteristics for urban climate analysis.",
+    "explanation": "Quality depends on local data, scale and field validation. An LCZ map does not replace measured microclimate or heat exposure.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "sky-view-factor"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-delft-urbanism"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "spa-delhi",
+        "url": "https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "delft-urbanism",
+        "url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/aubs/msc-architecture-urbanism-and-building-sciences/master-tracks/urbanism/",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "climate",
+      "urban-form"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "sky-view-factor",
+    "name": "Sky-view factor (SVF)",
+    "departments": [
+      "D13"
+    ],
+    "sub_topic": "urban microclimate",
+    "level": "Advanced",
+    "definition": "The fraction of the visible sky hemisphere seen from a point, used to characterize urban enclosure.",
+    "explanation": "SVF influences radiative exchange and is one factor in local thermal conditions. Interpret it with shade, wind, materials, humidity and human activity.",
+    "formula_or_norm": {
+      "statement": "Sky-view factor is a fraction from 0 to 1 describing visible sky hemisphere.",
+      "variables": {
+        "SVF": "visible sky divided by full hemisphere under a stated method"
+      },
+      "worked_example": "SVF 0.4 means about 40% of the sky dome is visible; it is not a temperature estimate."
+    },
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [
+      "local-climate-zone"
+    ],
+    "related_concepts": [
+      "local-climate-zone"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-delft-urbanism"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "spa-delhi",
+        "url": "https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "delft-urbanism",
+        "url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/aubs/msc-architecture-urbanism-and-building-sciences/master-tracks/urbanism/",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "indicator",
+      "microclimate"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "municipal-governance-and-74th-amendment",
+    "name": "Municipal governance and the 74th Constitutional Amendment",
+    "departments": [
+      "D14"
+    ],
+    "sub_topic": "institutions",
+    "level": "Intermediate",
+    "definition": "The constitutional and state-law framework for municipal government, elections, powers and functions.",
+    "explanation": "Part IXA provides the national frame, while actual devolution depends on state law and practice. The 12th Schedule does not prove full devolution everywhere.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "planning-law-and-development-control"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-constitution"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "constitution",
+        "url": "https://upload.indiacode.nic.in/showfile?actid=AC_DD_63_859_00001_00001_1553767976751&filename=constitution_of_india.pdf&type=actfile",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "law",
+      "governance"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "planning-law-and-development-control",
+    "name": "Planning law and development control",
+    "departments": [
+      "D14"
+    ],
+    "sub_topic": "law and regulation",
+    "level": "Intermediate",
+    "definition": "Legal rules and administrative processes guiding land use, development permission and public planning action.",
+    "explanation": "Identify jurisdiction, authority, adopted plan and current regulation before legal conclusions. National guidelines do not automatically operate as statutory rules.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "municipal-governance-and-74th-amendment"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-urdpfi",
+      "r-mp-act"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "urdpfi",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "mp-act",
+        "url": "https://ehcr.bhc.gov.in/items/90c3c2d2-05ae-4e0e-8735-ecbec3907f88",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "law",
+      "policy"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "municipal-finance",
+    "name": "Municipal finance",
+    "departments": [
+      "D15"
+    ],
+    "sub_topic": "public finance",
+    "level": "Intermediate",
+    "definition": "The revenues, transfers, borrowing, expenditure and financial management used by local governments.",
+    "explanation": "Financial capacity shapes implementation and maintenance. Review revenue, transfers, responsibilities, debt and distributional effects together.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "land-value-capture"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-slb",
+      "r-amrut2"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "slb",
+        "url": "https://www.india.gov.in/category/infrastructure-industries/subcategory/infrastructure/details/urban-water-supply-and-sanitation-programme-by-ministry-of-housing-and-urban-affairs",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "amrut2",
+        "url": "https://amrut.mohua.gov.in/uploads/AMRUT_2.0_Operational_Guidelines.pdf",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "finance",
+      "governance"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "land-value-capture",
+    "name": "Land value capture (LVC)",
+    "departments": [
+      "D15"
+    ],
+    "sub_topic": "land-based finance",
+    "level": "Advanced",
+    "definition": "Policies that recover some land-value gains associated with public action or infrastructure investment.",
+    "explanation": "Instrument, authority, valuation and use of proceeds vary. Value increase is not automatically public revenue and can create displacement or affordability effects.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "municipal-finance"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-urdpfi",
+      "r-mp-act"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "urdpfi",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "mp-act",
+        "url": "https://ehcr.bhc.gov.in/items/90c3c2d2-05ae-4e0e-8735-ecbec3907f88",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "finance",
+      "land",
+      "policy"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "economic-base-analysis",
+    "name": "Economic base analysis",
+    "departments": [
+      "D16"
+    ],
+    "sub_topic": "regional economics",
+    "level": "Intermediate",
+    "definition": "A comparison of local sector employment shares with a reference area to identify relative concentration.",
+    "explanation": "Location quotients are screening measures, not causal multipliers. Results depend on classification, geography and comparison region.",
+    "formula_or_norm": {
+      "statement": "LQ = (local sector employment / total local employment) / (reference sector employment / total reference employment).",
+      "variables": {
+        "local sector employment": "sector employment in study area",
+        "total local employment": "all local employment counted",
+        "reference sector employment": "same sector in comparison area",
+        "total reference employment": "all comparison employment counted"
+      },
+      "worked_example": "A 20% local share / 10% reference share gives LQ 2.0; it does not prove exports or causation."
+    },
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "agglomeration-economies"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-census",
+      "seed-fujita-krugman-venables"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "iitkgp-city",
+        "url": "https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "census",
+        "url": "https://censusindia.gov.in/census.website/en/data",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "economics"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "agglomeration-economies",
+    "name": "Agglomeration economies",
+    "departments": [
+      "D16"
+    ],
+    "sub_topic": "urban economics",
+    "level": "Advanced",
+    "definition": "Productivity or cost advantages that may arise when firms and workers locate near one another.",
+    "explanation": "Mechanisms include input sharing, matching and learning. Benefits may coexist with congestion, high land costs and unequal access.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "economic-base-analysis"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "seed-fujita-krugman-venables"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "iitkgp-city",
+        "url": "https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "census",
+        "url": "https://censusindia.gov.in/census.website/en/data",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "theory",
+      "economics"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "gis-data-model",
+    "name": "GIS data model",
+    "departments": [
+      "D17"
+    ],
+    "sub_topic": "geospatial data",
+    "level": "Foundation",
+    "definition": "A representation of geographic features and attributes in vector, raster or network form with an explicit coordinate reference.",
+    "explanation": "Choose the data model to fit the question. Record geometry, resolution, coordinate system, time, source and positional uncertainty.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "remote-sensing-classification"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-spa-delhi",
+      "r-spav-bplan-structure"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "spa-delhi",
+        "url": "https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "spav-bplan-structure",
+        "url": "https://www.spav.ac.in/pdf/bplancourcestructure.pdf",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "tool",
+      "method",
+      "spatial-data"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "remote-sensing-classification",
+    "name": "Remote-sensing land-cover classification",
+    "departments": [
+      "D17"
+    ],
+    "sub_topic": "earth observation",
+    "level": "Intermediate",
+    "definition": "A process assigning image pixels or objects to land-cover classes using spectral, spatial or temporal features.",
+    "explanation": "Labels depend on training data, resolution, date and class definitions. Report validation design and errors; a classified image is not ground truth.",
+    "formula_or_norm": {
+      "statement": "NDVI = (NIR - Red) / (NIR + Red).",
+      "variables": {
+        "NIR": "near-infrared reflectance",
+        "Red": "red-band reflectance"
+      },
+      "worked_example": "If NIR is 0.6 and Red is 0.2, NDVI is 0.5; sensor and surface conditions matter."
+    },
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [
+      "gis-data-model"
+    ],
+    "related_concepts": [
+      "gis-data-model"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-spav-bplan-syllabus"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "spav-bplan-syllabus",
+        "url": "https://spav.ac.in/pdf/bplansyllabus.pdf",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "spa-delhi",
+        "url": "https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "remote-sensing"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "spatial-autocorrelation",
+    "name": "Spatial autocorrelation",
+    "departments": [
+      "D18"
+    ],
+    "sub_topic": "spatial statistics",
+    "level": "Advanced",
+    "definition": "A measure of whether nearby observations have similar or dissimilar values under a stated weights structure.",
+    "explanation": "Results depend on units and neighbour definitions. Clustering is descriptive evidence, not a causal explanation.",
+    "formula_or_norm": {
+      "statement": "Global Moran I = (n/S0) x [sum_i sum_j w_ij z_i z_j / sum_i z_i^2].",
+      "variables": {
+        "n": "number of units",
+        "w_ij": "spatial weight between i and j",
+        "z_i": "value at i minus the mean",
+        "S0": "sum of all weights"
+      },
+      "worked_example": "A result requires a declared weights matrix and data; clustering alone is not causal."
+    },
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [
+      "gis-data-model"
+    ],
+    "related_concepts": [
+      "land-use-transport-feedback"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-mit-mcp"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "iitkgp-city",
+        "url": "https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "berkeley-mcp",
+        "url": "https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "spatial-statistics"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "land-use-transport-feedback",
+    "name": "Land-use and transport feedback",
+    "departments": [
+      "D18"
+    ],
+    "sub_topic": "urban systems",
+    "level": "Advanced",
+    "definition": "A two-way process where transport access shapes location and development while land use shapes travel and service viability.",
+    "explanation": "Infrastructure can reshape land values and activity, which then alter travel. Consider induced and distributional effects alongside travel-time benefits.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "spatial-autocorrelation"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-cmp"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "cmp",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/CMP%20Report%20Revised.pdf",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "mit-mcp",
+        "url": "https://dusp.mit.edu/masters",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "model",
+      "transport",
+      "land-use"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "urban-digital-twin",
+    "name": "Urban digital twin",
+    "departments": [
+      "D19"
+    ],
+    "sub_topic": "urban informatics",
+    "level": "Frontier",
+    "definition": "A digital representation of urban assets or processes linked to data and models for monitoring or decisions.",
+    "explanation": "The term spans 3D asset models to real-time simulations. Specify updates, ownership, uncertainty, privacy, accessibility and appeal mechanisms.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [
+      "gis-data-model"
+    ],
+    "related_concepts": [
+      "algorithmic-bias-in-urban-ai"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-nudm"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "nudm",
+        "url": "https://www.nudm.mohua.gov.in/knowledge-standards/",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "mit-mcp",
+        "url": "https://dusp.mit.edu/masters",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "tool",
+      "digital",
+      "governance"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "algorithmic-bias-in-urban-ai",
+    "name": "Algorithmic bias in urban AI",
+    "departments": [
+      "D19"
+    ],
+    "sub_topic": "civic technology",
+    "level": "Frontier",
+    "definition": "Unequal errors or harms caused by biased data, design choices or institutional use of automated systems.",
+    "explanation": "Audit representation, objectives and appeal routes. High predictive accuracy does not make a deployment fair.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "urban-digital-twin"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-nudm"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "nudm",
+        "url": "https://www.nudm.mohua.gov.in/knowledge-standards/",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "berkeley-mcp",
+        "url": "https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "ethics",
+      "ai",
+      "equity"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "inclusive-planning",
+    "name": "Inclusive planning",
+    "departments": [
+      "D20"
+    ],
+    "sub_topic": "equity and access",
+    "level": "Intermediate",
+    "definition": "Planning that identifies and addresses unequal barriers, access, voice, resources and impacts.",
+    "explanation": "Ask who sets agendas, whose knowledge counts and whether institutions change decisions. Disaggregate data carefully and protect privacy.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "gender-responsive-planning"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-street-vendors",
+      "r-public-space",
+      "r-larr"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "larr",
+        "url": "https://www.indiacode.nic.in/handle/123456789/17043?col=123456789%2F2510",
+        "status": "Verified"
+      },
+      {
+        "source_id": "street-vendors",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/2124/1/a2014-07.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "public-space",
+        "url": "https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "equity",
+      "method",
+      "policy"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "coastal-risk-planning",
+    "name": "Coastal risk planning",
+    "departments": [
+      "D21"
+    ],
+    "sub_topic": "special-area planning",
+    "level": "Advanced",
+    "definition": "A place-based approach managing coastal hazards, ecosystems, infrastructure and livelihoods over time.",
+    "explanation": "Risk varies with shoreline, elevation, settlement and livelihood. Coordinate land-use rules, ecosystems, warnings and relocation safeguards.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-dm-act",
+      "r-sendai",
+      "r-ndc2026"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "dm-act",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/18558/1/dmeng.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "sendai",
+        "url": "https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",
+        "status": "Verified"
+      },
+      {
+        "source_id": "ndc2026",
+        "url": "https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "climate",
+      "risk",
+      "coastal"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "cantonment-and-security-planning",
+    "name": "Cantonment and security-linked planning",
+    "departments": [
+      "D22"
+    ],
+    "sub_topic": "special institutions",
+    "level": "Advanced",
+    "definition": "Planning where defence, restricted access and civilian settlement interact under distinct institutions.",
+    "explanation": "Identify the responsible authority and separate public civic evidence from protected operational data. Record access and use limits.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-urdpfi"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "urdpfi",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "policy",
+      "special-area"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "peri-urban-food-systems",
+    "name": "Peri-urban food systems",
+    "departments": [
+      "D23"
+    ],
+    "sub_topic": "rural-urban linkages",
+    "level": "Intermediate",
+    "definition": "Land, labour, infrastructure and distribution relationships connecting food production and consumption near cities.",
+    "explanation": "Peri-urban areas are dynamic and governed by overlapping institutions. Map land conversion and food access alongside livelihoods, water and ecology.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-census",
+      "r-urdpfi"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "census",
+        "url": "https://censusindia.gov.in/census.website/en/data",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "urdpfi",
+        "url": "https://mohua.gov.in/upload/uploadfiles/files/URDPFI%20Guidelines%20Vol%20I%283%29.pdf",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "systems",
+      "regional",
+      "food"
+    ],
+    "last_verified": null
+  },
+  {
+    "id": "participatory-planning",
+    "name": "Participatory planning",
+    "departments": [
+      "D24"
+    ],
+    "sub_topic": "community practice",
+    "level": "Foundation",
+    "definition": "Processes that involve affected people in defining problems, producing knowledge or shaping decisions.",
+    "explanation": "Participation ranges from information to delegated power. Make decision rights, selection, accessibility, compensation and response to input visible.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-public-space",
+      "r-street-vendors",
+      "r-new-urban-agenda"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "street-vendors",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/2124/1/a2014-07.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "public-space",
+        "url": "https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice",
+        "status": "Verified"
+      },
+      {
+        "source_id": "new-urban-agenda",
+        "url": "https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "governance",
+      "equity"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "causal-inference-for-planning",
+    "name": "Causal inference for planning",
+    "departments": [
+      "D25"
+    ],
+    "sub_topic": "research design",
+    "level": "Advanced",
+    "definition": "Research designs and assumptions used to estimate an intervention’s effect on an outcome.",
+    "explanation": "A before-after difference is not automatically causal. State the estimand, counterfactual, assumptions and threats such as selection or spillovers.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [
+      "cohort-component-projection"
+    ],
+    "related_concepts": [],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-mit-mcp",
+      "r-berkeley-mcp"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "mit-mcp",
+        "url": "https://dusp.mit.edu/masters",
+        "status": "Verified"
+      },
+      {
+        "source_id": "berkeley-mcp",
+        "url": "https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",
+        "status": "Verified"
+      },
+      {
+        "source_id": "harvard-mup",
+        "url": "https://www.gsd.harvard.edu/urban-planning-design/programs/master-in-urban-planning/degree-requirements/",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "method",
+      "research"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "professional-ethics",
+    "name": "Professional ethics in planning",
+    "departments": [
+      "D26"
+    ],
+    "sub_topic": "practice",
+    "level": "Intermediate",
+    "definition": "Principles and duties guiding planning decisions, conduct and public accountability.",
+    "explanation": "Ethics addresses conflicts, uncertainty, distributional effects, confidentiality and participation. Explain who benefits and who bears harm.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-cept-mup"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "iitkgp-city",
+        "url": "https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "cept-mup",
+        "url": "https://cept.ac.in/programs/masters-in-urban-planning",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "ethics",
+      "practice"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "planning-studio-pedagogy",
+    "name": "Planning studio pedagogy",
+    "departments": [
+      "D27"
+    ],
+    "sub_topic": "studio learning",
+    "level": "Foundation",
+    "definition": "A practice-based learning format integrating analysis, design, stakeholder knowledge and communication.",
+    "explanation": "A studio connects theory with field evidence, but its brief and jury criteria shape what students can see. Document roles, feedback and limits.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-spa-delhi",
+      "r-berkeley-mcp"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "spa-delhi",
+        "url": "https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "spab-bplan",
+        "url": "https://www.spabhopal.ac.in/Undergraduate.aspx",
+        "status": "Verified"
+      },
+      {
+        "source_id": "berkeley-mcp",
+        "url": "https://ced.berkeley.edu/city/degrees-admissions/master-of-city-planning",
+        "status": "Verified"
+      },
+      {
+        "source_id": "mit-mcp",
+        "url": "https://dusp.mit.edu/masters",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "pedagogy",
+      "studio"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "southern-urbanism",
+    "name": "Southern urbanism",
+    "departments": [
+      "D28"
+    ],
+    "sub_topic": "critical urban theory",
+    "level": "Advanced",
+    "definition": "A diverse and contested body of work treating Global South cities as theory-producing contexts.",
+    "explanation": "Do not reduce it to one Southern experience. Compare informality, colonial histories, labour, infrastructure and knowledge production across cases.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "right-to-the-city"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-tiss-upg",
+      "r-ucl-spatial",
+      "r-new-urban-agenda"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "tiss-upg",
+        "url": "https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/",
+        "status": "Partly verified"
+      },
+      {
+        "source_id": "ucl-spatial",
+        "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/spatial-planning-msc",
+        "status": "Verified"
+      },
+      {
+        "source_id": "new-urban-agenda",
+        "url": "https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "theory",
+      "critique",
+      "global-south"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "gender-responsive-planning",
+    "name": "Gender-responsive planning",
+    "departments": [
+      "D20"
+    ],
+    "sub_topic": "equity and access",
+    "level": "Intermediate",
+    "definition": "Planning that examines gendered access, safety, care work, mobility, services and decision power.",
+    "explanation": "Do not treat women as a single group. Combine disaggregated data, accessible field methods and changes to decision processes.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "inclusive-planning"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "r-public-space",
+      "r-new-urban-agenda"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Partly verified",
+    "sources": [
+      {
+        "source_id": "public-space",
+        "url": "https://unhabitat.org/global-public-space-toolkit-from-global-principles-to-local-policies-and-practice",
+        "status": "Verified"
+      },
+      {
+        "source_id": "street-vendors",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/2124/1/a2014-07.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "new-urban-agenda",
+        "url": "https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf",
+        "status": "Verified"
+      }
+    ],
+    "tags": [
+      "equity",
+      "method",
+      "policy"
+    ],
+    "last_verified": "2026-10-25"
+  },
+  {
+    "id": "right-to-the-city",
+    "name": "Right to the city",
+    "departments": [
+      "D28"
+    ],
+    "sub_topic": "critical urban theory",
+    "level": "Advanced",
+    "definition": "A family of arguments about inhabitants’ claims to participate in and shape urban life and space.",
+    "explanation": "The concept has varied theoretical and political uses. Distinguish normative claims from legal rights and specify whose claims are represented.",
+    "formula_or_norm": null,
+    "origin_and_critiques": "Seed attributions are unverified unless an original work is linked. Full intellectual genealogy and critiques remain open; no unsupported author/date attribution is asserted.",
+    "prerequisites": [],
+    "related_concepts": [
+      "southern-urbanism"
+    ],
+    "india_application": "Use a defined Indian planning boundary and record the institution, population, data year and legal context before making a local claim.",
+    "global_example": "Compare with programmes named in the global institute profiles; a city-specific case has not been independently audited in this first build.",
+    "tools_data": "Possible tools: QGIS or ArcGIS Pro for spatial work; Python or R for analysis; Google Earth Engine for satellite processing; ENVI-met for microclimate only when calibrated observations support it.",
+    "studio_use": "Apply as an explicit analysis lens; show how evidence and uncertainty affect the plan or decision.",
+    "institutes_taught": [],
+    "readings": [
+      "seed-henri-lefebvre",
+      "seed-david-harvey"
+    ],
+    "misconceptions": "A map, indicator or plan is not, by itself, proof of implementation, causation or outcome.",
+    "verification_status": "Seed-only",
+    "sources": [
+      {
+        "source_id": "new-urban-agenda",
+        "url": "https://sustainabledevelopment.un.org/content/documents/17761NUAEnglish.pdf",
+        "status": "Verified"
+      },
+      {
+        "source_id": "tiss-upg",
+        "url": "https://admissions.tiss.ac.in/view/10/admissions/ma-admissions/ma-msc-in-urban-policy-and-governance/",
+        "status": "Partly verified"
+      }
+    ],
+    "tags": [
+      "theory",
+      "critique",
+      "equity"
+    ],
+    "last_verified": null
+  }
+]

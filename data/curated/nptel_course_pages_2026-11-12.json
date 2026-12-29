@@ -1,0 +1,166 @@
+{
+  "reviewed_on": "2026-11-12",
+  "review_basis": "Official NPTEL course-detail pages were opened. The page heading, host institute and listed instructor(s) were recorded. The pages did not establish current course runs, detailed syllabus content, duration, language, fees or certificate terms.",
+  "courses": [
+    {
+      "workbook_title": "Public Speaking",
+      "course_url": "https://nptel.ac.in/courses/109107195",
+      "title": "Public Speaking",
+      "page_heading": "NOC: Public Speaking, IIT Roorkee",
+      "host_institute": "IIT Roorkee",
+      "instructors": ["Prof. Binod Mishra"]
+    },
+    {
+      "workbook_title": "Urban Informatics",
+      "course_url": "https://nptel.ac.in/courses/124105811",
+      "title": "Urban Informatics",
+      "page_heading": "NOC: Urban Informatics, IIT Kharagpur",
+      "host_institute": "IIT Kharagpur",
+      "instructors": ["Prof. Debapratim Pandit"]
+    },
+    {
+      "workbook_title": "Urban Ecosystem",
+      "course_url": "https://nptel.ac.in/courses/124107816",
+      "title": "Urban Ecosystem",
+      "page_heading": "NOC: Urban Ecosystem, IIT Roorkee",
+      "host_institute": "IIT Roorkee",
+      "instructors": ["Prof. Mahua Mukherjee"]
+    },
+    {
+      "workbook_title": "Urban Governance and Development Management (UGDM)",
+      "course_url": "https://nptel.ac.in/courses/124107007",
+      "title": "Urban Governance and Development Management (UGDM)",
+      "page_heading": "NOC: Urban governance and Development Management (UGDM), IIT Roorkee",
+      "host_institute": "IIT Roorkee",
+      "instructors": ["Prof. Uttam Kumar Roy"]
+    },
+    {
+      "workbook_title": "Intro to Urban Planning",
+      "course_url": "https://nptel.ac.in/courses/124107158",
+      "title": "Introduction to Urban Planning",
+      "page_heading": "NOC: Introduction to Urban Planning, IIT Roorkee",
+      "host_institute": "IIT Roorkee",
+      "instructors": ["Prof. Harshit Sosan Lakra"]
+    },
+    {
+      "workbook_title": "Housing Planning and Policy",
+      "course_url": "https://nptel.ac.in/courses/124107001",
+      "title": "Housing Policy and Planning",
+      "page_heading": "NOC: Housing Policy & Planning, IIT Roorkee",
+      "host_institute": "IIT Roorkee",
+      "instructors": ["Prof. Uttam Kumar Roy"]
+    },
+    {
+      "workbook_title": "Inclusive Planning and Universal Design",
+      "course_url": "https://nptel.ac.in/courses/124105665",
+      "title": "Inclusive Planning and Universal Design",
+      "page_heading": "NOC: Inclusive Planning and Universal Design, IIT Kharagpur",
+      "host_institute": "IIT Kharagpur",
+      "instructors": ["Prof. Haimanti Banerji"]
+    },
+    {
+      "workbook_title": "Urban Services Planning",
+      "course_url": "https://nptel.ac.in/courses/124105163",
+      "title": "Urban Services Planning",
+      "page_heading": "NOC: Urban Services Planning, IIT Kharagpur",
+      "host_institute": "IIT Kharagpur",
+      "instructors": ["Prof. Debapratim Pandit"]
+    },
+    {
+      "workbook_title": "Water supply, sanitation and drainage",
+      "course_url": "https://nptel.ac.in/courses/124105158",
+      "title": "Urban Utilities Planning: Water Supply, Sanitation and Drainage",
+      "page_heading": "NOC: Urban Utilities Planning: Water Supply, Sanitation and Drainage, IIT Kharagpur",
+      "host_institute": "IIT Kharagpur",
+      "instructors": ["Prof. Debapratim Pandit"]
+    },
+    {
+      "workbook_title": "Urban Landuse and Transportation Planning",
+      "course_url": "https://nptel.ac.in/courses/124105016",
+      "title": "Urban Landuse and Transportation Planning",
+      "page_heading": "NOC: Urban Landuse and Transportation Planning, IIT Kharagpur",
+      "host_institute": "IIT Kharagpur",
+      "instructors": ["Prof. Debapratim Pandit"]
+    },
+    {
+      "workbook_title": "Introduction to MUTS",
+      "course_url": "https://nptel.ac.in/courses/105105204",
+      "title": "Introduction to Multimodal Urban Transportation Systems (MUTS)",
+      "page_heading": "NOC: Introduction to Multimodal Urban Transportation Systems (MUTS), IIT Kharagpur",
+      "host_institute": "IIT Kharagpur",
+      "instructors": ["Prof. Arkopal Kishore Goswami"]
+    },
+    {
+      "workbook_title": "Transportation systems planning",
+      "course_url": "https://nptel.ac.in/courses/105105208",
+      "title": "Urban Transportation Systems Planning",
+      "page_heading": "NOC: Urban Transportation Systems Planning, IIT Kharagpur",
+      "host_institute": "IIT Kharagpur",
+      "instructors": ["Prof. Bhargab Maitra"]
+    },
+    {
+      "workbook_title": "Infrastructure Planning and Management",
+      "course_url": "https://nptel.ac.in/courses/105106188",
+      "title": "Infrastructure Planning and Management",
+      "page_heading": "NOC: Infrastructure Planning and Management, IIT Madras",
+      "host_institute": "IIT Madras",
+      "instructors": ["Prof. Ashwin Mahalingam"]
+    },
+    {
+      "workbook_title": "Introduction to Econometrics (stata)",
+      "course_url": "https://nptel.ac.in/courses/130106001",
+      "title": "Introduction to Econometrics",
+      "page_heading": "NOC: Introduction to Econometrics, IIT Madras",
+      "host_institute": "IIT Madras",
+      "instructors": ["Prof. Sabuj Kumar Mandal"]
+    },
+    {
+      "workbook_title": "Spatial statistics and spatial econometrics",
+      "course_url": "https://nptel.ac.in/courses/130106115",
+      "title": "Spatial Statistics and Spatial Econometrics",
+      "page_heading": "NOC: Spatial Statistics and Spatial Econometrics, IIIT Delhi",
+      "host_institute": "IIIT Delhi",
+      "instructors": ["Prof. Gaurav Arora"]
+    },
+    {
+      "workbook_title": "Economics of Public policy",
+      "course_url": "https://nptel.ac.in/courses/130106861",
+      "title": "Economics of Public Policy",
+      "page_heading": "NOC: Economics of Public Policy, IISER Mohali",
+      "host_institute": "IISER Mohali",
+      "instructors": ["Prof. Debdulal Saha"]
+    },
+    {
+      "workbook_title": "Urban Sociology",
+      "course_url": "https://nptel.ac.in/courses/109105196",
+      "title": "Urban Sociology",
+      "page_heading": "NOC: Urban Sociology, IIT Kharagpur",
+      "host_institute": "IIT Kharagpur",
+      "instructors": ["Prof. Amrita Sen", "Prof. Archana Patnaik"]
+    },
+    {
+      "workbook_title": "Environmental planning and management",
+      "course_url": "https://nptel.ac.in/courses/127107876",
+      "title": "Environmental Planning and Management",
+      "page_heading": "NOC: Environmental Planning and Management, IIT Roorkee",
+      "host_institute": "IIT Roorkee",
+      "instructors": ["Prof. Sonal K. Thengane"]
+    },
+    {
+      "workbook_title": "NOC: Sustainable and Affordable Sanitation Solutions For Small Towns: Policy, Planning and Practice, IIT Bombay",
+      "course_url": "https://nptel.ac.in/courses/127101014",
+      "title": "Sustainable and Affordable Sanitation Solutions for Small Towns: Policy, Planning and Practice",
+      "page_heading": "NOC: Sustainable and Affordable Sanitation Solutions For Small Towns: Policy, Planning and Practice, IIT Bombay",
+      "host_institute": "IIT Bombay",
+      "instructors": ["Prof. N. C. Narayanan"]
+    },
+    {
+      "workbook_title": "Handling large scale datasets using Stata",
+      "course_url": "https://nptel.ac.in/courses/109107182",
+      "title": "Handling Large-Scale Unit Level Data",
+      "page_heading": "NOC: Handling Large-Scale Unit Level Data, IIT Roorkee",
+      "host_institute": "IIT Roorkee",
+      "instructors": ["Prof. Pratap C. Mohanty"]
+    }
+  ]
+}

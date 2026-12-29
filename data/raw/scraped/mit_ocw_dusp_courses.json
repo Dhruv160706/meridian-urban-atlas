@@ -1,0 +1,818 @@
+[
+  {
+    "code": "11.013J",
+    "title": "American Urban History",
+    "description": "This is a seminar on the history of institutions and institutional change in American cities from roughly 1850 to the present. Among the institutions the course examines are political machines, police departments, courts, schools, prisons, public authorities, and universities. In keeping with the seminar structure, the course focuses on readings and discussions.",
+    "level": "Undergraduate",
+    "term": "Spring 2025",
+    "instructors": "Ezra Haber Glenn",
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "Social Science",
+      "Urban Studies"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/"
+  },
+  {
+    "code": "11.308J",
+    "title": "Ecological Urbanism",
+    "description": "Ecological urbanism weds the theory and practice of city design and planning, as a means of adaptation, with the insights of ecology (the study of the relationships among living organisms and their environment and the processes that shape both) and other environmental disciplines. Ecological urbanism is critical to the future of the city and its design: it provides a framework for addressing challenges that threaten humanity, such as climate change, rising sea level, declining oil reserves, rising energy demands, and environmental and social injustice, while fulfilling human needs for health, safety, welfare, meaning, and delight.",
+    "level": "Graduate",
+    "term": "Spring 2024",
+    "instructors": "Prof. Anne Whiston Spirn",
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-308j-ecological-urbanism-spring-2024/"
+  },
+  {
+    "code": "11.309J",
+    "title": "Sensing Place: Photography as Inquiry",
+    "description": "This course explores photography as a disciplined way of seeing, as a research method, and as a medium of inquiry and of expressing ideas. Readings, observations, and photographs form the basis of discussions on landscape, light, significant detail, place, narrative, and how photography can inform research, design, and planning, among other issues. The class is highly recommended for students who want to employ visual methods in their thesis or dissertation.",
+    "level": "Graduate",
+    "term": "Spring 2024",
+    "instructors": "Prof. Anne Whiston Spirn",
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Environmental Design",
+      "Visual Arts",
+      "Photography",
+      "Social Science"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-309j-sensing-place-photography-as-inquiry-spring-2024/"
+  },
+  {
+    "code": "11.165J",
+    "title": "Urban Energy Systems and Policy",
+    "description": "This class is about figuring out together what cities and users can do to reduce their energy use and carbon emissions. Many other classes at MIT focus on policies, technologies, and systems, often at the national or international level, but this course focuses on the scale of cities and users. It is designed for any students interested in learning how to intervene in the energy use of cities using policy, technology, economics, and urban planning.",
+    "level": "Undergraduate, Graduate",
+    "term": "Fall 2022",
+    "instructors": "Prof. David Hsu",
+    "topics": [
+      "Energy",
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-165j-urban-energy-systems-and-policy-fall-2022/"
+  },
+  {
+    "code": "11.255",
+    "title": "Negotiation and Dispute Resolution in the Public Sector",
+    "description": "Conventional legislative, administrative, and judicial means of resolving resource allocation and policy disputes in the public sector often produce less than satisfactory results. This is true in democracies around the world. Planners, policy-makers, developers, and advocates of the poor who are concerned about the fairness, efficiency, stability, and wisdom of public sector decision-making are searching for better ways of resolving public policy disagreements. Recent advances in the theory and practice of multi-party negotiation and dispute resolution are, therefore, of great interest. This seminar is designed for graduate students with no prior background or experience in the fields of negotiation or dispute resolution. Lectures, scenarios, case studies, video analysis, and role-play si",
+    "level": "Graduate",
+    "term": "Spring 2021",
+    "instructors": "Prof. Lawrence Susskind, Lidia Cano Pecharroman",
+    "topics": [
+      "Social Science",
+      "Public Administration",
+      "Public Policy"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-255-negotiation-and-dispute-resolution-in-the-public-sector-spring-2021/"
+  },
+  {
+    "code": "11.382",
+    "title": "Water Diplomacy",
+    "description": "This course, which examines ways of resolving conflicts over the allocation of water resources, is designed to raise student awareness of the state of freshwater resources globally and the need for more effective water governance. It builds on several case studies of transboundary water conflicts in different parts of the world while also helping students develop the negotiation and mediation skills they will need to resolve water disputes.",
+    "level": "Graduate",
+    "term": "Spring 2021",
+    "instructors": "Dr. Animesh Gain, Prof. Lawrence Susskind",
+    "topics": [
+      "Engineering",
+      "Environmental Engineering",
+      "Hydrology and Water Resource Systems",
+      "Social Science",
+      "Political Science",
+      "International Relations"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-382-water-diplomacy-spring-2021/"
+  },
+  {
+    "code": "11.405",
+    "title": "Just Money: Banking as if Society Mattered",
+    "description": "Do you know what your bank does with your money? What is the role of a bank in producing societal well-being? This course looks into banks that operate differently, namely, “just banks\" that use capital and finance as a tool to address social and ecological challenges. This course is for anyone who wants to understand the unique role banks play as intermediaries in our economy and how they can leverage that position to produce positive social, environmental, and economic change. Go to {{% resource_link \"3b3e244c-bd75-47ac-a2c7-b7cfa99d99e7\" \"OCW’s Open Learning Library site for _11.405x: Just Money: Banking as if Society Mattered_\" %}}. The site is free to use, just like all OCW sites. You have the option to sign up and enroll in the course if you want to track your progress, or you can vi",
+    "level": "Graduate",
+    "term": "Spring 2021",
+    "instructors": "Dr. Katrin Käufer, Prof. J. Phillip Thompson",
+    "topics": [
+      "Business",
+      "Finance",
+      "Social Science",
+      "Sociology",
+      "Social Justice"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-405-just-money-banking-as-if-society-mattered-spring-2021/"
+  },
+  {
+    "code": "11.S955",
+    "title": "The Sustainability Response to COVID-19",
+    "description": "This course explores the importance of public transportation to social and economic recovery from the COVID-19 pandemic and seeks to identify approaches to restoring transit ridership, with a focus on Metro Boston. We will attempt to (1) understand whether and how the COVID-19 pandemic can advance sustainable mobility, and specifically the role(s) of public transportation in the COVID-19 recovery process, and (2) identify policies and/or interventions that may encourage pre-COVID transit riders to return to transit and attract net new transit ridership.",
+    "level": "Graduate",
+    "term": "January IAP 2021",
+    "instructors": "Jim Aloisi",
+    "topics": [
+      "Energy",
+      "Transportation",
+      "Health and Medicine",
+      "Public Health",
+      "Social Science",
+      "Urban Studies"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-s955-the-sustainability-response-to-covid-19-january-iap-2021/"
+  },
+  {
+    "code": "11.312",
+    "title": "Engaging Community: Models and Methods for Designers and Planners",
+    "description": "This course proposes that most cities have neither the infrastructure nor the processes in place to support the demographically complex public in fulfilling its role in democracy. Through this course, participants will learn a set of design principles for creating public engagement practices necessary for building inclusive civic infrastructure in cities. Participants will also have the opportunity to review and practice strategies, techniques, and methods for engaging communities in demographically complex settings.",
+    "level": "Graduate",
+    "term": "Spring 2020",
+    "instructors": "Prof. Ceasar McDowell",
+    "topics": [
+      "Social Science",
+      "Sociology",
+      "Community Development",
+      "Social Justice",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-312-engaging-community-models-and-methods-for-designers-and-planners-spring-2020/"
+  },
+  {
+    "code": "11.409",
+    "title": "Institutions of Modern Capitalism",
+    "description": "This course introduces students to a set of analytic tools and conceptual frameworks through which to assess the origins and evolution of the institutions that constitute modern capitalism. The course takes an inter-disciplinary political economy approach that draws insights from economics, sociology, political science, history, geography, science and technology studies, and law.",
+    "level": "Graduate",
+    "term": "Spring 2020",
+    "instructors": "Prof. Jason Jackson",
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Political Science"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-409-institutions-of-modern-capitalism-spring-2020/"
+  },
+  {
+    "code": "11.438",
+    "title": "Economic Development Planning",
+    "description": "This course examines why we plan for economic development, how government is funded in the US, what strategies are commonly used to attract and retain development, and how effective they are at accomplishing goals. We look at the tools and techniques of development through a variety of lenses, including those of effectiveness, equity, sustainability, and impacts on other aspects of public finance.",
+    "level": "Graduate",
+    "term": "Spring 2020",
+    "instructors": "Jeffrey Levine",
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Developmental Economics",
+      "Public Administration",
+      "Public Policy",
+      "Urban Studies"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-438-economic-development-planning-spring-2020/"
+  },
+  {
+    "code": "11.S942",
+    "title": "Wanderings in Psychogeography: Exploring Landscapes of History, Biography, Memory, Culture, Nature, Poetry, Surreality, Fantasy, and Madness",
+    "description": "In this seminar we explore the history, present, and future of psychogeography, hoping to map the center and the edges of this elusive field and to pioneer potential new directions and applications for the principles we discover (or invent) along the way. We discuss classic and more recent texts—including novels, essays, poems, reviews, films, and other works of creative nonfiction and speculative fiction. Students also undertake their own psychogeographic wanderings and complete a final “carto-imagino-synthetic” project to document, describe, map, and otherwise “make sense of place” through these techniques.",
+    "level": "Graduate",
+    "term": "Fall 2020",
+    "instructors": "Ezra Haber Glenn",
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Social Science",
+      "Geography",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-s942-wanderings-in-psychogeography-exploring-landscapes-of-history-biography-memory-culture-nature-poetry-surreality-fantasy-and-madness-fall-2020/"
+  },
+  {
+    "code": "11.205",
+    "title": "Introduction to Spatial Analysis",
+    "description": "Geographic Information System (GIS) software manages data that represent the location of features (geographic coordinate data) and what they are like (attribute data); it also provides the ability to query, manipulate, and analyze those data. Because GIS allows one to represent social and environmental data on maps, it is a powerful tool for analysis and planning in various fields. This course is meant to introduce students to the basic capabilities of GIS.",
+    "level": "Graduate",
+    "term": "Fall 2019",
+    "instructors": "Prof. Sarah Williams, Eric Robsky Huntley",
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Graphics and Visualization",
+      "Social Science",
+      "Geography"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/"
+  },
+  {
+    "code": "11.368",
+    "title": "Environmental Justice Law and Policy",
+    "description": "This seminar introduces students to basic principles of environmental justice and presents frameworks for analyzing and addressing inequalities in the distribution of environmental benefits and burdens from the perspectives of social science, public policy, and law.",
+    "level": "Undergraduate, Graduate",
+    "term": "Fall 2019",
+    "instructors": "Prof. Justin Steil, Enjoli Hall",
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Political Science",
+      "Public Administration"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-368-environmental-justice-law-and-policy-fall-2019/"
+  },
+  {
+    "code": "11.S945",
+    "title": "Equity & Inclusion: Local Policy-Driven Strategies for Economic Development & the Just City",
+    "description": "This course explores equity as a key value, measure, and framework for operationalizing local economic development plans and policies. It examines the implementation of local policy initiatives for equity in U.S. cities and investigates a wide range of contemporary theory and practice in the field of urban economic development, from contracting and municipal procurement to arts and culture-driven approaches.",
+    "level": "Graduate",
+    "term": "Spring 2019",
+    "instructors": "Dr. Karilyn Crockett",
+    "topics": [
+      "Social Science",
+      "Sociology",
+      "Community Development",
+      "Public Administration",
+      "Public Policy",
+      "Social Justice"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-s945-equity-inclusion-local-policy-driven-strategies-for-economic-development-the-just-city-spring-2019/"
+  },
+  {
+    "code": "11.384",
+    "title": "Malaysia Sustainable Cities Practicum",
+    "description": "The {{% resource_link \"d18baf79-dc32-42ef-b712-d45b0da7d5e9\" \"Malaysia Sustainable Cities Practicum\" %}} is an intensive field-based course that brings 15 graduate students to Malaysia to learn about and analyze sustainable city development in five cities in Malaysia. The students in the Practicum will help determine the extent to which these efforts have been successful. They will identify specific projects or policy-making efforts that the following year's cohort of International Visiting Scholars can examine more closely. ### Lead Faculty Professor Larry Susskind ### Teaching Assistants Jessica Gordon Yasmin Zaerpoor ### Administrative Staff Takeo Kuwabara Selmah Goldberg",
+    "level": "Graduate",
+    "term": "Spring 2018",
+    "instructors": "Prof. Lawrence Susskind",
+    "topics": [
+      "Humanities",
+      "History",
+      "Asian History",
+      "Social Science",
+      "Geography",
+      "Political Science"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-384-malaysia-sustainable-cities-practicum-spring-2018/"
+  },
+  {
+    "code": "11.S948",
+    "title": "Seeing the City Afresh",
+    "description": "This course explores the city through writing—listening to the voices of poets, short story writers, novelists, journalists, critics, historians, ethnographers, urbanists, musicians, filmmakers, and visual artists. Through extensive reading that informs their work on a longform story, students will join the chorus of storytellers to richly represent the variegated city. Our focus is on three nonfiction forms—essay, memoir, literary narrative—with special emphasis on the writer-editor relationship and on revision as a heuristic to better thinking.",
+    "level": "Graduate",
+    "term": "Spring 2018",
+    "instructors": "Garnette Cadogan",
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Creative Writing",
+      "Nonfiction Prose",
+      "Poetry"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-s948-seeing-the-city-afresh-spring-2018/"
+  },
+  {
+    "code": "11.027",
+    "title": "Global Cityscope - Disaster Planning and Post-Disaster Rebuilding and Recovery",
+    "description": "This class is designed to expose you to the cycles of disasters, the roots of emergency planning in the U.S., how to understand and map vulnerabilities, and expose you to the disaster planning in different contexts, including in developing countries.",
+    "level": "Undergraduate",
+    "term": "Spring 2017",
+    "instructors": "Cherie Miot Abbanat",
+    "topics": [
+      "Energy",
+      "Climate",
+      "Technology",
+      "Engineering",
+      "Civil Engineering",
+      "Environmental Engineering"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-027-global-cityscope-disaster-planning-and-post-disaster-rebuilding-and-recovery-spring-2017/"
+  },
+  {
+    "code": "11.S943",
+    "title": "Development, Planning, and Implementation: The Dialectic of Theory and Practice",
+    "description": "This is an advanced graduate-level seminar that will analyze the effectiveness of development and planning theories from the perspective of practitioners who implement projects and policies based on such theories. The course will be organized around 12 implementation puzzles, which should be considered for re-theorizing both developmental and planning processes.",
+    "level": "Graduate",
+    "term": "Fall 2017",
+    "instructors": "Prof. Bishwapriya Sanyal, Cauam Ferreira Cardoso",
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Public Administration",
+      "Public Policy",
+      "Urban Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-s943-development-planning-and-implementation-the-dialectic-of-theory-and-practice-fall-2017/"
+  },
+  {
+    "code": "11.003J",
+    "title": "Methods of Policy Analysis",
+    "description": "This course provides an introduction to public policy analysis. It is designed for students who may be planning a career in public or non-profit sectors. The primary goal is to help students understand the implications of public policy for different pursuits. The class examines various approaches to policy analysis by considering the concepts, tools, and methods used in economics, political science, and other disciplines. Students apply and critique these approaches through case studies of current public policy problems.",
+    "level": "Undergraduate",
+    "term": "Spring 2016",
+    "instructors": "Cherie Miot Abbanat",
+    "topics": [
+      "Business",
+      "Globalization",
+      "Health Care Management",
+      "Health and Medicine",
+      "Public Health",
+      "Social Science"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/"
+  },
+  {
+    "code": "11.006",
+    "title": "Poverty and Economic Security",
+    "description": "This course explores the evolution of poverty and economic security in the United States, within a global context. It examines the impact of recent economic restructuring and globalization, and reviews the current debate about the fate of the middle class, sources of increasing inequality, and approaches to advancing economic opportunity and security. In this class, students will study the topic of poverty and economic security through the lens of the lived experience of Americans: individuals, families, and households; exploring the history, geography, and forces shaping the likelihood of being poor in America.",
+    "level": "Undergraduate",
+    "term": "Fall 2016",
+    "instructors": "Prof. Amy Glasmeier",
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Sociology",
+      "Social Justice",
+      "Society",
+      "Global Poverty"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-006-poverty-and-economic-security-fall-2016/"
+  },
+  {
+    "code": "11.237",
+    "title": "Practice of Participatory Action Research (PAR)",
+    "description": "This course introduces students to the techniques of participatory action research (PAR) and the practice of case study research. PAR processes are place or case-specific, place a premium on local ways of knowing, and gauge the success of research in terms of what partner-communities do with the knowledge that is co-produced. The objective of PAR is to generate the ideas, information, and understandings that ought to inform efforts to promote social change. By focusing on ways of co-producing knowledge using various forms of data collection and analysis, students will learn how the people and communities who are often university partners in applied social science research can use findings or results from PAR case studies to address the challenges they confront in their communities. Learn m",
+    "level": "Graduate",
+    "term": "Spring 2016",
+    "instructors": "Prof. Lawrence Susskind, Dayna Cunningham, Esq.",
+    "topics": [
+      "Social Science",
+      "Public Administration",
+      "Public Policy",
+      "Sociology",
+      "Community Development",
+      "Urban Studies"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-237-practice-of-participatory-action-research-par-spring-2016/"
+  },
+  {
+    "code": "11.301J",
+    "title": "Introduction to Urban Design and Development",
+    "description": "This course examines both the structure of cities and the ways they can be changed. It introduces graduate students to theories about how cities are formed, and the practice of urban design and development, using U.S. and international examples. The course is organized into two parts: Part 1 analyzes the forces which act to shape and to change cities; Part 2 surveys key models of physical form and social intervention that have been deployed to resolve competing forces acting on the city. This course includes models of urban analysis, contemporary theories of urban design, and implementation strategies. Lectures in this course are supplemented by discussion periods, student work, and field trips.",
+    "level": "Graduate",
+    "term": "Fall 2016",
+    "instructors": "Prof. Dennis Frenchman, Colleen Xi Qiu",
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/"
+  },
+  {
+    "code": "11.333",
+    "title": "Urban Design Seminar",
+    "description": "This seminar focuses on understanding the role of high-quality design as a tool to address urban social problems. This course will also examine marginalized spaces and how urban design can intervene as a tool to creatively challenge traditional urban design practices.",
+    "level": "Graduate",
+    "term": "Spring 2016",
+    "instructors": "Jota Samper",
+    "topics": [
+      "Business",
+      "Globalization",
+      "Real Estate",
+      "Energy",
+      "Buildings",
+      "Technology"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-333-urban-design-seminar-spring-2016/"
+  },
+  {
+    "code": "11.437",
+    "title": "Financing Economic Development",
+    "description": "This course focuses on the tools and programs available to economic development practitioners to address capital needs for businesses and economic development projects. It provides an overview of private capital markets and financing sources to understand capital market imperfections that constrain economic development, business accounting, financial statement analysis, federal economic development programs, and public finance tools. The course covers policies and program models, including revolving loan funds, guarantee programs, venture capital funds, bank holding companies, community development loan funds and credit unions, micro-enterprise funds, and the Community Reinvestment Act. The objective of this course is to provide students with a comprehensive overview of economic developmen",
+    "level": "Graduate",
+    "term": "Fall 2016",
+    "instructors": "Prof. Karl Seidman",
+    "topics": [
+      "Business",
+      "Finance",
+      "Social Science",
+      "Public Administration",
+      "Urban Studies",
+      "Economics"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-437-financing-economic-development-fall-2016/"
+  },
+  {
+    "code": "11.469",
+    "title": "Urban Sociology in Theory and Practice",
+    "description": "This course explores the creative dialectic—and sometimes conflict—between sociology and urban policy and design. Topics include the changing conceptions of \"community,\" the effects of neighborhood characteristics on individual outcomes, the significance of social capital and networks, the drivers of categorical inequality, and the interaction of social structure and political power. Students will examine key theoretical paradigms that have constituted sociology since its founding, assess how and why they have changed over time, and discuss the implications of these shifts for urban research and planning practice. This seminar took place at the {{% resource_link \"90d6df88-99dc-4ead-88ac-d7eb5963e0dc\" \"Massachusetts Correctional Institution\" %}} in Norfolk, MA, with half the class from MIT",
+    "level": "Graduate",
+    "term": "Spring 2016",
+    "instructors": "Prof. Justin Steil, Aditi Mehta",
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Sociology",
+      "Social Justice",
+      "Urban Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-469-urban-sociology-in-theory-and-practice-spring-2016/"
+  },
+  {
+    "code": "11.601",
+    "title": "Introduction to Environmental Policy and Planning",
+    "description": "This course focuses on national environmental and energy policy-making; environmental ethics; the techniques of environmental analysis; and strategies for collaborative environmental decision-making. The primary objective of the course is to help students formulate a personal theory of environmental planning practice. The course is taught comparatively, with constant references to examples from around the world. It is required of all graduate students pursuing an environmental policy and planning specialization in the Department of Urban Studies and Planning at MIT. This course is the first subject in the Environmental Policy and Planning sequence. It reviews philosophical debates including growth vs. deep ecology, \"command-and-control\" vs. market-oriented approaches to regulation, and the",
+    "level": "Graduate",
+    "term": "Fall 2016",
+    "instructors": "Prof. Lawrence Susskind",
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Public Administration",
+      "Environmental Policy"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-601-introduction-to-environmental-policy-and-planning-fall-2016/"
+  },
+  {
+    "code": "11.S941",
+    "title": "Healthy Cities: Assessing Health Impacts of Policies and Plans",
+    "description": "This class examines the built, psychosocial, economic, and natural environment factors that affect health behaviors and outcomes. Students will be introduced to tools designed to integrate public health considerations into policy making and planning, and will be given hands-on training on the application of Health Impact Assessment (HIA) methodology. This class is designed to prepare graduate students from planning and policy fields to interface with public health organizations, agencies, or advocacy groups in professional contexts.",
+    "level": "Graduate",
+    "term": "Spring 2016",
+    "instructors": "Prof. Mariana Arcaya",
+    "topics": [
+      "Health and Medicine",
+      "Public Health",
+      "Social Science",
+      "Public Administration",
+      "Environmental Policy",
+      "Sociology"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-s941-healthy-cities-assessing-health-impacts-of-policies-and-plans-spring-2016/"
+  },
+  {
+    "code": "11.005",
+    "title": "Introduction to International Development",
+    "description": "This course introduces undergraduates to the basic theory, institutional architecture, and practice of international development. We take an applied, interdisciplinary approach to some of the \"big questions\" in our field. This course will unpack these questions by providing an overview of existing knowledge and best practices in the field. The goal of this class is to go beyond traditional dichotomies and narrow definitions of progress, well-being, and culture. Instead, we will invite students to develop a more nuanced understanding of international development by offering an innovative set of tools and content flexibility.",
+    "level": "Undergraduate",
+    "term": "Spring 2015",
+    "instructors": "Cauam Ferreira Cardoso",
+    "topics": [
+      "Humanities",
+      "History",
+      "Comparative History",
+      "Modern History",
+      "World History",
+      "Social Science"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-005-introduction-to-international-development-spring-2015/"
+  },
+  {
+    "code": "11.016J",
+    "title": "The Once and Future City",
+    "description": "Class website: {{% resource_link \"cc76ee28-4c97-4b2b-9009-4e77f3a9e67a\" \"The Once & Future City\" %}} What is a city? What shapes it? How does its history influence future development? How do physical form and institutions vary from city to city and how are these differences significant? How are cities changing and what is their future? This course will explore these and other questions, with emphasis upon twentieth-century American cities. A major focus will be on the physical form of cities—from downtown and inner-city to suburb and edge city—and the processes that shape them. These questions and more are explored through lectures, readings, workshops, field trips, and analysis of particular places, with the city itself as a primary text. In light of the 2016 centennial of MIT's move from",
+    "level": "Undergraduate",
+    "term": "Spring 2015",
+    "instructors": "Prof. Anne Whiston Spirn",
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Humanities",
+      "History",
+      "American History",
+      "Social Science"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-016j-the-once-and-future-city-spring-2015/"
+  },
+  {
+    "code": "11.127J",
+    "title": "Computer Games and Simulations for Education and Exploration",
+    "description": "This course immerses students in the process of building and testing their own digital and board games in order to better understand how we learn from games. We explore the design and use of games in the classroom in addition to research and development issues associated with computer–based (desktop and handheld) and non–computer–based media. In developing their own games, students examine what and how people learn from them (including field testing of products), as well as how games can be implemented in educational settings.",
+    "level": "Graduate",
+    "term": "Spring 2015",
+    "instructors": "Prof. Eric Klopfer",
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Software Design and Engineering",
+      "Fine Arts",
+      "Game Design",
+      "Teaching and Education"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-127j-computer-games-and-simulations-for-education-and-exploration-spring-2015/"
+  },
+  {
+    "code": "11.139",
+    "title": "The City in Film",
+    "description": "Using film as a lens to explore and interpret various aspects of the urban experience in both the U.S. and abroad, this course presents a survey of important developments in urbanism from 1900 to the present day, including changes in technology, bureaucracy, and industrialization; immigration and national identity; race, class, gender, and economic inequality; politics, conformity, and urban anomie; and planning, development, private property, displacement, sprawl, environmental degradation, and suburbanization.",
+    "level": "Undergraduate",
+    "term": "Spring 2015",
+    "instructors": "Ezra Haber Glenn",
+    "topics": [
+      "Fine Arts",
+      "Visual Arts",
+      "Film and Video",
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-139-the-city-in-film-spring-2015/"
+  },
+  {
+    "code": "11.164",
+    "title": "Human Rights: At Home and Abroad",
+    "description": "This course provides a rigorous and critical introduction to the foundation, structure and operation of the international human rights movement, as it has evolved through the years and as it impacts the United States. The course introduces students to the key theoretical debates in the field including the historical origin and character of the modern idea of human rights, the debate between universality and cultural relativism, between civil and human rights, between individual and community, and the historically contentious relationship between the West and the Rest in matters of sovereignty and human rights, drawing on real life examples from current affairs.",
+    "level": "Undergraduate, Graduate",
+    "term": "Fall 2015",
+    "instructors": "Prof. Balakrishnan Rajagopal",
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Political Science",
+      "International Relations"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-164-human-rights-at-home-and-abroad-fall-2015/"
+  },
+  {
+    "code": "11.401",
+    "title": "Introduction to Housing, Community, and Economic Development",
+    "description": "This course provides students with a critical introduction to: social and economic inequality in America; equitable development as a response framework for planners; social capital and community building as planning concepts; and the history, development, and current prospects of the fields of housing (with an emphasis on affordability and inclusion) and local economic development.",
+    "level": "Graduate",
+    "term": "Fall 2015",
+    "instructors": "Prof. J. Phillip Thompson, Prof. Justin Steil",
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Public Administration",
+      "Sociology",
+      "Community Development",
+      "Urban Studies"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-401-introduction-to-housing-community-and-economic-development-fall-2015/"
+  },
+  {
+    "code": "11.488",
+    "title": "Urban Development in Conflict Cities: Planning Challenges and Policy Innovations",
+    "description": "Economic, religious, gender, and ethnic differences must be negotiated every day in the urban arena. When tensions and conflict escalate into violence, the urban space becomes the battlespace in which these tensions are negotiated. This course examines urban development challenges in conflict cities through multiple disciplinary perspectives on urban conflict. This course also reviews literature that focuses on when violence and cities intersect. Students will learn about policy innovations, and study potential planning, design, and policy solutions.",
+    "level": "Graduate",
+    "term": "Fall 2015",
+    "instructors": "Jota Samper",
+    "topics": [
+      "Humanities",
+      "Religion",
+      "Social Science",
+      "Public Administration",
+      "Urban Studies",
+      "Military Studies"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-488-urban-development-in-conflict-cities-planning-challenges-and-policy-innovations-fall-2015/"
+  },
+  {
+    "code": "11.S940",
+    "title": "Development, Planning, and Implementation: The Dialectic of Theory and Practice",
+    "description": "This is an advanced seminar that will analyze the effectiveness of development and planning theories from the perspective of practitioners who implement projects and policies based on such theories. The ultimate goal is to create new planning sensibilities, which theorize from practice, not the other way around.",
+    "level": "Graduate",
+    "term": "Fall 2015",
+    "instructors": "Prof. Bishwapriya Sanyal, Cauam Ferreira Cardoso",
+    "topics": [
+      "Social Science",
+      "Public Administration",
+      "Sociology",
+      "Community Development",
+      "Urban Studies",
+      "Regional Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-s940-development-planning-and-implementation-the-dialectic-of-theory-and-practice-fall-2015/"
+  },
+  {
+    "code": "11.002J",
+    "title": "Making Public Policy",
+    "description": "This course aims to get students thinking about politics and policy as a part of their everyday life. We treat politics as a struggle among competing advocates trying to persuade others to see the world as they do, working within a context that is structured primarily by institutions and cultural ideas. We’ll begin by developing a policymaking framework, understanding ideology, and taking a whirlwind tour of the American political system. Then, we’ll examine six policy issues in depth: health care, gun control, the federal budget, immigration reform, same-sex marriage, and energy and climate change.",
+    "level": "Undergraduate",
+    "term": "Fall 2014",
+    "instructors": "Prof. Christopher Warshaw, Leah Stokes",
+    "topics": [
+      "Social Science",
+      "Political Science",
+      "American Politics",
+      "Public Administration",
+      "Public Policy"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-002j-making-public-policy-fall-2014/"
+  },
+  {
+    "code": "11.123",
+    "title": "Big Plans and Mega-Urban Landscapes",
+    "description": "This course explores the physical, ecological, technological, political, economic, and cultural implications of big plans and mega-urban landscapes in a global context. It uses local and international case studies to understand the process of making major changes to urban landscape and city fabric, and to regional landscape systems. It includes lectures by leading practitioners. The assignments consider planning and design strategies across multiple scales and time frames.",
+    "level": "Undergraduate",
+    "term": "Spring 2014",
+    "instructors": "Kian Goh",
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Regional Planning",
+      "Urban Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/"
+  },
+  {
+    "code": "11.131",
+    "title": "Educational Theory and Practice III",
+    "description": "This is the final course in the three-course sequence (11.129, 11.130 and 11.131) that deals with the practicalities of teaching students. Areas of study will include: educational psychology, identification of useful resources that support instruction, learning to use technology in meaningful ways in the classroom, finding more methods of motivating students, implementing differentiated instruction and obtaining a teaching job.",
+    "level": "Undergraduate",
+    "term": "Spring 2012",
+    "instructors": "Reen Gibb",
+    "topics": [
+      "Teaching and Education",
+      "Curriculum and Teaching",
+      "Educational Technology"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-131-educational-theory-and-practice-iii-spring-2012/"
+  },
+  {
+    "code": "11.166",
+    "title": "Law, Social Movements, and Public Policy: Comparative and International Experience",
+    "description": "This course studies the interaction between law, courts, and social movements in shaping domestic and global public policy. Examines how groups mobilize to use law to affect change and why they succeed and fail. The class uses case studies to explore the interplay between law, social movements, and public policy in current areas such as gender, race, labor, trade, environment, and human rights. Finally, it introduces the theories of public policy, social movements, law and society, and transnational studies.",
+    "level": "Undergraduate, Graduate",
+    "term": "Spring 2012",
+    "instructors": "Prof. Balakrishnan Rajagopal",
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Legal Studies",
+      "Political Science",
+      "Comparative Politics",
+      "Labor Economics"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-166-law-social-movements-and-public-policy-comparative-and-international-experience-spring-2012/"
+  },
+  {
+    "code": "11.014J",
+    "title": "American Urban History II",
+    "description": "This is a seminar course that explores the history of selected features of the physical environment of urban America. Among the features considered are parks, cemeteries, tenements, suburbs, zoos, skyscrapers, department stores, supermarkets, and amusement parks. The course gives students experience in working with primary documentation sources through its selection of readings and class discussions. Students then have the opportunity to apply this experience by researching their own historical questions and writing a term paper.",
+    "level": "Undergraduate",
+    "term": "Fall 2011",
+    "instructors": "Prof. Robert Fogelson",
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "Social Science",
+      "Urban Studies",
+      "Public Administration"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-014j-american-urban-history-ii-fall-2011/"
+  },
+  {
+    "code": "11.124",
+    "title": "Introduction to Education: Looking Forward and Looking Back on Education",
+    "description": "An introductory course on teaching and learning science and mathematics in a variety of K-12 settings. Topics include education and media, education reform, the history of education, simulations, games, and the digital divide.",
+    "level": "Undergraduate",
+    "term": "Fall 2011",
+    "instructors": "Prof. Eric Klopfer, Wendy Huang, Jo-Ann Graziano, Jason Haas",
+    "topics": [
+      "Teaching and Education",
+      "Educational Technology",
+      "Curriculum and Teaching",
+      "Education Policy"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/"
+  },
+  {
+    "code": "11.129",
+    "title": "Educational Theory and Practice I",
+    "description": "This course is designed to prepare you for a successful student teaching experience. Some of the major themes and activities are: analysis of yourself as a teacher and as a learner, subject knowledge, adolescent development, student learning styles, lesson planning, assessment strategies, classroom management techniques and differentiated instruction. The course requires significant personal involvement and time. You will observe high school classes, begin to pursue a more active role in the classroom in the latter part of the semester, do reflective writings on what you see and think (journal), design and teach a mini-lesson, design a major curriculum unit and engage in our classroom discussions and activities.",
+    "level": "Undergraduate",
+    "term": "Fall 2011",
+    "instructors": "Reen Gibb",
+    "topics": [
+      "Teaching and Education",
+      "Curriculum and Teaching"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-129-educational-theory-and-practice-i-fall-2011/"
+  },
+  {
+    "code": "11.165",
+    "title": "Infrastructure and Energy Technology Challenges",
+    "description": "This seminar examines efforts in developing and advanced nations and regions to create, finance, and regulate infrastructure and energy technologies from a variety of methodological and disciplinary perspectives. It is conducted with intensive in-class discussions and debates.",
+    "level": "Undergraduate, Graduate",
+    "term": "Fall 2011",
+    "instructors": "Prof. Karen R. Polenske, Prof. Apiwat Ratanawaraha",
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Developmental Economics",
+      "International Development",
+      "Public Administration",
+      "Public Policy"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-165-infrastructure-and-energy-technology-challenges-fall-2011/"
+  },
+  {
+    "code": "11.483",
+    "title": "Housing and Land Use in Rapidly Urbanizing Regions",
+    "description": "A truly inter-disciplinary course, Housing and Land Use in Rapidly Urbanizing Regions reviews how law, economics, sociology, political science, and planning conceptualize urban land and property rights and uses cases to discuss what these different lenses illuminate and obscure. It also looks at how the social sciences might be informed by how design, cartography, and visual studies conceptualize space's physicality. This year's topics include land trusts for affordable housing, mixed-use in public space, and critical cartography.",
+    "level": "Graduate",
+    "term": "Fall 2011",
+    "instructors": "Prof. Annette M. Kim",
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Housing Development",
+      "Regional Planning",
+      "Urban Planning",
+      "Public Administration"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-483-housing-and-land-use-in-rapidly-urbanizing-regions-fall-2011/"
+  },
+  {
+    "code": "11.701",
+    "title": "Introduction to International Development Planning",
+    "description": "This introductory survey course is intended to develop an understanding of key issues and dilemmas of planning in non-Western countries. The issues covered by the course include state intervention, governance, law and institutions in development, privatization, participatory planning, decentralization, poverty, urban-rural linkages, corruption and civil service reform, trade and outsourcing and labor standards, post-conflict development and the role of aid in development.",
+    "level": "Graduate",
+    "term": "Fall 2011",
+    "instructors": "Prof. Balakrishnan Rajagopal",
+    "topics": [
+      "Social Science",
+      "Economics",
+      "International Development",
+      "Developmental Economics",
+      "Society",
+      "Global Poverty"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-701-introduction-to-international-development-planning-fall-2011/"
+  },
+  {
+    "code": "11.941",
+    "title": "Urban Climate Adaptation",
+    "description": "\"Designing a dream city is easy. Rebuilding a living one takes imagination.\" -Jane Jacobs This course examines the challenges that cities will face and strategies they can use to prepare for the impacts of climate change. Particular attention will be paid to the presence of global disparities, the needs of vulnerable populations and resource constrained locales, and the ways in which local government and community-based activities can achieve equitable levels of climate-readiness.",
+    "level": "Graduate",
+    "term": "Spring 2011",
+    "instructors": "Prof. JoAnn Carmin",
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Climate Studies",
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-941-urban-climate-adaptation-spring-2011/"
+  },
+  {
+    "code": "11.S196",
+    "title": "Global Freshwater Crisis",
+    "description": "For the first time in history, the global demand for freshwater is overtaking its supply in many parts of the world. The U.N. predicts that by 2025, more than half of the countries in the world will be experiencing water stress or outright shortages. Lack of water can cause disease, food shortages, starvation, migrations, political conflict, and even lead to war. Models of cooperation, both historic and contemporary, show the way forward. The first half of the course details the multiple facets of the water crisis. Topics include water systems, water transfers, dams, pollution, climate change, scarcity, water conflict/cooperation, food security, and agriculture. The second half of the course describes innovative solutions: Adaptive technologies and adaptation through policy, planning, mana",
+    "level": "Undergraduate",
+    "term": "Spring 2011",
+    "instructors": "Susan Murcott",
+    "topics": [
+      "Engineering",
+      "Environmental Engineering",
+      "Aquatic Sciences and Water Quality Control",
+      "Environmental Management",
+      "Hydrodynamics and Coastal Engineering",
+      "Social Science"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-s196-global-freshwater-crisis-spring-2011/"
+  },
+  {
+    "code": "11.201",
+    "title": "Gateway to the Profession of Planning",
+    "description": "The purpose of the course is to cultivate the sensibilities necessary for effective planning practice. This objective rests on one key assumption: that a set of key sensibilities creates the right mindset for practice.",
+    "level": "Graduate",
+    "term": "Fall 2010",
+    "instructors": "Prof. Bishwapriya Sanyal",
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-201-gateway-to-the-profession-of-planning-fall-2010/"
+  },
+  {
+    "code": "11.202",
+    "title": "Planning Economics",
+    "description": "Planning Economics will apply microeconomic theory to issues that markets don't always handle well and so are not usually covered in a standard microeconomics course. Issues for this year include global warming, how you value a national park, the economics and politics of New York City development, how cities form and why people are willing to pay more to live in, say, the Boston Metro area, than they would pay to live in rural North Dakota, and how to evaluate costs and benefits that occur at different points in time.",
+    "level": "Graduate",
+    "term": "Fall 2010",
+    "instructors": "Prof. Frank Levy",
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning",
+      "Economics",
+      "Developmental Economics",
+      "Microeconomics"
+    ],
+    "url": "https://ocw.mit.edu/courses/11-202-planning-economics-fall-2010/"
+  }
+]

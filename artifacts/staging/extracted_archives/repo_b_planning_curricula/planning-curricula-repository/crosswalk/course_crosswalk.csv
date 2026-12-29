@@ -1,0 +1,21 @@
+﻿course_code,title,institute_id,department,concepts_covered,credits,source_url,source_id,version,verification_status
+BP2.01,Cities in History,spa-delhi,B.Plan,planning-history-and-theory,3,https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf,spa-delhi,2022 curriculum; PDF posted July 2024,Verified
+BP2.02,Introduction to Social Science,spa-delhi,B.Plan,migration-and-population-change,3,https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf,spa-delhi,2022 curriculum; PDF posted July 2024,Verified
+BP2.03,Economics for Planners,spa-delhi,B.Plan,economic-base-analysis,3,https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf,spa-delhi,2022 curriculum; PDF posted July 2024,Verified
+BP2.05,Geo-Informatics for Planning I,spa-delhi,B.Plan,gis-data-model,3,https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf,spa-delhi,2022 curriculum; PDF posted July 2024,Verified
+BP2.07,Planning Studio II,spa-delhi,B.Plan,planning-studio-pedagogy,11,https://spa.ac.in/sites/default/files/2024-07/02_syllabus_pp.pdf,spa-delhi,2022 curriculum; PDF posted July 2024,Verified
+PLN212,Planning Techniques,spa-vijayawada,B.Plan,cohort-component-projection,3,https://www.spav.ac.in/pdf/bplancourcestructure.pdf,spav-bplan-structure,2019-20 onwards; current version unconfirmed,Partly verified
+PLN213,Planning Theory,spa-vijayawada,B.Plan,planning-history-and-theory,3,https://www.spav.ac.in/pdf/bplancourcestructure.pdf,spav-bplan-structure,2019-20 onwards; current version unconfirmed,Partly verified
+PLN222,Advanced Geoinformatics,spa-vijayawada,B.Plan,gis-data-model,3,https://www.spav.ac.in/pdf/bplancourcestructure.pdf,spav-bplan-structure,2019-20 onwards; current version unconfirmed,Partly verified
+AR60001,Planning Theory and Process,iitkgp,City Planning (PG),planning-history-and-theory,3,https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG,iitkgp-city,live ERP; year not exposed,Partly verified
+AR60003,Transportation Planning and Traffic Engineering,iitkgp,City Planning (PG),four-stage-travel-demand-model,3,https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG,iitkgp-city,live ERP; year not exposed,Partly verified
+AR69003,Planning Workshop-I including two weeks field study,iitkgp,City Planning (PG),planning-studio-pedagogy,6,https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG,iitkgp-city,live ERP; year not exposed,Partly verified
+MA60061,Statistical Technique and Computer Programming,iitkgp,City Planning (PG),spatial-autocorrelation,4,https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?splCode=AR&stuType=PG,iitkgp-city,live ERP; year not exposed,Partly verified
+11.205,Introduction to Spatial Analysis,mit-dusp,DUSP MCP,gis-data-model,,https://dusp.mit.edu/masters,mit-mcp,current requirements page,Verified
+11.220,Quantitative Reasoning,mit-dusp,DUSP MCP,causal-inference-for-planning,,https://dusp.mit.edu/masters,mit-mcp,current requirements page,Verified
+11.222,Introduction to Critical Qualitative Methods,mit-dusp,DUSP MCP,participatory-planning,,https://dusp.mit.edu/masters,mit-mcp,current requirements page,Verified
+11.200,Gateway,mit-dusp,DUSP MCP,planning-history-and-theory,,https://dusp.mit.edu/masters,mit-mcp,current requirements page,Verified
+,Urban Economics,cept,Planning programme,economic-base-analysis,,https://cept.ac.in/programs/masters-in-urban-planning,cept-mup,programme page; offerings may change,Partly verified
+,Quantitative Analysis & Reasoning,cept,Planning programme,causal-inference-for-planning,,https://cept.ac.in/programs/masters-in-urban-planning,cept-mup,programme page; offerings may change,Partly verified
+,Spatial Planning: Concepts and Contexts,ucl-bartlett,Planning programme,statutory-development-plan,,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/spatial-planning-msc,ucl-spatial,2026/27; module list may change,Partly verified
+,"Sustainable Development Goals, Climate Action and Spatial Planning",ucl-bartlett,Planning programme,climate-risk,,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/spatial-planning-msc,ucl-spatial,2026/27; module list may change,Partly verified

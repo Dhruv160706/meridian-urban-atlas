@@ -1,0 +1,133 @@
+{
+  "project": "Urban & Regional Planning Knowledge Infrastructure",
+  "current_phase": 9,
+  "phase_status": "complete_with_documented_limitations",
+  "created_at_iso": "2026-11-06T10:17:56.4163267Z",
+  "last_updated_iso": "2026-11-06T12:00:18.0311859Z",
+  "sources": [
+    {
+      "status": "discovered",
+      "bundled_path": "data/raw/repo_a_spatial_data",
+      "original_path": "D:\\Spatial data repository\\outputs\\spatial-data-repository",
+      "repository_assignment": "Repo_A_Spatial_Data"
+    },
+    {
+      "status": "discovered",
+      "bundled_path": "data/raw/repo_b_planning_curricula.zip",
+      "original_path": "C:\\Users\\Dhruv Pandey\\Documents\\Codex\\2026-10-25\\collaboration-with-horticulture-specialist-chatgpt-conversation\\outputs\\planning-curricula-repository.zip",
+      "repository_assignment": "Repo_B_Planning_Schools"
+    }
+  ],
+  "processed_files": 3862,
+  "phase_checkpoints": {
+    "phase_0": {
+      "completed_at_iso": "2026-11-06T15:54:33.652053+05:30",
+      "files_inventoried": 3862,
+      "assignment_counts": {
+        "Repo_A_Spatial_Data": 61,
+        "Repo_B_Planning_Schools": 109,
+        "Unassigned_Auxiliary": 3692
+      },
+      "inventory_path": "D:\\Spatial data repository\\outputs\\unified-planning-knowledge-infrastructure\\artifacts\\inventory\\file_inventory.json",
+      "report_path": "D:\\Spatial data repository\\outputs\\unified-planning-knowledge-infrastructure\\docs\\FILE_INVENTORY_REPORT.md"
+    },
+    "phase_1": {
+      "completed_at_iso": "2026-11-06T17:22:09.826648+05:30",
+      "metrics": {
+        "repo_a_dataset_rows": 1407,
+        "repo_b_profiles": 14,
+        "repo_b_candidates": 75,
+        "repo_b_course_crosswalk_rows": 20
+      },
+      "note": "Inspected actual source headers and structures; schema generated from observed CSV, JSON, and course-crosswalk fields."
+    },
+    "phase_2": {
+      "completed_at_iso": "2026-11-06T17:22:45.126607+05:30",
+      "metrics": {
+        "files_reconciled": 170,
+        "raw_records": 8417,
+        "datasets": 1407,
+        "organisations": 409,
+        "universities": 75,
+        "programmes": 22,
+        "semesters": 0,
+        "courses": 55,
+        "resource_links": 6063,
+        "course_domain_mappings": 57,
+        "cross_repo_links": 5358,
+        "search_index_rows": 1559,
+        "search_token_rows": 214846,
+        "source_count": 8417,
+        "loaded_count": 4085,
+        "merged_duplicates": 1753,
+        "logged_exclusions": 2579,
+        "unexplained_delta": 0,
+        "fts": "LIKE fallback"
+      },
+      "note": "Source, normalised, enrichment, provenance, and file reconciliation layers generated."
+    },
+    "phase_7": {
+      "note": "Manual visual review covered six modules, three viewport widths, light/dark themes, and keyboard interactions.",
+      "completed_at_iso": "2026-11-06T11:57:21.5192053Z",
+      "note_path": "docs/TEST_AND_VERIFICATION_REPORT.md"
+    },
+    "phase_6": {
+      "note": "Automated test suite and frontend smoke check passed; test database was an isolated temporary copy.",
+      "completed_at_iso": "2026-11-06T11:57:21.5192053Z",
+      "report_path": "artifacts/reports/automated_tests.json",
+      "metrics": {
+        "tests": 15,
+        "errors": 0,
+        "failures": 0,
+        "server_start_ms": 1214.99
+      }
+    },
+    "phase_9": {
+      "package_path": "D:\\Spatial data repository\\outputs\\unified-planning-knowledge-infrastructure.zip",
+      "note": "Final ZIP archive written and verified; local app is responding on 127.0.0.1:8765.",
+      "completed_at_iso": "2026-11-06T12:00:18.0311859Z"
+    },
+    "phase_5": {
+      "note": "Local API and browser application delivered for modules A–F, including local dashboard and data-management flows.",
+      "completed_at_iso": "2026-11-06T11:57:21.5192053Z",
+      "note_path": "README.md"
+    },
+    "phase_3": {
+      "note": "Deterministic source normalization, provenance, inferred classifications, link classes, cross-repository links, and course-overlap candidates were generated.",
+      "completed_at_iso": "2026-11-06T11:57:21.5192053Z",
+      "metrics": {
+        "links": 6063,
+        "semesters": 0,
+        "search_index_rows": 1559,
+        "universities": 75,
+        "courses": 55,
+        "programmes": 22,
+        "search_token_rows": 214846,
+        "datasets": 1407,
+        "organisations": 409
+      }
+    },
+    "phase_4": {
+      "note": "170 source files reconciled with zero unexplained delta; source-link syntax audit and five-URL live sample completed.",
+      "completed_at_iso": "2026-11-06T11:57:21.5192053Z",
+      "metrics": {
+        "raw_records": 8417,
+        "invalid_urls": 0,
+        "unexplained_delta": 0,
+        "explicit_exclusions": 2579,
+        "live_sample_ok": 4,
+        "live_sample_redirected": 1,
+        "files_reconciled": 170,
+        "loaded": 4085,
+        "merged_duplicates": 1753
+      }
+    },
+    "phase_8": {
+      "note": "Verification, defect, known-limitations, and architecture notes recorded. Completion is with documented limitations.",
+      "completed_at_iso": "2026-11-06T11:57:21.5192053Z",
+      "report_path": "docs/TEST_AND_VERIFICATION_REPORT.md"
+    }
+  },
+  "resume_note": "Build, verification, and visual review complete. A packaged local app is ready with remaining acceptance gaps documented in docs/KNOWN_LIMITATIONS.md.",
+  "last_processed_file": "Repo_B_Planning_Schools/repo_b_planning_curricula.zip"
+}
