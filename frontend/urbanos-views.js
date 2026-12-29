@@ -333,7 +333,7 @@
       const labCats = ["All", "AMRUT", "GIS & Geo", "Urban Lab", "Mobility", "Research", "Policy"];
       body = `
         <div class="uo-chips">
-          ${labCats.map((cat) => `<button type="button" class="uo-chip ${(STATE.ui.labCat || "All") === cat ? "is-active" : ""}" data-uo-lc="${cat}">${cat === "AMRUT" ? `★ AMRUT (${amrutCount})` : cat}</button>`).join("")}
+          ${labCats.map((cat) => `<button type="button" class="uo-chip ${(STATE.ui.labCat || "All") === cat ? "is-active" : ""}" data-uo-lc="${cat}">${cat === "AMRUT" ? `AMRUT (${amrutCount})` : cat}</button>`).join("")}
         </div>
         <div class="uo-filters"><input type="search" id="uo-labq" value="${esc(STATE.ui.labQ || "")}" placeholder="Search ${labs.length} labs (AMRUT, DDHSUD, GIS, MIT, Bartlett…)"></div>
         <div class="uo-grid-auto" id="uo-labs-grid"></div>`;
@@ -392,13 +392,13 @@
       const kinds = tally(items, (x) => x.kind);
       const cats = [...new Set(items.map((x) => x.category || "General"))].sort();
       const levels = [...new Set(items.map((x) => x.level).filter((x) => x && x.length < 28))].sort();
-      const kindIcon = { course: "🎓", reading: "📖", video: "▶", tool: "🧰", platform: "▦", curriculum: "≡", dashboard: "📊" };
+      const kindIcon = {};
       body = `
         <div id="uo-learning-bento"></div>
         <div id="uo-learning-gallery"></div>
         <div class="uo-chips">
           <button type="button" class="uo-chip ${!STATE.ui.learnKind ? "is-active" : ""}" data-uo-lknd="">All (${items.length})</button>
-          ${kinds.map(([k, n]) => `<button type="button" class="uo-chip ${STATE.ui.learnKind === k ? "is-active" : ""}" data-uo-lknd="${esc(k)}">${kindIcon[k] || "◉"} ${esc(k)} (${n})</button>`).join("")}
+          ${kinds.map(([k, n]) => `<button type="button" class="uo-chip ${STATE.ui.learnKind === k ? "is-active" : ""}" data-uo-lknd="${esc(k)}">${esc(k)} (${n})</button>`).join("")}
         </div>
         <div class="uo-filters">
           <input type="search" id="uo-lq" value="${esc(STATE.ui.learnQ)}" placeholder="Search ${items.length} learning sources…">
@@ -424,7 +424,7 @@
           const u = safeUrl(o.website_url || o.source_url);
           const isAmrut = /amrut/i.test(o.name);
           return `<article class="uo-card" style="--i:${i % 12}">${band(isAmrut ? G.amrut : G.cyan)}<div class="uo-card-body">
-            <div class="uo-card-top"><span class="uo-badge ${isAmrut ? "uo-amrut-badge" : "b-blue"}">${isAmrut ? "★ AMRUT" : esc(classifyRegion(o.country))}</span><span class="uo-card-meta">${esc(o.country || "Global")}</span></div>
+            <div class="uo-card-top">${sectorIcon(isAmrut ? "amrut" : o.organization_type)}<span class="uo-badge ${isAmrut ? "uo-amrut-badge" : "b-blue"}">${isAmrut ? "AMRUT" : esc(classifyRegion(o.country))}</span><span class="uo-card-meta">${esc(o.country || "Global")}</span></div>
             <h3>${esc(o.name)}</h3>
             <div class="uo-card-meta">${esc(o.organization_type)}</div>
             <div class="uo-card-foot"><button type="button" class="uo-btn uo-btn-sm uo-btn-ghost" data-uo-detail="organization:${esc(o.organization_id)}">Open →</button>${u ? `<a class="uo-link" href="${esc(u)}" target="_blank" rel="noopener">Site ↗</a>` : ""}</div>
