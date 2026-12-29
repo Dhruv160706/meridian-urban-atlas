@@ -10,6 +10,7 @@ RUN gunzip /app/data/knowledge.sqlite.gz
 ENV PLANNING_HOST=0.0.0.0 \
     PLANNING_PORT=8766 \
     PLANNING_KNOWLEDGE_DB=/app/data/knowledge.sqlite \
+    PUBLIC_READONLY=1 \
     PYTHONUNBUFFERED=1
 
 EXPOSE 8766

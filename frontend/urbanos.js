@@ -187,6 +187,14 @@
     if (ico) ico.textContent = STATE.theme === "dark" ? "☀" : "☾";
   }
 
+  const LOCAL_PINS_KEY = "atlas_local_pins_v1";
+  function readLocalPins() {
+    try { return JSON.parse(localStorage.getItem(LOCAL_PINS_KEY) || "[]"); } catch { return []; }
+  }
+  function writeLocalPins(list) {
+    try { localStorage.setItem(LOCAL_PINS_KEY, JSON.stringify(list)); } catch {}
+  }
+
   function isPinned(type, id) {
     return (STATE.data.personal?.bookmarks || []).some((b) => b.type === type && b.id === id);
   }
@@ -196,9 +204,18 @@
     try {
       const res = await api("/personal/favourites", { method: pinned ? "DELETE" : "POST", body: JSON.stringify({ type, id, label }) });
       STATE.data.personal = res?.bookmarks ? res : await api("/personal");
-      toast(pinned ? "Unpinned" : "Pinned to Desk");
+      toast(pinned ? "Unpinned" : "Pinned to Workspace");
       if (STATE.lens === "desk") window.UOViews?.renderDesk();
-    } catch (e) { toast(e.message); }
+    } catch {
+      const cur = Array.isArray(STATE.data.personal?.bookmarks) ? [...STATE.data.personal.bookmarks] : readLocalPins();
+      const next = pinned
+        ? cur.filter((b) => !(b.type === type && b.id === id))
+        : [{ type, id, label: label || id, at: new Date().toISOString() }, ...cur];
+      writeLocalPins(next);
+      STATE.data.personal = { ...(STATE.data.personal || { collections: [], activity: [] }), bookmarks: next };
+      toast(pinned ? "Unpinned (this device)" : "Saved to this device");
+      if (STATE.lens === "desk") window.UOViews?.renderDesk();
+    }
   }
 
   const NAV_ORDER = [
@@ -846,7 +863,10 @@
     STATE.data.research = res?.items || [];
     STATE.data.news = news?.items || [];
     if (rst) STATE.data.refreshStatus = rst;
-    STATE.data.personal = personal || { bookmarks: [], collections: [], activity: [] };
+    const localPins = readLocalPins();
+    const serverPins = personal?.bookmarks || [];
+    const mergedPins = localPins.length ? localPins : serverPins;
+    STATE.data.personal = { ...(personal || { collections: [], activity: [] }), bookmarks: mergedPins };
     STATE.data.places = places?.items || [];
     if (media && Object.keys(media).length) STATE.data.cityMedia = media;
     if (world) { STATE.data.worldGeo = world; STATE.data.worldPathCache = null; }

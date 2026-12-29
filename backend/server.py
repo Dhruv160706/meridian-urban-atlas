@@ -480,6 +480,8 @@ class Handler(BaseHTTPRequestHandler):
     def do_DELETE(self):
         self.handle_write("DELETE")
     def handle_write(self,method):
+        if os.environ.get("PUBLIC_READONLY","0").strip() in {"1","true","TRUE","yes","YES"}:
+            return self.send_json({"error":"Public read-only mode — changes are saved locally on your device.","readonly":True},403)
         u=urlsplit(self.path);route=u.path
         try:
             body=self.body()

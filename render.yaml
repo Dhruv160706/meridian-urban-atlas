@@ -10,3 +10,5 @@ services:
         value: 0.0.0.0
       - key: PLANNING_KNOWLEDGE_DB
         value: /app/data/knowledge.sqlite
+      - key: PUBLIC_READONLY
+        value: "1"
