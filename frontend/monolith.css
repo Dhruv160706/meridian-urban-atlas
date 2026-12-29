@@ -9,42 +9,42 @@
 
 :root,
 [data-theme="light"] {
-  --bg: #f4f1ea;
-  --bg-elev: #ebe7de;
+  --bg: #f6f5f1;
+  --bg-elev: #eceae3;
   --card: #ffffff;
-  --card-hover: #faf8f4;
-  --glass: rgba(244, 241, 234, 0.90);
-  --glass-solid: rgba(250, 248, 244, 0.97);
-  --line: rgba(17, 17, 16, 0.12);
-  --line-hi: rgba(17, 17, 16, 0.28);
+  --card-hover: #fbfaf7;
+  --glass: rgba(246, 245, 241, 0.92);
+  --glass-solid: rgba(255, 255, 255, 0.97);
+  --line: rgba(13, 31, 43, 0.11);
+  --line-hi: rgba(13, 31, 43, 0.25);
   --spec: none;
 
-  --ink: #111110;
-  --ink-2: #2e2c29;
-  --muted: #5c5852;
+  --ink: #0d1f2b;
+  --ink-2: #243947;
+  --muted: #566875;
 
-  /* Restrained Monograph Palette — ONE Signal Accent + Ink + Cobalt */
-  --accent: #c8321a;
-  --accent-soft: rgba(200, 50, 26, 0.10);
-  --c-atlas: #c8321a;
-  --c-pulse: #c8321a;
-  --c-net: #1d4ed8;
-  --c-school: #111110;
-  --c-vault: #8a5a00;
-  --c-lab: #c8321a;
-  --c-desk: #111110;
-  --arch-brass: #8a5a00;
-  --arch-grid: rgba(17, 17, 16, 0.04);
-  --arch-tick: rgba(17, 17, 16, 0.35);
+  /* Cohesive Atlas Ocean-Slate + Cerulean Palette (matches Atlas✦ brand) */
+  --accent: #0284c7;
+  --accent-soft: rgba(2, 132, 199, 0.09);
+  --c-atlas: #0284c7;
+  --c-pulse: #0369a1;
+  --c-net: #0f766e;
+  --c-school: #0d1f2b;
+  --c-vault: #b45309;
+  --c-lab: #0284c7;
+  --c-desk: #0d1f2b;
+  --arch-brass: #b45309;
+  --arch-grid: rgba(13, 31, 43, 0.04);
+  --arch-tick: rgba(13, 31, 43, 0.30);
 
   /* Cartographic Paper Relief Map */
-  --ocean-a: #e5e1d7;
-  --ocean-b: #d8d3c6;
-  --land: #fdfcf9;
-  --land-hover: #f0ede5;
-  --land-stroke: rgba(17, 17, 16, 0.26);
-  --india-fill: #f6e0db;
-  --india-stroke: #c8321a;
+  --ocean-a: #e2e8ee;
+  --ocean-b: #d4dee7;
+  --land: #fdfcfa;
+  --land-hover: #eef2f5;
+  --land-stroke: rgba(13, 31, 43, 0.24);
+  --india-fill: #e0f2fe;
+  --india-stroke: #0284c7;
   --grat: rgba(17, 17, 16, 0.07);
   --cad-dot: rgba(17, 17, 16, 0.16);
   --cad-dim: #44403c;
@@ -69,25 +69,25 @@
 }
 
 [data-theme="dark"] {
-  --bg: #0e0e0d;
-  --bg-elev: #171715;
-  --card: #141412;
-  --card-hover: #1c1c19;
-  --glass: rgba(14, 14, 13, 0.90);
-  --glass-solid: rgba(18, 18, 16, 0.97);
-  --line: rgba(242, 239, 233, 0.11);
-  --line-hi: rgba(242, 239, 233, 0.26);
+  --bg: #07141d;
+  --bg-elev: #0c1f2c;
+  --card: #0b1c28;
+  --card-hover: #102737;
+  --glass: rgba(7, 20, 29, 0.90);
+  --glass-solid: rgba(11, 28, 40, 0.97);
+  --line: rgba(186, 214, 234, 0.12);
+  --line-hi: rgba(186, 214, 234, 0.26);
 
-  --ink: #f2efe9;
-  --ink-2: #d2cec6;
-  --muted: #9a958b;
+  --ink: #eff6fb;
+  --ink-2: #c5d5e1;
+  --muted: #829aad;
 
-  --accent: #ef5a3c;
-  --accent-soft: rgba(239, 90, 60, 0.14);
-  --c-atlas: #ef5a3c;
-  --c-pulse: #ef5a3c;
-  --c-net: #60a5fa;
-  --c-school: #f2efe9;
+  --accent: #38bdf8;
+  --accent-soft: rgba(56, 189, 248, 0.13);
+  --c-atlas: #38bdf8;
+  --c-pulse: #38bdf8;
+  --c-net: #2dd4bf;
+  --c-school: #eff6fb;
   --c-vault: #eab308;
   --c-lab: #ef5a3c;
   --c-desk: #f2efe9;
@@ -853,3 +853,14 @@ html, body {
   .uo-hud-dock { left: 10px; right: 10px; bottom: calc(66px + env(safe-area-inset-bottom)); }
   .uo-layer-row { display: none; }
 }
+
+/* Clean Vector Icon Badge for cards (replaces generic repeated banners) */
+.uo-vec-ic {
+  width: 28px; height: 28px; border-radius: 6px;
+  display: inline-grid; place-items: center; flex-shrink: 0;
+  background: var(--accent-soft); color: var(--accent);
+  border: 1px solid var(--line);
+}
+.uo-vec-ic svg { display: block; }
+.uo-card-band { height: 2px; width: 100%; opacity: .85; }
+.uo-card-photo-banner img { object-fit: cover; }

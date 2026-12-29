@@ -14,14 +14,14 @@
   const U = () => window.UO;
 
   const G = {
-    orange: "linear-gradient(135deg,#ea580c,#f97316)",
-    blue: "linear-gradient(135deg,#0284c7,#38bdf8)",
-    purple: "linear-gradient(135deg,#7e22ce,#a855f7)",
-    cyan: "linear-gradient(135deg,#0891b2,#22d3ee)",
-    gold: "linear-gradient(135deg,#d97706,#eab308)",
-    pink: "linear-gradient(135deg,#db2777,#ec4899)",
-    indigo: "linear-gradient(135deg,#4f46e5,#818cf8)",
-    amrut: "linear-gradient(135deg,#ea580c,#eab308)",
+    orange: "var(--arch-brass)",
+    blue: "var(--accent)",
+    purple: "var(--c-net)",
+    cyan: "var(--accent)",
+    gold: "var(--arch-brass)",
+    pink: "var(--c-net)",
+    indigo: "var(--accent)",
+    amrut: "var(--arch-brass)",
   };
 
   /* ---------- Course Domain Classification (DB tag + keyword fallback) ---------- */
@@ -66,32 +66,25 @@
     return s.split(" ")[0].slice(0, 10) || "Prog";
   }
 
-  /* ---------- Pictorial Mini SVG Art for Lab Cards ---------- */
-  function labSvgArt(visual, title) {
-    const k = String(visual || title || "").toLowerCase();
-    const bg = k.includes("amrut") ? ["#2c1506", "#5a280a", "#f97316"]
-      : k.includes("geo") || k.includes("gis") ? ["#061c33", "#0b365a", "#38bdf8"]
-      : k.includes("mob") ? ["#1f1333", "#3b1d60", "#a855f7"]
-      : k.includes("nat") ? ["#062126", "#0b4246", "#22d3ee"]
-      : k.includes("mat") || k.includes("cons") ? ["#291b06", "#4f340a", "#eab308"]
-      : k.includes("civic") ? ["#2a0e22", "#521a3f", "#ec4899"]
-      : ["#0d1935", "#1c3363", "#6366f1"];
-    const motif = k.includes("geo") || k.includes("gis")
-      ? `<path d="M20 66 L70 30 L125 50 L185 18 L250 42 L300 22" fill="none" stroke="${bg[2]}" stroke-width="3"/><circle cx="125" cy="50" r="5" fill="#fff"/><circle cx="185" cy="18" r="5" fill="${bg[2]}"/>`
-      : k.includes("mob")
-      ? `<rect x="42" y="42" width="76" height="22" rx="6" fill="${bg[2]}" opacity=".8"/><circle cx="62" cy="68" r="6" fill="#fff"/><circle cx="98" cy="68" r="6" fill="#fff"/><path d="M135 55 H290" stroke="${bg[2]}" stroke-width="3" stroke-dasharray="8 6"/>`
-      : k.includes("nat")
-      ? `<path d="M10 66 Q90 36 160 58 T310 42" fill="none" stroke="${bg[2]}" stroke-width="4"/><circle cx="95" cy="30" r="14" fill="${bg[2]}" opacity=".55"/><circle cx="215" cy="26" r="18" fill="${bg[2]}" opacity=".45"/>`
-      : k.includes("mat") || k.includes("cons")
-      ? `<rect x="122" y="20" width="76" height="44" rx="4" fill="none" stroke="${bg[2]}" stroke-width="3"/><path d="M122 38 H198 M160 20 V64" stroke="${bg[2]}" stroke-width="2" opacity=".7"/>`
-      : `<rect x="34" y="40" width="28" height="36" fill="${bg[2]}" opacity=".65"/><rect x="70" y="22" width="32" height="54" fill="${bg[2]}" opacity=".85"/><rect x="112" y="34" width="24" height="42" fill="${bg[2]}" opacity=".5"/><rect x="148" y="16" width="38" height="60" fill="${bg[2]}" opacity=".9"/><rect x="196" y="44" width="26" height="32" fill="${bg[2]}" opacity=".6"/>`;
-    return `<svg class="uo-lab-art" viewBox="0 0 320 84" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs><linearGradient id="lg${bg[2].slice(1)}" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${bg[0]}"/><stop offset="1" stop-color="${bg[1]}"/></linearGradient></defs>
-      <rect width="320" height="84" fill="url(#lg${bg[2].slice(1)})"/>
-      <g opacity=".18" stroke="#fff" stroke-width="0.7"><path d="M0 28H320M0 56H320M64 0V84M128 0V84M192 0V84M256 0V84"/></g>
-      ${motif}
-    </svg>`;
+  /* ---------- Crisp Vector Icon Badge (replaces fake repeated SVG banners) ---------- */
+  function sectorIcon(kind) {
+    const k = String(kind || "").toLowerCase();
+    const ic = k.includes("amrut")
+      ? `<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>`
+      : k.includes("geo") || k.includes("gis") || k.includes("remote") || k.includes("spatial")
+      ? `<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/>`
+      : k.includes("mob") || k.includes("transport") || k.includes("metro") || k.includes("rail")
+      ? `<rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 11h16M8 17l-2 4M16 17l2 4"/>`
+      : k.includes("water") || k.includes("nat") || k.includes("climate") || k.includes("flood")
+      ? `<path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>`
+      : k.includes("mat") || k.includes("cons") || k.includes("housing")
+      ? `<path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>`
+      : k.includes("policy") || k.includes("civic") || k.includes("govern")
+      ? `<path d="M4 22h16M4 18h16M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 3l8 5H4l8-5z"/>`
+      : `<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/>`;
+    return `<span class="uo-vec-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${ic}</svg></span>`;
   }
+  function labSvgArt() { return ""; }
 
   function tally(arr, fn) {
     const m = {};
@@ -135,7 +128,7 @@
       : `<div class="uo-card-glyph" style="background:${grad}">${glyph}</div>`;
     return `<div class="uo-card-head-media">${icon}<h3 style="flex:1;min-width:0">${U().esc(title)}</h3></div>`;
   }
-  function band(grad) { return `<div class="uo-card-band" style="background:${grad}"></div>`; }
+  function band(col) { return `<div class="uo-card-band" style="background:${col};height:2px"></div>`; }
   const uiIc = (d) => `<svg class="uo-tab-ic" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
   const TAB_IC = {
     news:      uiIc(`<path d="M13 2 3 14h8l-1 8 10-12h-8z"/>`),
@@ -232,7 +225,7 @@
     const pulseLbl = { news: "Live News", projects: "Projects", research: "Research", infra: "India Infra", sync: "Feed Sync" }[tab] || "";
     U().updateBreadcrumb(pulseLbl);
     host.innerHTML = `<div class="uo-page"><div class="uo-page-head"><div><h1>News &amp; Projects <span class="uo-arch-index">SECTION 02</span></h1><p class="uo-page-sub">Live global urban planning headlines, megaprojects, India infrastructure &amp; research.</p></div><button type="button" class="uo-btn uo-btn-primary uo-btn-sm" data-uo-action="sync-now">↻ Sync</button></div>${strip}${body}${U().renderPager("pulse")}</div>`;
-    if (tab === "news") window.UOArch?.mountCityReel("uo-pulse-city-reel");
+    if (tab === "news") { /* Removed vague decorative photo reel to keep News crisp and uncluttered */ }
 
     const paintNews = () => {
       const g = document.getElementById("uo-news-grid"); if (!g) return;
@@ -250,13 +243,16 @@
     const paintProjects = () => {
       const g = document.getElementById("uo-proj-grid"); if (!g) return;
       const q = (STATE.ui.projQ || "").toLowerCase();
+      const usedPhotos = new Set();
       g.innerHTML = projects.filter((p) => (!STATE.ui.projSector || p.sector === STATE.ui.projSector) && (!STATE.ui.projStatus || p.status === STATE.ui.projStatus) && (STATE.ui.projCountry !== "IN" || p.place_country_code === "IN") && (!q || (p.title + " " + (p.place_name || "") + " " + p.sector).toLowerCase().includes(q)))
         .slice(0, 72).map((p, i) => {
-          const u = safeUrl(p.source_url), ph = cityPhoto(p.place_id) || cityPhoto(p.place_name);
-          return `<article class="uo-card" data-tilt3d data-tilt-deg="4.5" style="--i:${i % 12}">
-            ${ph ? `<div class="uo-card-photo-banner"><img src="${esc(ph)}" alt="${esc(p.place_name || p.title)}" loading="lazy"><span class="uo-card-photo-tag">${esc(p.status)}</span></div>` : `<div class="uo-card-photo-banner">${labSvgArt(/transport|metro|rail|corridor/i.test(p.sector) ? "mob" : /water|sanit|flood/i.test(p.sector) ? "nat" : /climate|green|park/i.test(p.sector) ? "nat" : /gis|digital|smart/i.test(p.sector) ? "geo" : /housing|building/i.test(p.sector) ? "mat" : "civic", p.title).replace('class="uo-lab-art"', 'style="width:100%;height:100%;display:block;"')}<span class="uo-card-photo-tag">${esc(p.status)}</span></div>`}
+          const u = safeUrl(p.source_url);
+          const rawPh = cityPhoto(p.place_id) || cityPhoto(p.place_name);
+          const ph = rawPh && !usedPhotos.has(rawPh) ? (usedPhotos.add(rawPh), rawPh) : null;
+          return `<article class="uo-card" style="--i:${i % 12}">
+            ${ph ? `<div class="uo-card-photo-banner"><img src="${esc(ph)}" alt="${esc(p.place_name || p.title)}" loading="lazy"><span class="uo-card-photo-tag">${esc(p.status)}</span></div>` : band(G.blue)}
             <div class="uo-card-body">
-              <div class="uo-card-top"><span class="uo-badge b-indigo">${esc(p.place_name || "Global")}</span><span class="uo-badge b-blue">${esc(p.verification_status === "Verified Official" ? "Official" : p.verification_status === "Company-Reported" ? "Company" : "Single")}</span></div>
+              <div class="uo-card-top">${!ph ? sectorIcon(p.sector) : ""}<span class="uo-badge b-indigo">${esc(p.place_name || "Global")}</span><span class="uo-badge b-blue">${esc(p.status || "Sourced")}</span></div>
               <h3>${esc(p.title)}</h3>
               <div class="uo-card-meta">${esc(p.sector)}</div>
               <div class="uo-card-foot"><button type="button" class="uo-btn uo-btn-sm uo-btn-ghost" data-uo-detail="project:${esc(p.project_id)}">Open →</button>${u ? `<a class="uo-link" href="${esc(u)}" target="_blank" rel="noopener">Source ↗</a>` : ""}</div>
@@ -453,8 +449,8 @@
       rows.sort((a, b) => (/\bamrut\b/i.test(b.title + b.type) ? 1 : 0) - (/\bamrut\b/i.test(a.title + a.type) ? 1 : 0));
       g.innerHTML = rows.map((l, i) => {
         const u = safeUrl(l.url), isAm = /amrut/i.test(l.title + l.type);
-        return `<article class="uo-card" data-tilt3d data-tilt-deg="4.5" style="--i:${i % 12}">${labSvgArt(isAm ? "amrut" : l.visual || l.type, l.title)}<div class="uo-card-body">
-          <div class="uo-card-top"><span class="uo-badge ${isAm ? "uo-amrut-badge" : "b-blue"}">${isAm ? "★ " + esc(l.type) : esc(l.country)}</span><span class="uo-card-meta">${esc(l.school)}</span></div>
+        return `<article class="uo-card" style="--i:${i % 12}">${band(isAm ? G.amrut : G.blue)}<div class="uo-card-body">
+          <div class="uo-card-top">${sectorIcon(isAm ? "amrut" : l.visual || l.type)}<span class="uo-badge ${isAm ? "uo-amrut-badge" : "b-blue"}">${esc(isAm ? l.type : l.country)}</span><span class="uo-card-meta">${esc(l.school)}</span></div>
           <h3>${esc(l.title)}</h3>
           <div class="uo-card-foot"><span class="uo-card-meta">${esc(l.type)}</span>${u ? `<a class="uo-link" href="${esc(u)}" target="_blank" rel="noopener">Lab ↗</a>` : ""}</div>
         </div></article>`;
