@@ -232,6 +232,7 @@ class Handler(BaseHTTPRequestHandler):
                 all_rows=c.execute("SELECT category,geography,reuse,formats,access_notes,verification_status FROM planning_sources ORDER BY title").fetchall()
                 facets={key:sorted({str(r[key]).strip() for r in all_rows if r[key]}) for key in ("category","geography","reuse","formats","access_notes","verification_status")}
                 return self.send_json({"items":[source_object(x) for x in rows],"total":len(rows),"facets":facets})
+            if route=="/api/health":return self.send_json({"ok":True,"status":"healthy"})
             if route=="/api/personal":return self.send_json(personal_snapshot(c))
             if route=="/api/personal/export.json":
                 payload={"format":"planning-personal-library","version":1,"exported_at":now(),**personal_snapshot(c)}
