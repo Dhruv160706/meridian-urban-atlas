@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#f4f1ea">
-  <link rel="manifest" href="/frontend/manifest.webmanifest">
-  <title>MERIDIAN · Architectural Urban Atlas</title>
-  <link rel="icon" type="image/jpeg" href="/frontend/assets/brand/atlas-app-icon.jpg">
-  <link rel="apple-touch-icon" href="/frontend/assets/brand/atlas-app-icon.jpg">
+  <meta name="theme-color" content="#071822">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <title>ATLAS · Meridian Urban Planning Atlas</title>
+  <link rel="icon" type="image/png" sizes="192x192" href="/frontend/assets/brand/atlas-icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/frontend/assets/brand/atlas-apple-touch-180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap">
@@ -174,5 +174,12 @@
   <script src="/frontend/urbanos-models.js?v=20261229-m4" defer></script>
   <script src="/frontend/urbanos-views.js?v=20261229-m4" defer></script>
   <script src="/frontend/urbanos.js?v=20261229-m4" defer></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {});
+      });
+    }
+  </script>
 </body>
 </html>

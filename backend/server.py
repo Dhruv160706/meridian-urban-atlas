@@ -192,11 +192,26 @@ class Handler(BaseHTTPRequestHandler):
         length=int(self.headers.get("Content-Length","0"))
         if length>MAX_IMPORT_BYTES+4096:raise ValueError("Request body is too large.")
         return json.loads(self.rfile.read(length).decode("utf-8"))
+    def do_HEAD(self):
+        u=urlsplit(self.path);route=u.path
+        if route=="/api/health":
+            self.send_response(200);self.send_header("Content-Type","application/json; charset=utf-8");self.end_headers();return
+        if route=="/":route="/frontend/index.html"
+        elif route=="/sw.js":route="/frontend/sw.js"
+        elif route=="/manifest.webmanifest":route="/frontend/manifest.webmanifest"
+        rel=unquote(route.lstrip("/"))
+        path=(BASE/rel).resolve()
+        if (BASE.resolve() in path.parents or path==BASE.resolve()) and path.is_file():
+            self.send_response(200);self.send_header("Content-Length",str(path.stat().st_size));self.end_headers();return
+        self.send_response(404);self.end_headers()
     def do_GET(self):
         u=urlsplit(self.path);q=parse_qs(u.query);route=u.path
         try:
+            if route=="/api/health":return self.send_json({"ok":True,"status":"healthy"})
             if route.startswith("/api/"):return self.api_get(route,q)
             if route=="/":route="/frontend/index.html"
+            elif route=="/sw.js":route="/frontend/sw.js"
+            elif route=="/manifest.webmanifest":route="/frontend/manifest.webmanifest"
             rel=unquote(route.lstrip("/"))
             path=(BASE/rel).resolve()
             if BASE.resolve() not in path.parents and path!=BASE.resolve():return self.send_text("Not found",status=404)
@@ -210,7 +225,9 @@ class Handler(BaseHTTPRequestHandler):
                 ".webmanifest":"application/manifest+json; charset=utf-8",
             }
             mime=mime_by_suffix.get(path.suffix.lower(),"application/octet-stream")
-            data=path.read_bytes();self.send_response(200);self.send_header("Content-Type",mime);self.send_header("Content-Length",str(len(data)));self.send_header("X-Content-Type-Options","nosniff");self.send_header("Cache-Control","no-store");self.end_headers();self.wfile.write(data)
+            data=path.read_bytes();self.send_response(200);self.send_header("Content-Type",mime);self.send_header("Content-Length",str(len(data)));self.send_header("X-Content-Type-Options","nosniff");self.send_header("Cache-Control","no-store")
+            if route=="/frontend/sw.js":self.send_header("Service-Worker-Allowed","/")
+            self.end_headers();self.wfile.write(data)
         except Exception as e:self.send_json({"error":str(e)},500)
     def api_get(self,route,q):
         c=db()
