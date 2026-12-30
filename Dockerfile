@@ -4,6 +4,7 @@ WORKDIR /app
 
 COPY backend ./backend
 COPY frontend ./frontend
+COPY pipeline ./pipeline
 COPY data/knowledge.sqlite.gz ./data/knowledge.sqlite.gz
 RUN gunzip /app/data/knowledge.sqlite.gz
 
