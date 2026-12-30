@@ -474,7 +474,8 @@
       pts.push({ f, px: pos[0], py: pos[1], kind });
     }
 
-    const inv = 1 / v.zoom;
+    const mobScale = window.innerWidth <= 860 ? 2.15 : 1;
+    const inv = (1 / v.zoom) * mobScale;
     const markers = clusterPoints(pts, v.zoom).map((n, i) => {
       if (n.cluster) {
         const r = Math.min(19, 10 + Math.sqrt(n.items.length) * 2);
@@ -485,11 +486,12 @@
         </g>`;
       }
       const { f, px, py, kind } = n;
-      const showLbl = v.zoom >= 3.8 && f.type !== "dataset_cluster";
+      const showLbl = (v.zoom >= (window.innerWidth <= 860 ? 4.4 : 3.8)) && f.type !== "dataset_cluster";
       return `<g class="uo-marker k-${kind}" data-uo-marker="${esc(f.id)}" transform="translate(${px} ${py}) scale(${inv}) translate(${-px} ${-py})" tabindex="0" role="button" aria-label="${esc(f.name)}">
+        <circle cx="${px}" cy="${py}" r="18" fill="transparent"/>
         <circle class="uo-marker-ring" cx="${px}" cy="${py}" r="9.5"/>
-        <circle class="uo-marker-dot" cx="${px}" cy="${py}" r="${kind === "datasets" ? 4.2 : 5.2}"/>
-        ${showLbl ? `<text class="uo-marker-lbl" x="${px + 8}" y="${py + 3}">${esc(f.name)}</text>` : ""}
+        <circle class="uo-marker-dot" cx="${px}" cy="${py}" r="${kind === "datasets" ? 4.8 : 5.8}"/>
+        ${showLbl ? `<text class="uo-marker-lbl" x="${px + 10}" y="${py + 3.5}">${esc(f.name)}</text>` : ""}
       </g>`;
     }).join("");
 

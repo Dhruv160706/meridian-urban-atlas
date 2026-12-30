@@ -895,3 +895,15 @@ html, body {
     box-shadow: 0 -16px 40px rgba(7, 20, 29, 0.28);
   }
 }
+
+/* Razor-sharp map dots & readable labels with crisp halo */
+.uo-marker-dot { stroke: #ffffff; stroke-width: 1.5; }
+.uo-marker-lbl {
+  paint-order: stroke;
+  stroke: var(--land);
+  stroke-width: 3.5px;
+  stroke-linejoin: round;
+  font-weight: 600;
+}
+.uo-cluster-core { stroke: #ffffff; stroke-width: 1.5; }
+.uo-cluster-txt { font-weight: 700; }
