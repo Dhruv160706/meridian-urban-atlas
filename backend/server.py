@@ -199,6 +199,7 @@ class Handler(BaseHTTPRequestHandler):
         if route=="/":route="/frontend/index.html"
         elif route=="/sw.js":route="/frontend/sw.js"
         elif route=="/manifest.webmanifest":route="/frontend/manifest.webmanifest"
+        elif route=="/.well-known/assetlinks.json":route="/frontend/.well-known/assetlinks.json"
         rel=unquote(route.lstrip("/"))
         path=(BASE/rel).resolve()
         if (BASE.resolve() in path.parents or path==BASE.resolve()) and path.is_file():
@@ -212,6 +213,7 @@ class Handler(BaseHTTPRequestHandler):
             if route=="/":route="/frontend/index.html"
             elif route=="/sw.js":route="/frontend/sw.js"
             elif route=="/manifest.webmanifest":route="/frontend/manifest.webmanifest"
+            elif route=="/.well-known/assetlinks.json":route="/frontend/.well-known/assetlinks.json"
             rel=unquote(route.lstrip("/"))
             path=(BASE/rel).resolve()
             if BASE.resolve() not in path.parents and path!=BASE.resolve():return self.send_text("Not found",status=404)

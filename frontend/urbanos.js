@@ -578,12 +578,39 @@
   function bindMap() {
     const cv = document.getElementById("uo-map-canvas");
     if (!cv) return;
+    cv.style.touchAction = "none";
+    const ptrs = new Map();
+    let pinch = null;
+    const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+    let lastTap = 0;
+
     cv.onpointerdown = (e) => {
       if (e.target.closest("[data-uo-marker],[data-uo-cluster],[data-uo-route]")) return;
-      STATE.map.drag = { x: e.clientX, y: e.clientY, cx: STATE.map.cx, cy: STATE.map.cy, rLon: STATE.map.rotLon, rLat: STATE.map.rotLat };
+      ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
       cv.setPointerCapture?.(e.pointerId);
+      if (ptrs.size === 2) {
+        const [a, b] = [...ptrs.values()];
+        pinch = { d: Math.max(10, dist(a, b)), zoom: STATE.map.zoom };
+        STATE.map.drag = null;
+      } else if (ptrs.size === 1) {
+        const nowTs = Date.now();
+        if (e.pointerType === "touch" && nowTs - lastTap < 280) {
+          STATE.map.zoom = Math.min(12, STATE.map.zoom * 1.65);
+          redrawMap();
+        }
+        lastTap = nowTs;
+        STATE.map.drag = { x: e.clientX, y: e.clientY, cx: STATE.map.cx, cy: STATE.map.cy, rLon: STATE.map.rotLon, rLat: STATE.map.rotLat };
+      }
     };
     cv.onpointermove = (e) => {
+      if (ptrs.has(e.pointerId)) ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (ptrs.size === 2 && pinch) {
+        const [a, b] = [...ptrs.values()];
+        const ratio = dist(a, b) / pinch.d;
+        STATE.map.zoom = Math.max(1, Math.min(12, pinch.zoom * ratio));
+        redrawMap();
+        return;
+      }
       const m = e.target.closest?.("[data-uo-marker]");
       if (m && !STATE.map.drag) showHover(m.dataset.uoMarker, e.clientX, e.clientY);
       else hideHover();
@@ -599,8 +626,14 @@
       }
       redrawMap();
     };
-    cv.onpointerup = () => { STATE.map.drag = null; };
-    cv.onpointerleave = () => { STATE.map.drag = null; hideHover(); };
+    const endPtr = (e) => {
+      ptrs.delete(e.pointerId);
+      if (ptrs.size < 2) pinch = null;
+      if (ptrs.size === 0) STATE.map.drag = null;
+    };
+    cv.onpointerup = endPtr;
+    cv.onpointercancel = endPtr;
+    cv.onpointerleave = (e) => { if (!ptrs.has(e.pointerId)) hideHover(); };
     cv.ondblclick = () => { STATE.map.zoom = Math.min(12, STATE.map.zoom * 1.55); redrawMap(); };
     cv.addEventListener("wheel", (e) => {
       if (!STATE.map.wheelZoom && !e.ctrlKey && !e.metaKey) return;
@@ -609,6 +642,16 @@
       redrawMap();
     }, { passive: false });
   }
+
+  /* Android Back gesture support — closes open modal/inspector instead of exiting app */
+  window.addEventListener("popstate", () => {
+    const dlg = document.getElementById("detail-dialog");
+    if (dlg?.open) { dlg.close(); return; }
+    const pal = document.getElementById("uo-palette");
+    if (pal?.open) { pal.close(); return; }
+    const insp = document.getElementById("uo-inspector");
+    if (insp && !insp.hidden) { insp.hidden = true; return; }
+  });
 
   let hoverEl = null;
   function showHover(id, x, y) {
@@ -630,6 +673,7 @@
     if (!f) return;
     const panel = document.getElementById("uo-inspector");
     panel.hidden = false;
+    try { if (!history.state?.atlasSheet) history.pushState({ atlasSheet: true }, ""); } catch {}
     document.getElementById("uo-inspector-kicker").textContent = f.type === "dataset_cluster" ? "DATA CLUSTER" : "CITY · APPROX.";
     document.getElementById("uo-inspector-title").textContent = f.name;
     const photo = cityPhoto(f.id) || cityPhoto(f.name);

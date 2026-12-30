@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.onrender.meridian_urban_atlas.twa",
+        "sha256_cert_fingerprints": ["19:2C:BC:11:94:79:D2:37:7A:89:BE:07:17:19:D6:9B:1A:10:D1:06:74:1A:BE:B0:99:F3:B5:1E:DA:F5:E3:3C"]
+      }
+    }]

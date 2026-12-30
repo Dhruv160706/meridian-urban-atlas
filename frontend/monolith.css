@@ -864,3 +864,34 @@ html, body {
 .uo-vec-ic svg { display: block; }
 .uo-card-band { height: 2px; width: 100%; opacity: .85; }
 .uo-card-photo-banner img { object-fit: cover; }
+
+/* Native Mobile App Feel (WhatsApp-smooth touch, safe areas, zero browser jank) */
+html, body {
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: contain;
+}
+#uo-map-canvas { touch-action: none; user-select: none; -webkit-user-select: none; }
+.uo-subtabs, .uo-model-cats, #uo-subj-school-tabs, .uo-region-pills, .uo-chips {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+@media (pointer: coarse), (max-width: 860px) {
+  [data-uo-action="toggle-wheel"] { display: none !important; }
+  .uo-topbar { padding-top: env(safe-area-inset-top); min-height: calc(50px + env(safe-area-inset-top)); }
+  .mo-rail {
+    background: var(--glass-solid);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--line-hi);
+  }
+  .uo-ptab { min-height: 58px; padding: 6px 2px; gap: 3px; font-weight: 600; }
+  .uo-ptab svg { width: 19px; height: 19px; }
+  .uo-ptab.is-active { background: var(--accent-soft); }
+  .uo-inspector {
+    position: fixed; inset: auto 0 0 0; width: 100%; max-height: 76vh;
+    border-left: 0; border-top: 1px solid var(--line-hi);
+    border-radius: 14px 14px 0 0; z-index: 105;
+    padding-bottom: calc(16px + env(safe-area-inset-bottom));
+    box-shadow: 0 -16px 40px rgba(7, 20, 29, 0.28);
+  }
+}
