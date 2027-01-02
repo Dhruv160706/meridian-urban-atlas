@@ -922,3 +922,135 @@ html, body {
 }
 .uo-cluster-core { stroke: #ffffff; stroke-width: 1.5; }
 .uo-cluster-txt { font-weight: 700; }
+
+/* Mobile Viewport Blowout Fix (v20270102-m9): zero horizontal overflow at 360px-430px */
+@media (max-width: 860px) {
+  html, body {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: clip !important;
+  }
+  .mo-shell, .mo-content, .uo-main, .uo-stage, .uo-page, .uo-page-head, .uo-filters, .uo-panel, .uo-card, .uo-bento, .uo-subtabs, .uo-chips {
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+  .mo-shell {
+    display: block !important;
+    width: 100% !important;
+  }
+  .uo-topbar {
+    width: 100% !important;
+    max-width: 100% !important;
+    gap: 8px !important;
+    padding: 0 12px !important;
+    box-sizing: border-box !important;
+  }
+  .mo-crumb {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+    font-size: 10px !important;
+  }
+  .uo-top-right {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    margin-left: 0 !important;
+  }
+  .uo-sync-btn { padding: 0 9px !important; min-width: 34px !important; }
+  .uo-icon-btn { flex-shrink: 0 !important; }
+
+  /* 6-tab bottom bar locked strictly to 100% viewport width */
+  .mo-rail {
+    position: fixed !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+  .uo-top-tabs {
+    display: grid !important;
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    gap: 0 !important;
+  }
+  .uo-ptab {
+    min-width: 0 !important;
+    width: 100% !important;
+    padding: 7px 1px !important;
+    font-size: 9.5px !important;
+    letter-spacing: 0 !important;
+  }
+  .uo-ptab .mo-short {
+    display: block !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+  }
+
+  /* Single-row horizontally swipeable filter chips (no giant 6-row wall!) */
+  .uo-chips {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    scrollbar-width: none !important;
+    -webkit-overflow-scrolling: touch !important;
+    padding-bottom: 4px !important;
+    gap: 6px !important;
+  }
+  .uo-chips::-webkit-scrollbar { display: none; }
+  .uo-chips .uo-chip {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    min-height: 36px !important;
+    padding: 0 12px !important;
+    font-size: 12px !important;
+  }
+
+  /* Search & filter controls always stay strictly inside 390px */
+  .uo-filters {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  .uo-filters input[type="search"], .uo-filters select {
+    width: 100% !important;
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Map HUD locked inside viewport width */
+  .uo-hud-stats {
+    left: 8px !important;
+    right: 8px !important;
+    width: auto !important;
+    max-width: none !important;
+  }
+  .uo-hud-ctrl {
+    left: 8px !important;
+    right: 8px !important;
+    width: auto !important;
+    max-width: none !important;
+  }
+  .uo-hud-ctrl > div:first-child {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    scrollbar-width: none !important;
+    gap: 6px !important;
+    max-width: 100% !important;
+  }
+  .uo-hud-ctrl button[data-uo-action="toggle-wheel"] { display: none !important; }
+  .uo-page-head h1 { font-size: 23px !important; }
+  .uo-page-head p { font-size: 12.5px !important; }
+  .uo-map-canvas { overflow: hidden !important; }
+}
